@@ -1,7 +1,7 @@
 # Canonical data and record boundaries
 
 - framework.json owns names, the five principle definitions and the attributed owner-supplied robustness definition.
-- criteria.json owns the 25 candidate criteria, priority labels, applicability, approaches, probes, failure examples and source/case/technique references.
+- criteria.json owns the 20 candidate criteria, priority labels, applicability, approaches, probes, failure examples and source/case/technique references.
 - examples.json owns the eight fictional case narratives.
 - sources.json owns the inspected source register and scope qualifications.
 

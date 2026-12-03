@@ -206,5 +206,41 @@
     "scope": "Public practitioner guidance; preserve original draft/adoption status. Not independently validated or a substitute for applicable primary requirements.",
     "accessed": "2026-11-20",
     "source_type": "double_fw_public_guidance"
+  },
+  {
+    "id": "EAA-ANNEX-I",
+    "title": "Directive (EU) 2019/882, Annex I",
+    "url": "https://eur-lex.europa.eu/eli/dir/2019/882/oj",
+    "scope": "Primary text; applicability and relationship between sections require case-specific assessment.",
+    "accessed": "2026-12-03",
+    "retrieval_status": "content_retrieved",
+    "source_type": "external_primary_reference"
+  },
+  {
+    "id": "RAMS-TEN",
+    "title": "Dieter Rams: ten principles for good design",
+    "url": "https://www.vitsoe.com/gb/about/good-design",
+    "scope": "Published principles; application to agentic services is editorial interpretation.",
+    "accessed": "2026-12-03",
+    "retrieval_status": "content_retrieved",
+    "source_type": "external_primary_reference"
+  },
+  {
+    "id": "OWASP-AGENTIC",
+    "title": "OWASP Top 10 for Agentic Applications 2026",
+    "url": "https://genai.owasp.org/top-10-for-agentic-applications-2026/",
+    "scope": "Security risk reference; not certification or complete threat coverage.",
+    "accessed": "2026-12-03",
+    "retrieval_status": "content_retrieved",
+    "source_type": "external_primary_reference"
+  },
+  {
+    "id": "EU-AI-14",
+    "title": "EU AI Act Article 14",
+    "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+    "scope": "Human oversight requirements for high-risk systems within the regulation’s scope.",
+    "accessed": "2026-12-03",
+    "retrieval_status": "content_retrieved",
+    "source_type": "external_primary_reference"
   }
 ]

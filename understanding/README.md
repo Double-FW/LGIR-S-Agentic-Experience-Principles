@@ -4,28 +4,23 @@ Informative explanation of candidate criteria. No product evaluation is recorded
 
 | Criterion | Topic | Proposed local tier |
 | --- | --- | --- |
-| [LGIRS-1.1](lgirs-1-1.md) | Agent involvement and identity | A |
-| [LGIRS-1.2](lgirs-1-2.md) | Current scope, capabilities and context | A |
-| [LGIRS-1.3](lgirs-1-3.md) | Meaningful task and execution status | A |
-| [LGIRS-1.4](lgirs-1-4.md) | Output provenance and evidence access | AA |
-| [LGIRS-1.5](lgirs-1-5.md) | Non-disruptive accessible feedback | AA |
-| [LGIRS-2.1](lgirs-2-1.md) | Bounded delegation and effective permissions | A |
-| [LGIRS-2.2](lgirs-2-2.md) | Effective intervention and truthful stopping | A |
-| [LGIRS-2.3](lgirs-2-3.md) | Commitment boundaries and proportionate approval | A |
-| [LGIRS-2.4](lgirs-2-4.md) | Reversal, compensation and consequence disclosure | AA |
-| [LGIRS-2.5](lgirs-2-5.md) | Continuity, handover and resumption | AA |
-| [LGIRS-3.1](lgirs-3-1.md) | Intent, plan and material-effect preview | A |
-| [LGIRS-3.2](lgirs-3-2.md) | Useful explanations and inspectable outcomes | A |
-| [LGIRS-3.3](lgirs-3-3.md) | Uncertainty and reliance calibration | AA |
-| [LGIRS-3.4](lgirs-3-4.md) | Consistent policy, preferences and limits | AA |
-| [LGIRS-3.5](lgirs-3-5.md) | Challenge, correction and accessible remedy | AA |
-| [LGIRS-4.1](lgirs-4-1.md) | Epistemic traceability and context integrity | A |
-| [LGIRS-4.2](lgirs-4-2.md) | Adversarial and distribution-shift resilience | AA |
-| [LGIRS-4.3](lgirs-4-3.md) | Capability, Intent, State contracts | A |
-| [LGIRS-4.4](lgirs-4-4.md) | Safe execution and partial-failure recovery | A |
-| [LGIRS-4.5](lgirs-4-5.md) | Supported portability and change assurance | AA |
-| [LGIRS-5.1](lgirs-5-1.md) | Correct and useful intended outcomes | A |
-| [LGIRS-5.2](lgirs-5-2.md) | Total human burden and appropriate pace | AA |
-| [LGIRS-5.3](lgirs-5-3.md) | Choice, preferences and assistance | A |
-| [LGIRS-5.4](lgirs-5-4.md) | Dignity and comparable opportunity | A |
-| [LGIRS-5.5](lgirs-5-5.md) | Experience evidence and continuous improvement | AA |
+| [LGIRS-1.6](lgirs-1-6.md) | Involvement and responsibility | Essential protections |
+| [LGIRS-1.7](lgirs-1-7.md) | Scope and memory | Essential protections |
+| [LGIRS-1.8](lgirs-1-8.md) | Current state | Essential protections |
+| [LGIRS-1.9](lgirs-1-9.md) | Sources and evidence | Essential protections |
+| [LGIRS-2.6](lgirs-2-6.md) | Bounded authority | Essential protections |
+| [LGIRS-2.7](lgirs-2-7.md) | Approval with real time to decide | Essential protections |
+| [LGIRS-2.8](lgirs-2-8.md) | Stop, undo and handover | Essential protections |
+| [LGIRS-2.9](lgirs-2-9.md) | Right to another route | Essential protections |
+| [LGIRS-3.6](lgirs-3-6.md) | Intent and effects | Essential protections |
+| [LGIRS-3.7](lgirs-3-7.md) | Reasons and uncertainty | Essential protections |
+| [LGIRS-3.8](lgirs-3-8.md) | Honesty without manipulation | Essential protections |
+| [LGIRS-3.9](lgirs-3-9.md) | Challenge and remedy | Essential protections |
+| [LGIRS-4.6](lgirs-4-6.md) | Context and data integrity | Essential protections |
+| [LGIRS-4.7](lgirs-4-7.md) | Resistance to attack | Essential protections |
+| [LGIRS-4.8](lgirs-4-8.md) | Failure and recovery | Essential protections |
+| [LGIRS-4.9](lgirs-4-9.md) | Change and oversight continuity | Essential protections |
+| [LGIRS-5.6](lgirs-5-6.md) | Useful outcome | Essential protections |
+| [LGIRS-5.7](lgirs-5-7.md) | Proportionate effort and restraint | Essential protections |
+| [LGIRS-5.8](lgirs-5-8.md) | Choice and quality of interaction | Essential protections |
+| [LGIRS-5.9](lgirs-5-9.md) | Dignity and comparable experience | Essential protections |
