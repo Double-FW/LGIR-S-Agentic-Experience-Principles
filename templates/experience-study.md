@@ -43,3 +43,19 @@ Response: [To complete]
 Name the responsible human, aggregation/access rules, improvement owners and review triggers. No invented outcomes.
 
 Response: [To complete]
+
+## Comparable experience and decision thresholds
+
+Before testing, document the independent minimum, representative best-served reference, acceptable differences and serious-shortfall rule for each relevant need and route. Include people unable to start or complete the task and state recruitment gaps.
+
+| Measure | Planned evidence and threshold | Results by tested need and route |
+| --- | --- | --- |
+| Outcome | Correct and useful completion | [Not evaluated] |
+| Effort | Active and elapsed time, checking, correction and recovery | [Not evaluated] |
+| Control | Ability to change course when wanted | [Not evaluated] |
+| Confidence | Understanding of state and whether confidence is justified | [Not evaluated] |
+| Dignity | Disclosure, repetition, delay, dependence and voluntary accounts | [Not evaluated] |
+| Choice | Real alternatives and willingness to use the route again | [Not evaluated] |
+| Environmental cost | Defined resource measure, boundary and comparison | [Not evaluated] |
+
+Record uncertainty and coverage without averaging away a serious shortfall. A serious shortfall is Not met; record the owner and remedy, restriction or no-release decision. Retest after changes.

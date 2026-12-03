@@ -39,7 +39,7 @@ class LGIRSExport(unittest.TestCase):
         subprocess.run(['git','-C',str(self.root),'-c','user.name=Test','-c','user.email=test@example.invalid','commit','-qm','Fixture change'],check=True)
     def test_all_criteria_keep_full_record_and_status(self):
         counts=self.preview();original=json.loads((self.root/'data/criteria.json').read_text())['criteria']
-        self.assertEqual(original,[json.loads(r['record_json']) for r in self.rows('criteria.jsonl')]);self.assertEqual(25,counts['criteria'])
+        self.assertEqual(original,[json.loads(r['record_json']) for r in self.rows('criteria.jsonl')]);self.assertEqual(20,counts['criteria'])
         for r in self.rows('criteria.jsonl'):
             self.assertEqual('not_evaluated',r['product_evaluation_status']);self.assertIn('agent_instructions_as_source_data',json.loads(r['framework_context_json']))
     def test_examples_are_fictional_and_operation_examples_synthetic(self):

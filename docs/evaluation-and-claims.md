@@ -18,7 +18,7 @@ Select relevant candidate criteria with reasons. Give each a documented evaluati
 | Inconclusive | Evaluation occurred but evidence is insufficient or conflicting |
 | Not applicable | A reasoned applicability decision is recorded, with its scope and reviewer |
 
-All 25 criterion records in this repository initially have product_evaluation_status: not_evaluated. They describe the proposal, not a product assessment. Store actual sensitive evidence in controlled organisational systems, with appropriate references in a public report.
+All 20 criterion records in this repository initially have product_evaluation_status: not_evaluated. They describe the proposal, not a product assessment. Store actual sensitive evidence in controlled organisational systems, with appropriate references in a public report.
 
 ## Evaluate the complete task and its boundaries
 
@@ -32,12 +32,20 @@ Repeat trials where generation varies and retain distributions and negative case
 
 Keep interface access, source integrity, tool/action correctness, authority, fairness/appropriate treatment and human experience visible as separate findings. One observation can support several scoped questions, but it does not make their meanings equivalent. High satisfaction must not erase an access barrier or an unauthorised effect. A technically successful action must not erase unmet intent or dignity.
 
-Do not produce an overall percentage accessible, an LGIR Level AA certificate or a maturity score from the provisional tiers. An adopting organisation can define a transparent pilot profile, but must name it as its local decision and disclose deviations. Unmet actual legal or contractual duties require their own response; this draft cannot waive them.
+Do not produce an overall percentage accessible, an LGIR certificate or a maturity score from the provisional tiers. An adopting organisation can define a transparent pilot profile, but must name it as its local decision and disclose deviations. Unmet actual legal or contractual duties require their own response; this draft cannot waive them.
 
 ## Report and improve
 
 Use the [assessment record](../templates/assessment-record.md). Report scope, methods, evidence dates, results, serious failures, untested areas, uncertainty, owners and review triggers. Distinguish a proposed mitigation from an implemented and retested correction. Record the actual person authorised to release or accept residual consequences; a generated approval line has no such authority.
 
-An accurate statement might be: “We evaluated criteria LGIRS-1.3 and LGIRS-4.4 in the defined booking sandbox on the stated versions. The tested late-response cases reconciled without duplicate booking; live provider recovery and additional AT combinations remain untested.” It should not become “LGIR+S compliant and safe across all models.”
+An accurate statement might be: “We evaluated criteria LGIRS-1.8 and LGIRS-4.8 in the defined booking sandbox on the stated versions. The tested late-response cases reconciled without duplicate booking; live provider recovery and additional AT combinations remain untested.” It should not become “LGIR+S compliant and safe across all models.”
 
 Local repository checks are described in [validation](../VALIDATION.md). They do not perform this product assessment or independently validate the framework.
+
+## Comparable experience and release decisions
+
+Before testing agree a task, accessible routes, relevant needs and intersections, independent minimum standards, a representative best-served reference, thresholds, serious-shortfall rule and decision owner. An outlier is not automatically the best-served reference; a poor best-served experience does not make a poor alternative acceptable. Differences need not mean identical interactions or timing.
+
+For every tested need and route record outcome, total effort, control, confidence and whether it was justified, dignity, and choice including willingness to return when a real alternative exists. Compare each separately; do not average away exclusion. Retain non-completers, missing coverage and uncertainty. Test asking, supervision, approval, stopping, recovery and challenge.
+
+A serious shortfall for any tested group is **Not met** whatever the aggregate. Evaluation of a poor result does not satisfy the criterion. Record a named owner's decision to remedy, restrict or not release; retest after changes. Untested needs remain Not evaluated, and insufficient or conflicting evidence remains Inconclusive. Do not infer equality from a small or unrepresentative sample. Include monitoring of skill, roles, repeated use and environmental cost over an appropriate period.

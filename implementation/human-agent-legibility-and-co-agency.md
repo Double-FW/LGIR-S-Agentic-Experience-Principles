@@ -1,6 +1,6 @@
 # Human-Agent Legibility & Co-Agency
 
-Informative implementation guidance · principles 1–3, with LGIRS-4.4 and principle 5
+Informative implementation guidance · principles 1–3, with LGIRS-4.8 and principle 5
 
 Co-agency means a workable division of activity and control between people and agents. Its quality depends on what people can know, decide and do in time, not on the presence of a nominal Human in the loop label.
 

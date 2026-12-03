@@ -1,47 +1,33 @@
-# Summary Mapping: Web WCAG vs. Agentic AI
+# Design rationale: what can compliance tell us?
 
-Informative · Double-FW Editor's Draft 0.1.0
+This is a comparative editorial rationale, not a conformance crosswalk or a comparative study. The owner's position is that WCAG is a compliance framework rather than a foundation for human experience design. WCAG is a W3C web accessibility standard with testable criteria and supporting design guidance; it provides a shared baseline and language for identifying barriers. It is not intended to answer every question about the quality of an entire delegated service. [W3C describes its scope and limitations](https://www.w3.org/TR/WCAG22/).
 
-## Two connected questions
+LGIR+S starts with the person. Annex I asks whether relevant functions can be used; LGIR asks whether people can work safely with delegated agency; Dieter Rams's design principles prompt questions about quality; Satisfactory asks whether the outcome and experience are comparably good. Annex I and Rams are lenses across the five principles, not additional principles.
 
-WCAG addresses access to web content and interaction. LGIR+S examines delegation to an agent, the evidence and permissions behind its work, the consequences of its actions, and the quality of collaboration. An agent interface needs both relevant accessibility requirements and agent-specific assurance.
-
-The mapping below is an analogy for organising questions. It is not a standards crosswalk, a claim of equal requirements or a replacement for actual WCAG success criteria. POUR principles are broader than the brief questions in any summary table. In particular, perception is not limited to seeing and hearing, operation includes appropriate access methods, and understanding includes predictable behaviour and help with mistakes.
-
-## Summary mapping
-
-| Web WCAG principle | Core web-access question | LGIR+S principle | Additional agentic question | Example evidence |
+| Question | WCAG | Annex I | Rams | LGIR+S |
 | --- | --- | --- | --- | --- |
-| Perceivable | Can people perceive the relevant information and interface through appropriate access routes? | Legible | Can people identify agent involvement, available context, boundaries, evidence and meaningful state? | Accessible attribution, effective-scope display, event-derived status and provenance |
-| Operable | Can people operate the interface and navigation? | Governable | Can the authorised person direct, constrain and intervene in work, with truthful stopping and recovery limits? | Permission enforcement, actual intervention response, scoped approval and recovery evidence |
-| Understandable | Can people understand the information and interface operation? | Interpretable | Can people understand intent, material decision factors, evidence and uncertainty sufficiently to decide and challenge? | Goal/plan previews, evidence-linked explanations and correction routes |
-| Robust | Can content be interpreted reliably by user agents, including assistive technology? | Robust | Can data, execution and human oversight remain dependable under relevant failures and changes? | Context-integrity checks, failure reconciliation, tool contracts and versioned change evaluation |
-| No additional official WCAG principle in this comparison | Accessibility and usability overlap; the four principles do not certify the whole experience | Satisfactory | Does collaboration achieve the person's intended purpose with appropriate quality, total effort, dignity and choice? | Correct/useful task outcomes, burden measures and people's accounts with coverage limitations |
+| Can it be met with a poor experience? | Yes: conformance to a scoped web standard does not establish every aspect of a journey. | Meeting applicable functional requirements does not by itself establish every aspect of service quality. | Principles support judgement but do not specify a verified experience threshold. | The proposed criteria could be poorly scoped or assessed; participant evidence and thresholds are needed. |
+| Are barriers given comparable weight? | Criteria specify requirements and levels; they do not measure relative experience for all needs. | Functional needs are stated, subject to the section's conditions; they are not an experience scoring system. | The ten principles do not themselves compare disability-related experiences. | Proposed disaggregated assessment exposes differences, subject to coverage and uncertainty. |
+| Does it measure outcome and quality? | It sets testable accessibility requirements; it is not a comprehensive quality measure. | It sets applicable accessibility requirements rather than a full experience measure. | It frames quality through design judgement, not a validated measurement scale. | Satisfactory proposes outcome and experience measures; these are not yet validated. |
+| Does it cover delegated action and consequences? | Accessible controls and content matter, but interface access alone cannot establish remote effects. | Functional access matters, but Section VII is not a complete agent-action assurance model. | Useful prompts about honesty and restraint do not constitute action-boundary controls. | The draft explicitly proposes authority, observed effects, recovery and remedy; no performance has been demonstrated. |
 
-Satisfactory is the overarching outcome principle. It is examined through every other principle; it is not a final rating that can average away a serious failure. The five LGIR+S principles and the additional S in Double-FW POURS do not amend WCAG.
+Compliance and design are not mutually exclusive. Test the applicable requirements, assess the complete service, involve affected people, and investigate the proposed additional questions. None of the examples establishes a comparative advantage.
 
-## Why the additional lens is useful for agents
+## Rams crosswalk
 
-| Situation | An interface-level question | The explicit LGIR+S extension |
-| --- | --- | --- |
-| A payment tool times out | Is the error perceivable and understandable? | Did the action already commit, is retry safe, and who must reconcile it? |
-| A person presses Stop | Is the control accessible and operable? | Did queued/sub-agent work actually cease, and what effects remain? |
-| A report contains references | Can people navigate meaningful links? | Were sources actually retrieved, do qualifications survive synthesis, and what checking burden remains? |
-| An agent changes a plan | Are the updated controls and instructions understandable? | Does the operative goal still match the person's intention, and does the change need new authority? |
-| A model provider changes | Does the interface still work with the supported AT? | Are permission handling, decision behaviour, recovery and total human effort still acceptable? |
+Interpretations below paraphrase [Dieter Rams's published ten principles](https://www.vitsoe.com/gb/about/good-design); they are not claims that he designed an agent framework.
 
-These are additional assurance questions, not properties that WCAG forbids or that experienced accessibility practitioners necessarily ignore. A full WCAG assessment also includes complete processes and more than a few interface checks. The examples compare a narrow interface-focused review with an explicit agentic task review; none establishes a WCAG pass.
+| Rams lens | Where to investigate in LGIR+S |
+| --- | --- |
+| Innovation with purpose | Useful outcome: compare agency with an appropriate non-agent route. |
+| Usefulness | Useful outcome and person-defined task success. |
+| Aesthetic quality | Choice and interaction: language, presentation and rhythm. |
+| Understandability | Legible and Interpretable: state, intent and reasons. |
+| Unobtrusiveness | Choice and restraint: room for the person's judgement. |
+| Honesty | Honesty without manipulation and justified confidence. |
+| Lasting quality | Change and oversight continuity and longer-term experience. |
+| Attention to detail | Every criterion and its observable duties, including recovery. |
+| Environmental responsibility | Effort and restraint: measure and reduce avoidable environmental cost. |
+| As little as needed | Effort and restraint: ask and show only what is needed. |
 
-## Three meanings of Robust
-
-1. **WCAG Robust:** the source-owned accessibility principle, evaluated using the applicable requirements.
-2. **Double-FW Agentic Robustness:** data/context integrity, execution dependability and effective human oversight across a declared operating envelope and changes.
-3. **Robustness in another standard or law:** that source's actual definition and scope, which require their own inspection and applicability assessment.
-
-Feeling Safe, from POURS, is a related emotional lens. It does not establish any of the three technical or legal findings. A reassuring agent can still act incorrectly; a technically controlled agent can still leave people feeling excluded.
-
-## Claim boundary
-
-LGIR+S is proposed as a more directly expressed set of questions for agentic work. There is no comparative study showing that it produces better outcomes than POUR, WCAG, human-centred design or other AI frameworks. The [research agenda](research-and-open-questions.md) specifies how that proposition could be investigated. Retain applicable WCAG evaluation while testing the added value.
-
-References: [WCAG 2.2](https://www.w3.org/TR/WCAG22/), [Understanding the principles](https://www.w3.org/WAI/WCAG22/Understanding/intro), [WAI on the overlap of accessibility, usability and inclusion](https://www.w3.org/WAI/fundamentals/accessibility-usability-inclusion/), and [the source register](references.md).
+Supporting sources: [EAA Annex I](https://eur-lex.europa.eu/eli/dir/2019/882/oj); [OWASP agentic risks](https://genai.owasp.org/top-10-for-agentic-applications-2026/); [EU AI Act Article 14](https://eur-lex.europa.eu/eli/reg/2024/1689/oj), concerning human oversight of high-risk systems. These do not certify LGIR+S.
