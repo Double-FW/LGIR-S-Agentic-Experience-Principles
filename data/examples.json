@@ -77,7 +77,7 @@
       "Robust": "Recover after session loss, late events and permission changes without replaying already completed work.",
       "Satisfactory": "Investigate interruption, orientation, memory demands and whether the person can control pace and assistance."
     },
-    "why_additional": "The agentic lens extends the existing accessibility and cognitive-design questions to the sustained division of work between person and agent. It does not imply that WCAG encourages intrusive announcements.",
+    "why_additional": "The agentic lens extends the existing accessibility and cognitive-design questions to the sustained division of work between person and agent.",
     "evaluation": [
       "Run routine high-frequency events while the participant performs an unrelated task.",
       "Introduce an actionable failure, then resume through a differently authorised channel.",
@@ -121,7 +121,7 @@
       "Robust": "Handle unavailable or changing supplier evidence and preserve the chosen constraints across integrations.",
       "Satisfactory": "Judge success against the complete travel purpose, appropriate time/effort and the traveller’s account of whether the option is usable."
     },
-    "why_additional": "LGIR+S directly asks whether an agent’s plan and outcome preserve the person’s goal. This adds specificity to agent optimisation; it is not evidence that POUR prevents task-oriented evaluation.",
+    "why_additional": "LGIR+S directly asks whether an agent’s plan and outcome preserve the person’s goal. This adds specificity to agent optimisation; it is a question to investigate.",
     "evaluation": [
       "Create test options where the lowest price conflicts with a required transfer feature.",
       "Check actual constraint retention through replanning and final booking records.",

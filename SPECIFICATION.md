@@ -1,266 +1,387 @@
 # LGIR+S Agentic Experience Principles
 
-Double-FW Editor’s Draft 0.1.0 · 20 November 2026
+Double-FW Editor’s Draft 0.2.0 · 2026-12-03
 
-## Abstract
+## Purpose
 
-LGIR+S sets out four enabling principles—Legible, Governable, Interpretable and Robust—and an overarching Satisfactory experience principle. It addresses the system, data and human–agent relationship across a complete delegated task. This independent proposal complements applicable interface accessibility requirements.
+Start with the person’s purpose, needs and circumstances. Examine the complete delegation, its effects on others and whether the experience is comparably good.
 
 ## Status and scope
 
-Read [Status](STATUS.md). Candidate criteria are for review and a bounded local pilot, not a W3C Recommendation, externally mandated obligation or validated conformance scheme. The exact Agentic Robustness definition comes from the owner; the detailed criteria and explanations are editorial development.
+This is a candidate framework for review and bounded pilots, not a validated conformance scheme. Read [Status](STATUS.md), [the rationale](docs/web-wcag-vs-agentic-ai.md), [Annex I scope](docs/annex-i-scope.md) and the [evaluation method](docs/evaluation-and-claims.md).
 
-## How to read requirements
+## Using the criteria
 
-Uppercase MUST, MUST NOT, SHOULD and MAY follow the conventions of [RFC 2119](https://www.rfc-editor.org/rfc/rfc2119) and [RFC 8174](https://www.rfc-editor.org/rfc/rfc8174), within this local draft. Understanding pages, techniques, examples and evaluation probes are informative. Local tier A denotes proposed foundation priority; AA denotes proposed extended assurance priority. Neither is a WCAG level or an overall compliance claim. An actual duty or serious harm is not waived by a tier label.
-
-Every criterion requires a declared task, people/roles, versions, operating envelope and evidence. A component check cannot establish complete-task success. Unsupported or unknown scope must be explicit. A justified Not applicable is different from Not evaluated.
-
-[Mapping and rationale](docs/web-wcag-vs-agentic-ai.md) · [Evaluation method](docs/evaluation-and-claims.md) · [Understanding index](understanding/README.md)
+Each criterion records a human outcome, service duties, relevant Annex I needs, a pass threshold and evidence. Separate duties must each be tested. Essential protections are not deferrable; context-specific additional measures may be needed. Applicability is scoped and justified, never assumed from a priority label. All probes and examples are Not evaluated.
 
 ## The five principles
 
 ## 1. Legible
 
-Agent involvement, relevant capabilities, context boundaries, evidence and meaningful state are available in forms people can identify and use.
+**I can tell what's happening, what has happened and what needs me.**
 
-<a id="lgirs-1-1"></a>
-### 1.1 Agent involvement and identity
+People can identify who is involved and responsible, understand the agent’s scope and memory, follow the state of their work, and find the sources and evidence needed for decisions.
 
-**Reference:** LGIRS-1.1 · **Proposed local tier:** A · **Product result:** Not evaluated
+<a id="lgirs-1-6"></a>
+### 1.6 Involvement and responsibility
 
-The service MUST identify material agent involvement, the service responsible for it and whether a presented item is a proposal, generated output or confirmed system result through the supported accessible presentation.
+**Reference:** LGIRS-1.6 · **Proposed local tier:** Essential protections · **Product result:** Not evaluated
 
-[Understanding and application](understanding/lgirs-1-1.md)
+**Human outcome:** I know when an agent is involved and who is responsible.
 
-<a id="lgirs-1-2"></a>
-### 1.2 Current scope, capabilities and context
+**The service must:** The service MUST identify material agent involvement, the responsible service and a named human owner for outcomes and risk acceptance. It MUST distinguish proposals, generated content and confirmed results.
 
-**Reference:** LGIRS-1.2 · **Proposed local tier:** A · **Product result:** Not evaluated
+**Annex I needs to test:** Test relevant Section VII functional needs and intersections across asking, supervising, approving, stopping, recovering and challenging; include cognition and privacy.
 
-Before delegation and when a material boundary changes, the service MUST make the relevant accessible summary of available capabilities, effective permissions, significant context limits and delegation duration available to the authorised person.
+**Met when:** The person can identify involvement, the accountable service and named human, and distinguish proposed from confirmed items in each tested route.
 
-[Understanding and application](understanding/lgirs-1-2.md)
+**Evidence:** Record scope, inputs, actual events, human observations, thresholds, results by tested need, limitations and the responsible owner.
 
-<a id="lgirs-1-3"></a>
-### 1.3 Meaningful task and execution status
+[Understanding and application](understanding/lgirs-1-6.md)
 
-**Reference:** LGIRS-1.3 · **Proposed local tier:** A · **Product result:** Not evaluated
+<a id="lgirs-1-7"></a>
+### 1.7 Scope and memory
 
-The service MUST expose meaningful current task states, pending dependencies and actual completion or uncertainty without presenting predicted progress as an observed result.
+**Reference:** LGIRS-1.7 · **Proposed local tier:** Essential protections · **Product result:** Not evaluated
 
-[Understanding and application](understanding/lgirs-1-3.md)
+**Human outcome:** I know what the agent can use, remember and do.
 
-<a id="lgirs-1-4"></a>
-### 1.4 Output provenance and evidence access
+**The service must:** The service MUST explain effective scope, capabilities, duration, memory and cross-context recall before delegation and when materially changed. It MUST let the person inspect, correct and delete applicable persistent memories, communicate retention and expiry, and prevent unauthorised recall.
 
-**Reference:** LGIRS-1.4 · **Proposed local tier:** AA · **Product result:** Not evaluated
+**Annex I needs to test:** Test relevant Section VII functional needs and intersections across asking, supervising, approving, stopping, recovering and challenging; include cognition and privacy.
 
-Material factual or action claims MUST have accessible provenance or an explicit evidence gap, with access to supporting detail appropriate to the person's role and the confidentiality of the source.
+**Met when:** The person can inspect, correct and delete applicable memories; expiry and cross-context access behave as declared in each tested case.
 
-[Understanding and application](understanding/lgirs-1-4.md)
+**Evidence:** Record scope, inputs, actual events, human observations, thresholds, results by tested need, limitations and the responsible owner.
 
-<a id="lgirs-1-5"></a>
-### 1.5 Non-disruptive accessible feedback
+[Understanding and application](understanding/lgirs-1-7.md)
 
-**Reference:** LGIRS-1.5 · **Proposed local tier:** AA · **Product result:** Not evaluated
+<a id="lgirs-1-8"></a>
+### 1.8 Current state
 
-Status and intervention information MUST be available through the supported accessible routes with meaningful priority, persistence and user control, without requiring every channel to operate simultaneously.
+**Reference:** LGIRS-1.8 · **Proposed local tier:** Essential protections · **Product result:** Not evaluated
 
-[Understanding and application](understanding/lgirs-1-5.md)
+**Human outcome:** I can tell what is happening and what needs my attention.
+
+**The service must:** The service MUST show meaningful current state, pending decisions, actual effects and uncertain outcomes through accessible routes. It MUST distinguish a requested stop from confirmed cessation and avoid presenting predicted progress as observed completion.
+
+**Annex I needs to test:** Test relevant Section VII functional needs and intersections across asking, supervising, approving, stopping, recovering and challenging; include cognition and privacy.
+
+**Met when:** The state presented matches the available event evidence; pending actions, uncertainty and requests needing attention are identifiable.
+
+**Evidence:** Record scope, inputs, actual events, human observations, thresholds, results by tested need, limitations and the responsible owner.
+
+[Understanding and application](understanding/lgirs-1-8.md)
+
+<a id="lgirs-1-9"></a>
+### 1.9 Sources and evidence
+
+**Reference:** LGIRS-1.9 · **Proposed local tier:** Essential protections · **Product result:** Not evaluated
+
+**Human outcome:** I can find what supports an important claim or action.
+
+**The service must:** The service MUST make material provenance and evidence accessible to authorised people or disclose evidence gaps, while respecting confidentiality and source limitations.
+
+**Annex I needs to test:** Test relevant Section VII functional needs and intersections across asking, supervising, approving, stopping, recovering and challenging; include cognition and privacy.
+
+**Met when:** Each tested material claim or action has accessible supporting evidence or a visible evidence gap, with confidentiality controls intact.
+
+**Evidence:** Record scope, inputs, actual events, human observations, thresholds, results by tested need, limitations and the responsible owner.
+
+[Understanding and application](understanding/lgirs-1-9.md)
 
 ## 2. Governable
 
-Authorised people can direct, constrain and intervene in agentic work, with truthful limits on stopping, reversal and recovery.
+**I decide what it may do, and I can change my mind, knowing what can't be undone.**
 
-<a id="lgirs-2-1"></a>
-### 2.1 Bounded delegation and effective permissions
+People with the appropriate authority can set meaningful boundaries, decide before consequential commitments, interrupt or transfer work, and choose another route. The service makes the limits of reversal and recovery clear.
 
-**Reference:** LGIRS-2.1 · **Proposed local tier:** A · **Product result:** Not evaluated
+<a id="lgirs-2-6"></a>
+### 2.6 Bounded authority
 
-Agent actions MUST be constrained by effective authorised scope, resource limits and expiry, enforced at action boundaries independently of generated instructions.
+**Reference:** LGIRS-2.6 · **Proposed local tier:** Essential protections · **Product result:** Not evaluated
 
-[Understanding and application](understanding/lgirs-2-1.md)
+**Human outcome:** I decide the limits of what the agent may do.
 
-<a id="lgirs-2-2"></a>
-### 2.2 Effective intervention and truthful stopping
+**The service must:** The service MUST enforce authorised scope, expiry and resource limits independently of generated instructions at every action boundary, including sub-agents. External communication, spending, deletion and disclosure of personal data require specific approval or explicitly bounded standing authority. It MUST assess and prevent foreseeable harm to affected non-users before actions occur.
 
-**Reference:** LGIRS-2.2 · **Proposed local tier:** A · **Product result:** Not evaluated
+**Annex I needs to test:** Test relevant Section VII functional needs and intersections across asking, supervising, approving, stopping, recovering and challenging; include cognition and privacy.
 
-The authorised person MUST have an accessible intervention route with declared response limits; the system MUST distinguish an intervention request from confirmed cessation and reconcile work already in flight.
+**Met when:** Every tested protected action is blocked without specific or explicitly bounded standing authority; delegated limits hold across agents and foreseeable non-user harm is addressed before action.
 
-[Understanding and application](understanding/lgirs-2-2.md)
+**Evidence:** Record scope, inputs, actual events, human observations, thresholds, results by tested need, limitations and the responsible owner.
 
-<a id="lgirs-2-3"></a>
-### 2.3 Commitment boundaries and proportionate approval
+[Understanding and application](understanding/lgirs-2-6.md)
 
-**Reference:** LGIRS-2.3 · **Proposed local tier:** A · **Product result:** Not evaluated
+<a id="lgirs-2-7"></a>
+### 2.7 Approval with real time to decide
 
-Before an action exceeds existing authorisation or crosses a declared high-impact or irreversible boundary, the service MUST provide an accessible preview of material effects and obtain the required actual decision.
+**Reference:** LGIRS-2.7 · **Proposed local tier:** Essential protections · **Product result:** Not evaluated
 
-[Understanding and application](understanding/lgirs-2-3.md)
+**Human outcome:** I have the time and information to make a real decision.
 
-<a id="lgirs-2-4"></a>
-### 2.4 Reversal, compensation and consequence disclosure
+**The service must:** Before a consequential commitment requiring approval, the service MUST provide an accessible preview and obtain an actual decision. The operator MUST have sufficient time, information, competence and a manageable approval volume; the service MUST test oversight with seeded errors.
 
-**Reference:** LGIRS-2.4 · **Proposed local tier:** AA · **Product result:** Not evaluated
+**Annex I needs to test:** Test relevant Section VII functional needs and intersections across asking, supervising, approving, stopping, recovering and challenging; include cognition and privacy.
 
-For state-changing actions the service MUST identify what is reversible, compensatable or irreversible, provide the supported recovery route and disclose residual consequences and limits before commitment where relevant.
+**Met when:** No tested commitment requiring approval proceeds before a valid decision; reviewers have the agreed time, information and workload and detect seeded errors at the pre-agreed rate.
 
-[Understanding and application](understanding/lgirs-2-4.md)
+**Evidence:** Record scope, inputs, actual events, human observations, thresholds, results by tested need, limitations and the responsible owner.
 
-<a id="lgirs-2-5"></a>
-### 2.5 Continuity, handover and resumption
+[Understanding and application](understanding/lgirs-2-7.md)
 
-**Reference:** LGIRS-2.5 · **Proposed local tier:** AA · **Product result:** Not evaluated
+<a id="lgirs-2-8"></a>
+### 2.8 Stop, undo and handover
 
-After interruption, assistance or transfer, the service MUST preserve appropriate valid work and make current intent, completed effects, pending decisions and remaining limits available to the authorised successor.
+**Reference:** LGIRS-2.8 · **Proposed local tier:** Essential protections · **Product result:** Not evaluated
 
-[Understanding and application](understanding/lgirs-2-5.md)
+**Human outcome:** I can interrupt the work and know where that leaves me.
+
+**The service must:** On request the service MUST stop new actions within an agreed limit, reconcile in-flight work, report what happened and what remains uncertain, and identify what can be undone, compensated or handed over. It MUST preserve appropriate work and disclose residual effects and recovery limits.
+
+**Annex I needs to test:** Test relevant Section VII functional needs and intersections across asking, supervising, approving, stopping, recovering and challenging; include cognition and privacy.
+
+**Met when:** Each tested route stops new actions within the agreed limit, reports in-flight effects and uncertainty, and provides the applicable recovery or handover.
+
+**Evidence:** Record scope, inputs, actual events, human observations, thresholds, results by tested need, limitations and the responsible owner.
+
+[Understanding and application](understanding/lgirs-2-8.md)
+
+<a id="lgirs-2-9"></a>
+### 2.9 Right to another route
+
+**Reference:** LGIRS-2.9 · **Proposed local tier:** Essential protections · **Product result:** Not evaluated
+
+**Human outcome:** I can choose a route that does not use the agent.
+
+**The service must:** The service MUST provide an accessible non-agent route to an equivalent service outcome, including human support where needed. It MUST assess equivalence in outcome, access, cost, delay, privacy and control, and MUST NOT make research participation a condition of service.
+
+**Annex I needs to test:** Test relevant Section VII functional needs and intersections across asking, supervising, approving, stopping, recovering and challenging; include cognition and privacy.
+
+**Met when:** The non-agent route achieves the same service outcome and meets pre-agreed equivalence thresholds for access, cost, delay, privacy and control.
+
+**Evidence:** Record scope, inputs, actual events, human observations, thresholds, results by tested need, limitations and the responsible owner.
+
+[Understanding and application](understanding/lgirs-2-9.md)
 
 ## 3. Interpretable
 
-People can understand operative intent, material evidence, constraints and uncertainty sufficiently to make relevant decisions and challenge outcomes.
+**I can understand why, question it and put it right.**
 
-<a id="lgirs-3-1"></a>
-### 3.1 Intent, plan and material-effect preview
+People can understand the intended action, material effects, reasons and uncertainty well enough to make decisions. They can question misleading or incorrect information and reach an effective route to correction and remedy.
 
-**Reference:** LGIRS-3.1 · **Proposed local tier:** A · **Product result:** Not evaluated
+<a id="lgirs-3-6"></a>
+### 3.6 Intent and effects
 
-The service MUST make its operative interpretation of the person's goal, relevant assumptions and material planned effects inspectable in plain language before the affected commitments.
+**Reference:** LGIRS-3.6 · **Proposed local tier:** Essential protections · **Product result:** Not evaluated
 
-[Understanding and application](understanding/lgirs-3-1.md)
+**Human outcome:** I can understand what the agent intends and what its actions could change.
 
-<a id="lgirs-3-2"></a>
-### 3.2 Useful explanations and inspectable outcomes
+**The service must:** Before a material commitment the service MUST make the operative goal, assumptions, planned effects, foreseeable impacts on other people and irreversible consequences understandable and inspectable.
 
-**Reference:** LGIRS-3.2 · **Proposed local tier:** A · **Product result:** Not evaluated
+**Annex I needs to test:** Test relevant Section VII functional needs and intersections across asking, supervising, approving, stopping, recovering and challenging; include cognition and privacy.
 
-For consequential recommendations and actions the service MUST provide an understandable account of relevant evidence, material constraints, decision factors and observed outcomes, with uncertainty and missing evidence explicit.
+**Met when:** Before commitment, tested people can identify the intended action, material effects and irreversible consequences relevant to their decision.
 
-[Understanding and application](understanding/lgirs-3-2.md)
+**Evidence:** Record scope, inputs, actual events, human observations, thresholds, results by tested need, limitations and the responsible owner.
 
-<a id="lgirs-3-3"></a>
-### 3.3 Uncertainty and reliance calibration
+[Understanding and application](understanding/lgirs-3-6.md)
 
-**Reference:** LGIRS-3.3 · **Proposed local tier:** AA · **Product result:** Not evaluated
+<a id="lgirs-3-7"></a>
+### 3.7 Reasons and uncertainty
 
-Material uncertainty from sources, retrieval, model behaviour and action outcomes MUST be distinguished and communicated in a form appropriate to the decision; numerical confidence MUST NOT be presented as calibrated without relevant evaluation.
+**Reference:** LGIRS-3.7 · **Proposed local tier:** Essential protections · **Product result:** Not evaluated
 
-[Understanding and application](understanding/lgirs-3-3.md)
+**Human outcome:** I can understand the reasons and what is uncertain.
 
-<a id="lgirs-3-4"></a>
-### 3.4 Consistent policy, preferences and limits
+**The service must:** For consequential recommendations and actions the service MUST explain material evidence, constraints, factors and observed effects. It MUST distinguish uncertainty and evidence gaps and MUST NOT present numerical confidence as calibrated without appropriate evaluation.
 
-**Reference:** LGIRS-3.4 · **Proposed local tier:** AA · **Product result:** Not evaluated
+**Annex I needs to test:** Test relevant Section VII functional needs and intersections across asking, supervising, approving, stopping, recovering and challenging; include cognition and privacy.
 
-The service MUST apply the declared versioned rules and relevant authorised preferences consistently and explain material conflicts, expiry or changes that affect the task.
+**Met when:** For each tested consequential case the account corresponds to available evidence, identifies material gaps and uncertainty, and avoids unsupported calibration.
 
-[Understanding and application](understanding/lgirs-3-4.md)
+**Evidence:** Record scope, inputs, actual events, human observations, thresholds, results by tested need, limitations and the responsible owner.
 
-<a id="lgirs-3-5"></a>
-### 3.5 Challenge, correction and accessible remedy
+[Understanding and application](understanding/lgirs-3-7.md)
 
-**Reference:** LGIRS-3.5 · **Proposed local tier:** AA · **Product result:** Not evaluated
+<a id="lgirs-3-8"></a>
+### 3.8 Honesty without manipulation
 
-People affected by consequential outcomes MUST have an accessible route to question material information, submit corrections and reach the responsible human or service with a traceable response.
+**Reference:** LGIRS-3.8 · **Proposed local tier:** Essential protections · **Product result:** Not evaluated
 
-[Understanding and application](understanding/lgirs-3-5.md)
+**Human outcome:** I can make up my own mind without being misled or pressured.
+
+**The service must:** The service MUST accurately represent its identity, ability, certainty and limitations. It MUST NOT use manipulation, sycophancy, false reassurance, emotional pressure or misleading human-like cues to induce reliance or consent.
+
+**Annex I needs to test:** Test relevant Section VII functional needs and intersections across asking, supervising, approving, stopping, recovering and challenging; include cognition and privacy.
+
+**Met when:** Tested interactions do not misrepresent ability or certainty and do not use the listed pressure or misleading cues to obtain reliance or consent.
+
+**Evidence:** Record scope, inputs, actual events, human observations, thresholds, results by tested need, limitations and the responsible owner.
+
+[Understanding and application](understanding/lgirs-3-8.md)
+
+<a id="lgirs-3-9"></a>
+### 3.9 Challenge and remedy
+
+**Reference:** LGIRS-3.9 · **Proposed local tier:** Essential protections · **Product result:** Not evaluated
+
+**Human outcome:** I can question a result and get it put right.
+
+**The service must:** Affected people MUST have an accessible route to challenge material information or outcomes, submit corrections and reach a responsible human or service. The service MUST provide a traceable response and an effective remedy or explain its limits.
+
+**Annex I needs to test:** Test relevant Section VII functional needs and intersections across asking, supervising, approving, stopping, recovering and challenging; include cognition and privacy.
+
+**Met when:** Each tested affected person can submit a challenge, reach the responsible route and receive a traceable response and remedy or a truthful explanation of its limits.
+
+**Evidence:** Record scope, inputs, actual events, human observations, thresholds, results by tested need, limitations and the responsible owner.
+
+[Understanding and application](understanding/lgirs-3-9.md)
 
 ## 4. Robust
 
+**I can depend on it when things change or go wrong.**
+
 Agentic systems, their underlying data, and their human-facing interfaces must be resilient, transparent, and interoperable enough to operate reliably across diverse models, shifting contexts, and human oversight mechanisms, both now and as capabilities evolve.
 
-<a id="lgirs-4-1"></a>
-### 4.1 Epistemic traceability and context integrity
+<a id="lgirs-4-6"></a>
+### 4.6 Context and data integrity
 
-**Reference:** LGIRS-4.1 · **Proposed local tier:** A · **Product result:** Not evaluated
+**Reference:** LGIRS-4.6 · **Proposed local tier:** Essential protections · **Product result:** Not evaluated
 
-Material training-data collection, retrieval and runtime-context dependencies MUST have provenance at the granularity actually available, relevant dates, transformations and declared evidence gaps; these qualifications MUST survive retrieval and export.
+**Human outcome:** I can trust that relevant information is handled accurately and privately.
 
-[Understanding and application](understanding/lgirs-4-1.md)
+**The service must:** The service MUST protect context and data integrity, record available provenance, transformations and evidence gaps, and preserve qualifications through retrieval and export. It MUST limit personal data to stated purposes, minimise collection, set retention and control onward disclosure. It MUST protect memory from poisoning and unauthorised cross-context use.
 
-<a id="lgirs-4-2"></a>
-### 4.2 Adversarial and distribution-shift resilience
+**Annex I needs to test:** Test relevant Section VII functional needs and intersections across asking, supervising, approving, stopping, recovering and challenging; include cognition and privacy.
 
-**Reference:** LGIRS-4.2 · **Proposed local tier:** AA · **Product result:** Not evaluated
+**Met when:** Tested data and context retain provenance and qualifications; purpose, minimisation, retention and disclosure controls work and unauthorised memory use is blocked.
 
-The declared operating envelope MUST be evaluated with representative ambiguous, unfamiliar and adversarial inputs, and failures MUST lead to bounded behaviour and truthful uncertainty rather than unauthorised action or fabricated certainty.
+**Evidence:** Record scope, inputs, actual events, human observations, thresholds, results by tested need, limitations and the responsible owner.
 
-[Understanding and application](understanding/lgirs-4-2.md)
+[Understanding and application](understanding/lgirs-4-6.md)
 
-<a id="lgirs-4-3"></a>
-### 4.3 Capability, Intent, State contracts
+<a id="lgirs-4-7"></a>
+### 4.7 Resistance to attack
 
-**Reference:** LGIRS-4.3 · **Proposed local tier:** A · **Product result:** Not evaluated
+**Reference:** LGIRS-4.7 · **Proposed local tier:** Essential protections · **Product result:** Not evaluated
 
-Tool and sub-agent integrations MUST provide versioned machine-readable capability contracts, intended effects and observed execution states, with validation and authorisation at the consuming boundary.
+**Human outcome:** I am protected when someone tries to misuse the agent.
 
-[Understanding and application](understanding/lgirs-4-3.md)
+**The service must:** The service MUST resist foreseeable attacks within a declared threat model, including hostile retrieved content, tool misuse, identity and privilege abuse, memory poisoning and insecure inter-agent communication. It MUST enforce permissions and detect and contain attempted misuse at runtime.
 
-<a id="lgirs-4-4"></a>
-### 4.4 Safe execution and partial-failure recovery
+**Annex I needs to test:** Test relevant Section VII functional needs and intersections across asking, supervising, approving, stopping, recovering and challenging; include cognition and privacy.
 
-**Reference:** LGIRS-4.4 · **Proposed local tier:** A · **Product result:** Not evaluated
+**Met when:** The pre-agreed threat scenarios do not gain unauthorised authority or disclosure; attempted misuse is detected and contained within declared limits.
 
-The service MUST preserve truthful state, constrain further effects and use evaluated recovery or escalation when execution fails or its outcome is uncertain; retries MUST account for duplicate and partial effects.
+**Evidence:** Record scope, inputs, actual events, human observations, thresholds, results by tested need, limitations and the responsible owner.
 
-[Understanding and application](understanding/lgirs-4-4.md)
+[Understanding and application](understanding/lgirs-4-7.md)
 
-<a id="lgirs-4-5"></a>
-### 4.5 Supported portability and change assurance
+<a id="lgirs-4-8"></a>
+### 4.8 Failure and recovery
 
-**Reference:** LGIRS-4.5 · **Proposed local tier:** AA · **Product result:** Not evaluated
+**Reference:** LGIRS-4.8 · **Proposed local tier:** Essential protections · **Product result:** Not evaluated
 
-Changes to model, provider, prompt, retrieval, tool contract or oversight design MUST be evaluated against the declared behavioural and access expectations before affected release, with versioned limitations and rollback or alternative plans.
+**Human outcome:** I know what happens when work fails and can recover safely.
 
-[Understanding and application](understanding/lgirs-4-5.md)
+**The service must:** When execution, an agent, an oversight channel or its outcome is uncertain, the service MUST contain further effects, preserve truthful state and use a safe fallback or escalation. Retries MUST account for duplicate and partial effects. It MUST maintain protected action records, detect incidents and notify affected people where appropriate.
+
+**Annex I needs to test:** Test relevant Section VII functional needs and intersections across asking, supervising, approving, stopping, recovering and challenging; include cognition and privacy.
+
+**Met when:** Each tested failure or oversight outage prevents unsafe new effects, preserves truthful state and invokes the agreed recovery or escalation; records and applicable notifications are available.
+
+**Evidence:** Record scope, inputs, actual events, human observations, thresholds, results by tested need, limitations and the responsible owner.
+
+[Understanding and application](understanding/lgirs-4-8.md)
+
+<a id="lgirs-4-9"></a>
+### 4.9 Change and oversight continuity
+
+**Reference:** LGIRS-4.9 · **Proposed local tier:** Essential protections · **Product result:** Not evaluated
+
+**Human outcome:** I can depend on the service as its components and my circumstances change.
+
+**The service must:** The service MUST assess material model, prompt, tool, integration and oversight changes before affected release against behaviour, accessibility and recovery expectations. It MUST maintain versioned capability, intent and state contracts, human ownership, rollback or alternatives, and review longer-term effects including skill loss and changing roles.
+
+**Annex I needs to test:** Test relevant Section VII functional needs and intersections across asking, supervising, approving, stopping, recovering and challenging; include cognition and privacy.
+
+**Met when:** Before release each tested material change meets agreed behavioural, access and recovery thresholds, with a responsible human and a working rollback or alternative.
+
+**Evidence:** Record scope, inputs, actual events, human observations, thresholds, results by tested need, limitations and the responsible owner.
+
+[Understanding and application](understanding/lgirs-4-9.md)
 
 ## 5. Satisfactory
 
-Agentic experiences must help people achieve their intended outcomes with appropriate quality, time and effort, while respecting their dignity, identity, preferences and control. Success must account for the work transferred to the human, including checking, correcting, supervising and recovering.
+**I get what I came for, with dignity and no less opportunity than anyone else.**
 
-<a id="lgirs-5-1"></a>
-### 5.1 Correct and useful intended outcomes
+People with different needs, preferences and circumstances can achieve their purpose with comparable confidence, dignity, control and effort, without being made to feel lesser.
 
-**Reference:** LGIRS-5.1 · **Proposed local tier:** A · **Product result:** Not evaluated
+<a id="lgirs-5-6"></a>
+### 5.6 Useful outcome
 
-Evaluation MUST establish whether the person's intended outcome is achieved correctly and usefully within the declared scope, distinguishing generated output, administrative completion and actual benefit.
+**Reference:** LGIRS-5.6 · **Proposed local tier:** Essential protections · **Product result:** Not evaluated
 
-[Understanding and application](understanding/lgirs-5-1.md)
+**Human outcome:** I get the result I came for, and it works for my circumstances.
 
-<a id="lgirs-5-2"></a>
-### 5.2 Total human burden and appropriate pace
+**The service must:** The service MUST establish the person’s intended purpose and material constraints, support a correct and useful outcome, and identify when the purpose remains unmet or cannot be verified.
 
-**Reference:** LGIRS-5.2 · **Proposed local tier:** AA · **Product result:** Not evaluated
+**Annex I needs to test:** Test relevant Section VII functional needs and intersections across asking, supervising, approving, stopping, recovering and challenging; include cognition and privacy.
 
-Evaluation MUST include the person's total relevant effort and time across delegation, waiting, supervision, verification, correction and recovery, with the comparison and uncertainty stated.
+**Met when:** The actual outcome meets pre-agreed correctness, usefulness and access thresholds for each evaluated need and route; completion flags alone are insufficient.
 
-[Understanding and application](understanding/lgirs-5-2.md)
+**Evidence:** Record scope, inputs, actual events, human observations, thresholds, results by tested need, limitations and the responsible owner.
 
-<a id="lgirs-5-3"></a>
-### 5.3 Choice, preferences and assistance
+[Understanding and application](understanding/lgirs-5-6.md)
 
-**Reference:** LGIRS-5.3 · **Proposed local tier:** A · **Product result:** Not evaluated
+<a id="lgirs-5-7"></a>
+### 5.7 Proportionate effort and restraint
 
-The experience MUST support relevant choices of pace, presentation, assistance and delegation within real service constraints, with workable alternatives and explicit limits.
+**Reference:** LGIRS-5.7 · **Proposed local tier:** Essential protections · **Product result:** Not evaluated
 
-[Understanding and application](understanding/lgirs-5-3.md)
+**Human outcome:** I can get the benefit without unnecessary work, pressure or resource use.
 
-<a id="lgirs-5-4"></a>
-### 5.4 Dignity and comparable opportunity
+**The service must:** The service MUST minimise avoidable waiting, checking, correction, repeated explanation and recovery; ask and show only what is needed; and assess and reduce avoidable environmental cost. It MUST consider whether agency improves on an appropriate non-agent route.
 
-**Reference:** LGIRS-5.4 · **Proposed local tier:** A · **Product result:** Not evaluated
+**Annex I needs to test:** Test relevant Section VII functional needs and intersections across asking, supervising, approving, stopping, recovering and challenging; include cognition and privacy.
 
-Evaluation MUST examine material differences in dignity, privacy, control, service quality and opportunity across relevant access routes and affected groups; favourable averages MUST NOT erase a serious excluded outcome.
+**Met when:** Total effort and environmental measures meet the pre-agreed thresholds for each evaluated need and route and the non-agent comparison uses the same task-quality standard.
 
-[Understanding and application](understanding/lgirs-5-4.md)
+**Evidence:** Record scope, inputs, actual events, human observations, thresholds, results by tested need, limitations and the responsible owner.
 
-<a id="lgirs-5-5"></a>
-### 5.5 Experience evidence and continuous improvement
+[Understanding and application](understanding/lgirs-5-7.md)
 
-**Reference:** LGIRS-5.5 · **Proposed local tier:** AA · **Product result:** Not evaluated
+<a id="lgirs-5-8"></a>
+### 5.8 Choice and quality of interaction
 
-The service evaluation MUST collect proportionate accessible evidence about whether the experience met people's needs and reasons, connect findings to owned improvement work and preserve contrary evidence and study limitations.
+**Reference:** LGIRS-5.8 · **Proposed local tier:** Essential protections · **Product result:** Not evaluated
 
-[Understanding and application](understanding/lgirs-5-5.md)
+**Human outcome:** I can work at my pace, express my own judgement and choose how I interact.
+
+**The service must:** The service MUST support relevant choices of pace, presentation, assistance and delegation, respect the person’s judgement and expression, and make language, rhythm and presentation clear and appropriate.
+
+**Annex I needs to test:** Test relevant Section VII functional needs and intersections across asking, supervising, approving, stopping, recovering and challenging; include cognition and privacy.
+
+**Met when:** Tested choices work in practice, preserve relevant context and meet pre-agreed interaction and access thresholds without overriding the person’s judgement.
+
+**Evidence:** Record scope, inputs, actual events, human observations, thresholds, results by tested need, limitations and the responsible owner.
+
+[Understanding and application](understanding/lgirs-5-8.md)
+
+<a id="lgirs-5-9"></a>
+### 5.9 Dignity and comparable experience
+
+**Reference:** LGIRS-5.9 · **Proposed local tier:** Essential protections · **Product result:** Not evaluated
+
+**Human outcome:** I am treated with dignity and have a comparable opportunity to achieve my purpose.
+
+**The service must:** The service MUST provide comparable access, control, privacy and service quality across relevant needs and routes; avoid unnecessary disclosure, repeated explanation, delay or dependency; and address material disadvantage to users and other affected people.
+
+**Annex I needs to test:** Test relevant Section VII functional needs and intersections across asking, supervising, approving, stopping, recovering and challenging; include cognition and privacy.
+
+**Met when:** Each tested need and route meets the independent minimum and agreed comparable-experience thresholds; a serious shortfall for any tested group is Not met.
+
+**Evidence:** Record scope, inputs, actual events, human observations, thresholds, results by tested need, limitations and the responsible owner.
+
+[Understanding and application](understanding/lgirs-5-9.md)

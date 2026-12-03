@@ -1,6 +1,6 @@
 # Epistemic & Data Integrity
 
-Informative implementation guidance · LGIRS-1.4, LGIRS-3.2–3.3 and LGIRS-4.1–4.2
+Informative implementation guidance · LGIRS-1.9, LGIRS-3.7 and LGIRS-4.6–4.7
 
 Epistemic integrity concerns the relationship between available evidence and the claims or actions derived from it. Data integrity also concerns whether information and its context survive collection, transformation, retrieval and use without undetected corruption. A clean file can contain a false claim; a trustworthy source can be retrieved for the wrong question.
 

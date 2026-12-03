@@ -1,6 +1,6 @@
 # Worked examples and applications
 
-All examples are fictional design cases. Benefits are reasoned hypotheses, not observed performance, participant testimony or proof that LGIR+S outperforms WCAG. A narrow interface review is not the whole of POUR, WCAG or inclusive design.
+All examples are fictional design cases. Benefits are hypotheses, not observed performance, participant testimony or proof of superiority.
 
 | Example | Application |
 | --- | --- |

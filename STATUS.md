@@ -1,8 +1,8 @@
 # Status of this document set
 
-Double-FW Editor's Draft 0.1.0 · 20 November 2026
+Double-FW Editor's Draft 0.2.0 · 3 December 2026
 
-The owner requested a dedicated LGIR+S knowledge base. The Agentic Robustness definition is retained exactly from Gareth Ford Williams's contribution. The Satisfactory definition and the detailed specification are editorial development following that request. The 25 candidate criteria, tier assignments, techniques, crosswalks and probes require review and pilot evidence.
+The owner requested a dedicated LGIR+S knowledge base. The Agentic Robustness definition is retained exactly from Gareth Ford Williams's contribution. The revised Satisfactory definition is owner-approved; the detailed specification remains editorial development. The 20 candidate criteria, tier assignments, techniques, crosswalks and probes require review and pilot evidence.
 
 Normative-style wording is scoped to a voluntarily selected local pilot. It is not a claim that external standards, legislation, W3C or IETF impose these agentic criteria. No new standards organisation, working group, endorsement, Recommendation status or validated conformance programme is asserted.
 

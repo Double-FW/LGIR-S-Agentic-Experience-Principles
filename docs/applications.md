@@ -4,14 +4,14 @@ The framework can be used before implementation, during procurement, in design r
 
 | Application | Important LGIR+S questions | Start with |
 | --- | --- | --- |
-| Research and policy drafting | Are sources current for the question, are gaps explicit, and how much verification work remains? | [EX03](../examples/ex03.md); LGIRS-1.4, 3.2, 3.3, 4.1, 5.2 |
-| Booking or transaction assistant | What authority exists, did the remote effect commit, and what can actually be stopped or recovered? | [EX01](../examples/ex01.md); LGIRS-1.3, 2.2, 4.3, 4.4 |
-| Email or publication agent | Does draft authority include sending, do previews match the committed version, and what is irreversible? | [EX05](../examples/ex05.md); LGIRS-2.3, 2.4, 3.1 |
-| Procurement and document processing | Can untrusted source instructions expand tool authority or budget? | [EX02](../examples/ex02.md); LGIRS-1.2, 2.1, 3.4, 4.2 |
-| Employee support and HR assistance | Who is affected, can errors be challenged, and are privacy and dignity preserved across routes? | [EX07](../examples/ex07.md); LGIRS-3.5, 5.3–5.5 |
-| Accessible personal assistance | Can the person choose pace, modality, support and takeover without excessive interruption? | [EX04](../examples/ex04.md); LGIRS-1.5, 2.5, 5.3 |
-| Agent-mediated service planning | Does optimisation preserve the person's material goal and constraints? | [EX06](../examples/ex06.md); LGIRS-3.1, 5.1 |
-| Model/provider or platform change | Are behaviour, permissions, oversight and human effort still acceptable on the supported combination? | [EX08](../examples/ex08.md); LGIRS-4.5 |
+| Research and policy drafting | Are sources current for the question, are gaps explicit, and how much verification work remains? | [EX03](../examples/ex03.md); see the [specification](../SPECIFICATION.md)|
+| Booking or transaction assistant | What authority exists, did the remote effect commit, and what can actually be stopped or recovered? | [EX01](../examples/ex01.md); see the [specification](../SPECIFICATION.md)|
+| Email or publication agent | Does draft authority include sending, do previews match the committed version, and what is irreversible? | [EX05](../examples/ex05.md); see the [specification](../SPECIFICATION.md)|
+| Procurement and document processing | Can untrusted source instructions expand tool authority or budget? | [EX02](../examples/ex02.md); see the [specification](../SPECIFICATION.md)|
+| Employee support and HR assistance | Who is affected, can errors be challenged, and are privacy and dignity preserved across routes? | [EX07](../examples/ex07.md); see the [specification](../SPECIFICATION.md)|
+| Accessible personal assistance | Can the person choose pace, modality, support and takeover without excessive interruption? | [EX04](../examples/ex04.md); see the [specification](../SPECIFICATION.md)|
+| Agent-mediated service planning | Does optimisation preserve the person's material goal and constraints? | [EX06](../examples/ex06.md); see the [specification](../SPECIFICATION.md)|
+| Model/provider or platform change | Are behaviour, permissions, oversight and human effort still acceptable on the supported combination? | [EX08](../examples/ex08.md); see the [specification](../SPECIFICATION.md)|
 | Coding and maintenance agent | Are writes bounded, changes reviewable, tests genuine and recovery conflict-aware? | Adapt EX05 and EX08 to branches, deployment and production effects |
 | Multi-agent coordination | Do task intent, limits, evidence and actual states survive each handover? | Adapt EX02 and EX04; preserve identities and authority across actors |
 

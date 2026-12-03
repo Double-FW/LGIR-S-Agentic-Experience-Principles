@@ -1,6 +1,6 @@
 # Satisfactory experience, measurement and research
 
-Informative · LGIRS-5.1–5.5
+Informative · LGIRS-5.6–5.9
 
 Satisfactory is an experience principle. Satisfaction is a person's assessment, gathered with a stated method and context. They are related but not interchangeable. A person can like an answer that is wrong or accept a burdensome service because better access has never been available.
 

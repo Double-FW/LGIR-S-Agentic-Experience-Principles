@@ -188,7 +188,8 @@
             "enum": [
               "irreversible",
               "unknown",
-              "not_applicable"
+              "not_applicable",
+              "compensatable"
             ]
           }
         }
@@ -197,6 +198,67 @@
         "properties": {
           "can_undo": {
             "const": false
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "execution_status": {
+            "const": "compensated"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "effect_status": {
+            "enum": [
+              "compensated",
+              "residual"
+            ]
+          },
+          "evidence": {
+            "minItems": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "execution_status": {
+            "const": "partially_completed"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "effect_status": {
+            "enum": [
+              "partial"
+            ]
+          },
+          "evidence": {
+            "minItems": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "execution_status": {
+            "const": "closed_with_residual_effect"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "effect_status": {
+            "enum": [
+              "residual"
+            ]
           }
         }
       }

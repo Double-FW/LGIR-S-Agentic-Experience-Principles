@@ -1,6 +1,6 @@
 # Execution & Architectural Compatibility
 
-Informative implementation guidance · LGIRS-2.1–2.5 and LGIRS-4.3–4.5
+Informative implementation guidance · LGIRS-2.6–2.9 and LGIRS-4.8–4.9
 
 Reliable execution requires more than well-formed tool calls. The system must know the intended effect, the authority to attempt it, the observed outcome and how partial or uncertain effects will be handled.
 

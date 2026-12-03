@@ -1,5 +1,13 @@
 # Changes
 
+## 0.2.0 — 3 December 2026
+
+- Reorganised the draft around human outcomes, twenty criteria and comparable experience; retained the exact owner-supplied Robust definition.
+- Added Annex I integration scope, Rams crosswalk, non-agent route, essential protections and a criterion migration map.
+- Strengthened synthetic operation-record invariants and corresponding schema and regression checks.
+- Examples and probes remain Not evaluated; no real agent or participant evidence is claimed.
+
+
 ## 0.1.0 — 20 November 2026 — Editor's Draft
 
 - Prepared the dedicated LGIR+S principles and candidate specification.

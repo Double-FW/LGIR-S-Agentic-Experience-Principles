@@ -4,7 +4,7 @@
 
 Read README, STATUS, SPECIFICATION, the relevant Understanding pages, implementation guidance and source records. This is a Double-FW editorial draft, not a W3C publication or an adopted operational policy. The request to prepare repository contents does not by itself publish a repository, configure services or authenticate product results.
 
-Keep the exact owner-supplied Agentic Robustness definition intact unless the owner authorises a change. Preserve the distinction between four enabling principles and the overarching Satisfactory experience principle. LGIR+S adds explicit agentic questions; do not claim it replaces WCAG or has demonstrated superiority. A/AA are proposed local priorities, not WCAG or validated agentic conformance levels.
+Keep the exact owner-supplied Agentic Robustness definition intact unless the owner authorises a change. Preserve the distinction between four enabling principles and the overarching Satisfactory experience principle. Start with human outcomes; use Annex I and Rams as lenses across the principles. Do not claim superiority. Essential protections cannot be deferred; context-specific additional measures are not a conformance ladder.
 
 ## Why these principles are relevant to agents
 
@@ -60,3 +60,7 @@ Distinguish documentation prepared, source checked, local tests run, product eva
 ## Hugging Face export
 
 The weekly publisher and its [setup instructions](huggingface/SETUP.md) preserve canonical records, source identity, draft qualifications and fictional-example status. Publish only the approved public snapshot and fixed destination. A passing structural check does not demonstrate agent performance. Verify actual workflow and destination results before reporting a completed sync.
+
+## Comparable outcomes and alternative routes
+
+Provide a non-agent route to an equivalent service outcome, including human support where needed. Compare each tested need and route against an independent minimum and representative best-served reference. A serious shortfall is Not met; require remedy, restriction or no release. Missing evidence is Not evaluated or Inconclusive. Keep testing plans separate from actual observations.

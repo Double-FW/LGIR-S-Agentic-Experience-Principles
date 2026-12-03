@@ -38,3 +38,12 @@ Double-FW materials inform the local methods and intended outcomes. A preferred 
 The owner-supplied Agentic Robustness definition is attributed in data/framework.json and the specification. Other detailed wording is editorial synthesis prepared for this project. Examples are fictional; no external case-study effectiveness is implied.
 
 No unpublished glossary, private Double-FW repository, personal Library locator or account credential is required. No full third-party standard is bundled.
+
+## Sources checked for the 0.2.0 revision
+
+- [EAA Annex I](https://eur-lex.europa.eu/eli/dir/2019/882/oj): functional performance criteria and their relationship with other sections.
+- [Dieter Rams's ten principles](https://www.vitsoe.com/gb/about/good-design): source of the design lens; applications here are paraphrased interpretations.
+- [OWASP Top 10 for Agentic Applications 2026](https://genai.owasp.org/top-10-for-agentic-applications-2026/): security context.
+- [EU AI Act Article 14](https://eur-lex.europa.eu/eli/reg/2024/1689/oj): oversight of high-risk AI systems.
+
+These sources were checked on 3 December 2026. Their presence does not establish legal applicability or a product assessment.

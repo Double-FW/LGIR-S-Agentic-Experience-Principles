@@ -1,6 +1,6 @@
 {
   "title": "LGIR+S agentic accessibility function-to-guidance routing map",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "prepared": "2026-11-20",
   "language": "en-GB",
   "status": "editorial retrieval and routing resource; not normative requirements",
@@ -352,10 +352,11 @@
       "choice_control": "Offer supported, accessible modes; preserve meaning, speaker turns and task context when switching.",
       "evidence_to_check": "Check comprehension, transcription errors, turn-taking, modality switching and task completion.",
       "relevant_lgirs_criteria": [
-        "LGIRS-1.1",
-        "LGIRS-1.5",
-        "LGIRS-2.5",
-        "LGIRS-5.3"
+        "LGIRS-1.6",
+        "LGIRS-1.8",
+        "LGIRS-5.8",
+        "LGIRS-2.8",
+        "LGIRS-2.9"
       ],
       "primary_repo_ids": [
         "chatbots",
@@ -390,10 +391,10 @@
       "choice_control": "Provide timely text access, speaker attribution, relevant sound cues and uncertainty markers.",
       "evidence_to_check": "Check omissions, names/numbers, synchronisation, correction, latency and task outcomes.",
       "relevant_lgirs_criteria": [
-        "LGIRS-1.3",
-        "LGIRS-1.4",
-        "LGIRS-3.3",
-        "LGIRS-4.1"
+        "LGIRS-1.8",
+        "LGIRS-1.9",
+        "LGIRS-3.7",
+        "LGIRS-4.6"
       ],
       "primary_repo_ids": [
         "captions"
@@ -428,10 +429,11 @@
       "choice_control": "Route to caption/subtitle guidance; preserve meaningful speech, speaker identity, sound information and timing.",
       "evidence_to_check": "Check accuracy, completeness, synchronisation, non-speech sound and delivery by asset/platform.",
       "relevant_lgirs_criteria": [
-        "LGIRS-1.1",
-        "LGIRS-1.5",
-        "LGIRS-4.5",
-        "LGIRS-5.1"
+        "LGIRS-1.6",
+        "LGIRS-1.8",
+        "LGIRS-5.8",
+        "LGIRS-4.9",
+        "LGIRS-5.6"
       ],
       "primary_repo_ids": [
         "captions"
@@ -464,10 +466,9 @@
       "choice_control": "Describe decision-relevant visual information accurately; distinguish observation from inference.",
       "evidence_to_check": "Check essential details, relationships, timing, factuality and access to alternatives.",
       "relevant_lgirs_criteria": [
-        "LGIRS-1.4",
-        "LGIRS-3.2",
-        "LGIRS-3.3",
-        "LGIRS-5.1"
+        "LGIRS-1.9",
+        "LGIRS-3.7",
+        "LGIRS-5.6"
       ],
       "primary_repo_ids": [
         "audio_description",
@@ -501,10 +502,13 @@
       "choice_control": "Use headings, landmarks, labels, reading order and stable references; preserve context and entered data.",
       "evidence_to_check": "Check screen-reader and keyboard routes, focus, state, orientation and resumption.",
       "relevant_lgirs_criteria": [
-        "LGIRS-1.1",
-        "LGIRS-1.3",
-        "LGIRS-1.5",
-        "LGIRS-4.3"
+        "LGIRS-1.6",
+        "LGIRS-1.8",
+        "LGIRS-5.8",
+        "LGIRS-2.6",
+        "LGIRS-4.6",
+        "LGIRS-4.8",
+        "LGIRS-4.9"
       ],
       "primary_repo_ids": [
         "qa",
@@ -541,10 +545,9 @@
       "choice_control": "Offer structured alternatives preserving values, relationships, spatial context and uncertainty.",
       "evidence_to_check": "Check data equivalence, labels, scale, source, uncertainty and decision usability.",
       "relevant_lgirs_criteria": [
-        "LGIRS-1.4",
-        "LGIRS-3.2",
-        "LGIRS-3.3",
-        "LGIRS-5.1"
+        "LGIRS-1.9",
+        "LGIRS-3.7",
+        "LGIRS-5.6"
       ],
       "primary_repo_ids": [
         "charts"
@@ -580,10 +583,10 @@
       "choice_control": "Use accessible structure, links, reading order, text alternatives, readable typography and suitable formats.",
       "evidence_to_check": "Check structure, tables, links, images, meaning, language and format compatibility.",
       "relevant_lgirs_criteria": [
-        "LGIRS-1.1",
-        "LGIRS-2.3",
-        "LGIRS-3.1",
-        "LGIRS-3.5"
+        "LGIRS-1.6",
+        "LGIRS-2.7",
+        "LGIRS-3.6",
+        "LGIRS-3.9"
       ],
       "primary_repo_ids": [
         "documents",
@@ -620,11 +623,11 @@
       "choice_control": "Preserve facts, actions, consequences and choices; make transformations and original meaning inspectable.",
       "evidence_to_check": "Check meaning preservation, controls, reversibility and critical-information comprehension.",
       "relevant_lgirs_criteria": [
-        "LGIRS-3.1",
-        "LGIRS-3.2",
-        "LGIRS-3.3",
-        "LGIRS-3.4",
-        "LGIRS-5.3"
+        "LGIRS-3.6",
+        "LGIRS-3.7",
+        "LGIRS-4.9",
+        "LGIRS-5.8",
+        "LGIRS-2.9"
       ],
       "primary_repo_ids": [
         "cognitive_ux",
@@ -660,11 +663,14 @@
       "choice_control": "Support applicable keyboard, switch, text, speech and AT paths; preserve content across mode changes.",
       "evidence_to_check": "Check parity, input errors, correction, focus/turn retention and device/AT combinations.",
       "relevant_lgirs_criteria": [
-        "LGIRS-1.5",
-        "LGIRS-2.3",
-        "LGIRS-3.4",
-        "LGIRS-4.3",
-        "LGIRS-5.3"
+        "LGIRS-1.8",
+        "LGIRS-5.8",
+        "LGIRS-2.7",
+        "LGIRS-4.9",
+        "LGIRS-2.6",
+        "LGIRS-4.6",
+        "LGIRS-4.8",
+        "LGIRS-2.9"
       ],
       "primary_repo_ids": [
         "qa",
@@ -699,11 +705,12 @@
       "choice_control": "Provide supported alternatives to precision, repeated effort and time pressure; make action state clear.",
       "evidence_to_check": "Check keyboard/switch/voice routes as applicable, target size, accidental activation, timing and recovery.",
       "relevant_lgirs_criteria": [
-        "LGIRS-1.5",
-        "LGIRS-2.2",
-        "LGIRS-4.4",
-        "LGIRS-5.2",
-        "LGIRS-5.3"
+        "LGIRS-1.8",
+        "LGIRS-5.8",
+        "LGIRS-2.8",
+        "LGIRS-4.8",
+        "LGIRS-5.7",
+        "LGIRS-2.9"
       ],
       "primary_repo_ids": [
         "qa"
@@ -739,12 +746,12 @@
       "choice_control": "Show errors in context, preserve entries and distinguish draft, saved, submitted and confirmed states.",
       "evidence_to_check": "Check labels, error focus, persistence, confirmation, duplicates and actual service outcome.",
       "relevant_lgirs_criteria": [
-        "LGIRS-1.3",
-        "LGIRS-2.1",
-        "LGIRS-2.3",
-        "LGIRS-3.1",
-        "LGIRS-4.4",
-        "LGIRS-5.1"
+        "LGIRS-1.8",
+        "LGIRS-2.6",
+        "LGIRS-2.7",
+        "LGIRS-3.6",
+        "LGIRS-4.8",
+        "LGIRS-5.6"
       ],
       "primary_repo_ids": [
         "qa",
@@ -780,12 +787,13 @@
       "choice_control": "Show goal, manageable steps, dependencies and next action; support pause and return.",
       "evidence_to_check": "Check orientation, recall burden, completion, resumption accuracy and total human effort.",
       "relevant_lgirs_criteria": [
-        "LGIRS-1.3",
-        "LGIRS-2.5",
-        "LGIRS-3.1",
-        "LGIRS-3.4",
-        "LGIRS-5.2",
-        "LGIRS-5.3"
+        "LGIRS-1.8",
+        "LGIRS-2.8",
+        "LGIRS-3.6",
+        "LGIRS-4.9",
+        "LGIRS-5.8",
+        "LGIRS-5.7",
+        "LGIRS-2.9"
       ],
       "primary_repo_ids": [
         "cognitive_ux",
@@ -821,10 +829,10 @@
       "choice_control": "Expose accurate, prioritised state through accessible routes; distinguish estimates from observed events.",
       "evidence_to_check": "Check AT announcements, persistence, priority, interruption and event/message consistency.",
       "relevant_lgirs_criteria": [
-        "LGIRS-1.3",
-        "LGIRS-1.5",
-        "LGIRS-3.3",
-        "LGIRS-5.2"
+        "LGIRS-1.8",
+        "LGIRS-5.8",
+        "LGIRS-3.7",
+        "LGIRS-5.7"
       ],
       "primary_repo_ids": [
         "qa",
@@ -861,12 +869,12 @@
       "choice_control": "Offer user-controlled pace, motion, sound, density and timing settings where relevant.",
       "evidence_to_check": "Check timing, distraction, fatigue, lost work, recovery and task quality in varied conditions.",
       "relevant_lgirs_criteria": [
-        "LGIRS-1.5",
-        "LGIRS-2.2",
-        "LGIRS-2.5",
-        "LGIRS-3.4",
-        "LGIRS-5.2",
-        "LGIRS-5.3"
+        "LGIRS-1.8",
+        "LGIRS-5.8",
+        "LGIRS-2.8",
+        "LGIRS-4.9",
+        "LGIRS-5.7",
+        "LGIRS-2.9"
       ],
       "primary_repo_ids": [
         "cognitive_ux",
@@ -903,11 +911,12 @@
       "choice_control": "Apply explicit, authorised preferences; show scope, duration, storage and limits.",
       "evidence_to_check": "Check persistence, override, removal, minimisation and outcome parity.",
       "relevant_lgirs_criteria": [
-        "LGIRS-2.1",
-        "LGIRS-3.4",
-        "LGIRS-4.1",
-        "LGIRS-5.3",
-        "LGIRS-5.4"
+        "LGIRS-2.6",
+        "LGIRS-4.9",
+        "LGIRS-5.8",
+        "LGIRS-4.6",
+        "LGIRS-2.9",
+        "LGIRS-5.9"
       ],
       "primary_repo_ids": [
         "data_ethics",
@@ -944,13 +953,13 @@
       "choice_control": "Present comparable attributes, material trade-offs, assumptions and uncertainty.",
       "evidence_to_check": "Check completeness, ordering effects, comprehension, access to detail and alignment with stated priorities.",
       "relevant_lgirs_criteria": [
-        "LGIRS-1.4",
-        "LGIRS-2.3",
-        "LGIRS-3.1",
-        "LGIRS-3.2",
-        "LGIRS-3.3",
-        "LGIRS-5.3",
-        "LGIRS-5.4"
+        "LGIRS-1.9",
+        "LGIRS-2.7",
+        "LGIRS-3.6",
+        "LGIRS-3.7",
+        "LGIRS-5.8",
+        "LGIRS-2.9",
+        "LGIRS-5.9"
       ],
       "primary_repo_ids": [
         "charts",
@@ -988,11 +997,12 @@
       "choice_control": "Enforce authority at action boundaries; show accessible preview; preserve actual decision and event records.",
       "evidence_to_check": "Check permissions, scope, amount/recipient, expiry, approval and outcome reconciliation.",
       "relevant_lgirs_criteria": [
-        "LGIRS-2.1",
-        "LGIRS-2.3",
-        "LGIRS-3.1",
-        "LGIRS-4.3",
-        "LGIRS-4.4"
+        "LGIRS-2.6",
+        "LGIRS-2.7",
+        "LGIRS-3.6",
+        "LGIRS-4.6",
+        "LGIRS-4.8",
+        "LGIRS-4.9"
       ],
       "primary_repo_ids": [
         "eu_ai_act",
@@ -1030,12 +1040,11 @@
       "choice_control": "Distinguish stop request from confirmed cessation; report committed effects and supported recovery.",
       "evidence_to_check": "Check latency, queued work, partial effects, duplicate retries, resume state and actual status.",
       "relevant_lgirs_criteria": [
-        "LGIRS-1.3",
-        "LGIRS-2.2",
-        "LGIRS-2.4",
-        "LGIRS-2.5",
-        "LGIRS-4.4",
-        "LGIRS-5.2"
+        "LGIRS-1.8",
+        "LGIRS-2.8",
+        "LGIRS-3.6",
+        "LGIRS-4.8",
+        "LGIRS-5.7"
       ],
       "primary_repo_ids": [
         "chatbots",
@@ -1071,11 +1080,12 @@
       "choice_control": "Provide accessible route to responsible human; transfer only relevant authorised context and explain wait/next step.",
       "evidence_to_check": "Check transfer success, context accuracy, privacy, wait status and human ability to act.",
       "relevant_lgirs_criteria": [
-        "LGIRS-2.5",
-        "LGIRS-3.5",
-        "LGIRS-5.1",
-        "LGIRS-5.3",
-        "LGIRS-5.4"
+        "LGIRS-2.8",
+        "LGIRS-3.9",
+        "LGIRS-5.6",
+        "LGIRS-5.8",
+        "LGIRS-2.9",
+        "LGIRS-5.9"
       ],
       "primary_repo_ids": [
         "chatbots",
@@ -1113,11 +1123,13 @@
       "choice_control": "Prefer task-relevant declared preferences; state purpose/retention; support correction, revocation and deletion.",
       "evidence_to_check": "Check necessity, purpose, authority, security, access, retention and equivalent routes without profiling.",
       "relevant_lgirs_criteria": [
-        "LGIRS-2.1",
-        "LGIRS-3.4",
-        "LGIRS-4.1",
-        "LGIRS-5.4",
-        "LGIRS-5.5"
+        "LGIRS-2.6",
+        "LGIRS-4.9",
+        "LGIRS-5.8",
+        "LGIRS-4.6",
+        "LGIRS-5.9",
+        "LGIRS-5.6",
+        "LGIRS-5.7"
       ],
       "primary_repo_ids": [
         "data_ethics"
@@ -1155,9 +1167,11 @@
       "choice_control": "Use functional performance and task context; state source, population, date, method, uncertainty and limits.",
       "evidence_to_check": "Check who is missing, privacy, intersectionality, task outcomes and decision impact.",
       "relevant_lgirs_criteria": [
-        "LGIRS-3.3",
-        "LGIRS-5.4",
-        "LGIRS-5.5"
+        "LGIRS-3.7",
+        "LGIRS-5.9",
+        "LGIRS-5.6",
+        "LGIRS-5.7",
+        "LGIRS-5.8"
       ],
       "primary_repo_ids": [
         "demographics"
@@ -1194,11 +1208,11 @@
       "choice_control": "Offer accessible voluntary feedback; keep activity, satisfaction, outcome and conformance evidence distinct.",
       "evidence_to_check": "Check coverage, non-completion, burden, reasons, accessibility and study limits.",
       "relevant_lgirs_criteria": [
-        "LGIRS-3.3",
-        "LGIRS-5.1",
-        "LGIRS-5.2",
-        "LGIRS-5.4",
-        "LGIRS-5.5"
+        "LGIRS-3.7",
+        "LGIRS-5.6",
+        "LGIRS-5.7",
+        "LGIRS-5.9",
+        "LGIRS-5.8"
       ],
       "primary_repo_ids": [
         "eaa",
@@ -1235,11 +1249,11 @@
       "choice_control": "Route to caption, AD, production and applicable delivery guidance; verify feature at asset/language/platform level.",
       "evidence_to_check": "Check feature availability, quality, synchronisation, platform behaviour and viewer outcome.",
       "relevant_lgirs_criteria": [
-        "LGIRS-1.1",
-        "LGIRS-1.3",
-        "LGIRS-3.4",
-        "LGIRS-4.5",
-        "LGIRS-5.1"
+        "LGIRS-1.6",
+        "LGIRS-1.8",
+        "LGIRS-4.9",
+        "LGIRS-5.8",
+        "LGIRS-5.6"
       ],
       "primary_repo_ids": [
         "captions",
@@ -1276,12 +1290,12 @@
       "choice_control": "Consider mechanics, sensory demands, information, social participation, motion and safety; preserve meaningful participation.",
       "evidence_to_check": "Check user-selected settings, reversibility, equivalent goals, device compatibility and comfort.",
       "relevant_lgirs_criteria": [
-        "LGIRS-1.2",
-        "LGIRS-2.1",
-        "LGIRS-3.4",
-        "LGIRS-4.5",
-        "LGIRS-5.3",
-        "LGIRS-5.4"
+        "LGIRS-1.7",
+        "LGIRS-2.6",
+        "LGIRS-4.9",
+        "LGIRS-5.8",
+        "LGIRS-2.9",
+        "LGIRS-5.9"
       ],
       "primary_repo_ids": [
         "games",
@@ -1319,11 +1333,12 @@
       "choice_control": "Present specific verified features and uncertainty; carry user-approved requirements and questions through the journey.",
       "evidence_to_check": "Check feature source/date, provider confirmation, journey-wide access and cancellation/handoff.",
       "relevant_lgirs_criteria": [
-        "LGIRS-1.4",
-        "LGIRS-2.3",
-        "LGIRS-3.3",
-        "LGIRS-3.5",
-        "LGIRS-5.3"
+        "LGIRS-1.9",
+        "LGIRS-2.7",
+        "LGIRS-3.7",
+        "LGIRS-3.9",
+        "LGIRS-5.8",
+        "LGIRS-2.9"
       ],
       "primary_repo_ids": [
         "accommodation"
@@ -1358,11 +1373,10 @@
       "choice_control": "Make identity and material expectations accessible; align claims with verified service behaviour.",
       "evidence_to_check": "Check claim evidence, consistency, comprehension and actual delivery.",
       "relevant_lgirs_criteria": [
-        "LGIRS-1.1",
-        "LGIRS-1.4",
-        "LGIRS-3.2",
-        "LGIRS-3.3",
-        "LGIRS-5.4"
+        "LGIRS-1.6",
+        "LGIRS-1.9",
+        "LGIRS-3.7",
+        "LGIRS-5.9"
       ],
       "primary_repo_ids": [
         "branding_cx"
@@ -1399,11 +1413,12 @@
       "choice_control": "Provide accessible processes and human routes; constrain disability/health information to its authorised purpose.",
       "evidence_to_check": "Check completion, abandonment, privacy, adjustment response and comparable opportunity.",
       "relevant_lgirs_criteria": [
-        "LGIRS-2.1",
-        "LGIRS-3.5",
-        "LGIRS-5.1",
-        "LGIRS-5.4",
-        "LGIRS-5.5"
+        "LGIRS-2.6",
+        "LGIRS-3.9",
+        "LGIRS-5.6",
+        "LGIRS-5.9",
+        "LGIRS-5.7",
+        "LGIRS-5.8"
       ],
       "primary_repo_ids": [
         "hr"
@@ -1438,11 +1453,12 @@
       "choice_control": "Use relevant disability-led sources; distinguish analysis from facts about real people; route editorial choices to accountable humans.",
       "evidence_to_check": "Check source provenance, perspective, stereotyping, permissions and whose voices are missing.",
       "relevant_lgirs_criteria": [
-        "LGIRS-1.4",
-        "LGIRS-3.2",
-        "LGIRS-3.3",
-        "LGIRS-5.4",
-        "LGIRS-5.5"
+        "LGIRS-1.9",
+        "LGIRS-3.7",
+        "LGIRS-5.9",
+        "LGIRS-5.6",
+        "LGIRS-5.7",
+        "LGIRS-5.8"
       ],
       "primary_repo_ids": [
         "drama",
@@ -1474,10 +1490,13 @@
       "choice_control": "Connect user-facing functions to human owners, resources, applicable guidance, evidence and review.",
       "evidence_to_check": "Check authority, scope, ownership, user participation, delivery evidence and unresolved barriers.",
       "relevant_lgirs_criteria": [
-        "LGIRS-2.1",
-        "LGIRS-3.2",
-        "LGIRS-4.5",
-        "LGIRS-5.5"
+        "LGIRS-2.6",
+        "LGIRS-3.7",
+        "LGIRS-4.9",
+        "LGIRS-5.6",
+        "LGIRS-5.7",
+        "LGIRS-5.8",
+        "LGIRS-5.9"
       ],
       "primary_repo_ids": [
         "policy",
