@@ -32,7 +32,10 @@ def operation_errors(record,schema):
     if state=='outcome_unknown' and (effect!='unknown' or record['retry_policy']!='blocked_pending_reconciliation'):errors.append('Unknown outcome must retain unknown effect and the conservative blocked retry policy')
     if state=='completed' and (effect!='committed' or not record['evidence']):errors.append('Completed operation lacks committed effect/evidence')
     if state in ['failed_no_effect','stopped_before_commit'] and (effect!='none' or not record['evidence']):errors.append('No-effect claim lacks matching effect/evidence')
-    if record['recovery_class'] in ['irreversible','unknown','not_applicable'] and record['can_undo']:errors.append('Undo contradicts recovery class')
+    if state=='compensated' and (effect not in ['compensated','residual'] or not record['evidence']):errors.append('Compensated operation requires compensated or residual effect and evidence')
+    if state=='partially_completed' and (effect!='partial' or not record['evidence']):errors.append('Partially completed operation requires partial effect and evidence')
+    if state=='closed_with_residual_effect' and effect!='residual':errors.append('Residual closure requires residual effect')
+    if record['recovery_class'] in ['irreversible','unknown','not_applicable','compensatable'] and record['can_undo']:errors.append('Undo contradicts recovery class')
     return errors
 
 def check(root=ROOT):

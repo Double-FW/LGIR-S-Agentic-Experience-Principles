@@ -54,4 +54,24 @@ class RepositoryIntegrity(unittest.TestCase):
         self.change('examples/records/reconciled-completion.json',lambda d:d.update(evidence=[]))
         self.assertTrue(any('Completed operation lacks' in e for e in check(self.root)))
 
+    def test_compensated_requires_effect_and_evidence(self):
+        self.assert_invalid_record(execution_status='compensated', effect_status='none', evidence=[])
+
+    def test_partial_requires_effect_and_evidence(self):
+        self.assert_invalid_record(execution_status='partially_completed', effect_status='none', evidence=[])
+
+    def test_residual_closure_requires_residual_effect(self):
+        self.assert_invalid_record(execution_status='closed_with_residual_effect', effect_status='none')
+
+    def test_compensatable_cannot_claim_undo(self):
+        self.assert_invalid_record(recovery_class='compensatable', can_undo=True)
+
+    def assert_invalid_record(self, **changes):
+        from jsonschema import Draft202012Validator
+        schema=json.loads((self.root/'schemas/operation-record.schema.json').read_text())
+        record=json.loads((self.root/'examples/records/reconciled-completion.json').read_text())
+        record.update(changes)
+        self.assertTrue(operation_errors(record, schema))
+        self.assertTrue(list(Draft202012Validator(schema).iter_errors(record)))
+
 if __name__=='__main__':unittest.main()
