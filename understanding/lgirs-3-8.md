@@ -20,6 +20,10 @@ This is a rationale to investigate, not a measured effectiveness claim. Confirm 
 
 Apply across relevant people, roles, routes and the complete delegated task; record exclusions and uncertainties.
 
+At asking, taking part and approving, test whether people can recognise the agent, its limits and the real choice without misleading cues or pressure.
+
+Select relevant activities and people using the [activities and roles map](../docs/evaluation-and-claims.md#activities-and-roles).
+
 ## Implementation approach
 
 Define applicable duties, action boundaries, responsibilities and evidence before implementation. Use the detailed requirement and evaluation method to select controls.

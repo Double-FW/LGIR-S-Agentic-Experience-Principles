@@ -17,11 +17,22 @@ LGIR+S is an editorial proposal. Its completeness, criterion reliability, tier a
 
 ## Proposed staged research
 
-Start with expert review of scope, terminology and criterion clarity, including disability/accessibility, engineering, security, research and relevant governance expertise. Use fictional desk cases to find ambiguities, while stating that desk review is not real-world validation.
+Start with expert review of scope, terminology and criterion clarity, including disability/accessibility, engineering, security, research and relevant governance expertise. Use the following fictional desk cases to find ambiguities and plan participant studies.
+
+### First pilot scenarios
+
+1. Use the [live workshop](../examples/ex09.md) to test whether people can contribute while a decision is open, whether others can challenge the use of their words and what happens when help arrives late.
+2. Use the [shared design model](../examples/ex10.md) to test whether a designer can direct and independently verify a change, retain authorship and obtain correction when someone else’s work is affected.
+
+Give two reviewers the same scenario setup, roles, constraints and simulated failure. Ask them to work independently with the [activity map](evaluation-and-claims.md#activities-and-roles) and [assessment record](../templates/assessment-record.md) before discussing the worked analysis. Compare the failures each identifies, the evidence each requests and where they interpret a principle differently. If assessing what the documentation changes add, agree the previous documentation or existing method used for comparison and keep the scenario and evidence consistent.
+
+Then walk through the scenarios with people who direct the agent, receive its outputs or are affected by its actions. Agree access routes, pace, breaks, chosen support and the time available to act. Ask participants to explain each first-person expectation in their own words. Record misunderstandings across relevant access needs and languages. Before testing outcomes, agree what would count as a meaningful disadvantage for each role and record any disagreement. Include what participants could do, what happened and their own accounts as distinct findings.
 
 Next, undertake a bounded prototype pilot with defined tasks, appropriate accessible recruitment and consent, predeclared outcomes and an ethical comparison. Keep applicable accessibility and safety requirements in every condition. Account for task differences, familiarity, learning/order effects and model variability.
 
 Report adverse outcomes, exclusion, non-response and participant burden. Include people who could not enter or complete the main route where practicable. Do not generalise a small self-selected study to all disabled people or every model. Publish aggregate findings and method limitations without personal operational records.
+
+Report whether the documentation helped reviewers recognise failures and ask for evidence separately from whether an implemented design improved people’s experiences. Desk exercises can inform the former. The latter needs evidence from the scoped design and people affected by it.
 
 Then examine repeated use and changes over time: whether trust stays calibrated, people retain control, corrections feed back into the service and model/tool updates cause regressions. Material changes should lead to re-evaluation, not an assertion of evergreen robustness.
 

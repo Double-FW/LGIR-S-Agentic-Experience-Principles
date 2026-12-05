@@ -20,6 +20,10 @@ This is a rationale to investigate, not a measured effectiveness claim. Confirm 
 
 Apply across relevant people, roles, routes and the complete delegated task; record exclusions and uncertainties.
 
+At asking, taking part and receiving, check that people can identify material agent involvement and responsibility through the access routes available to them.
+
+Select relevant activities and people using the [activities and roles map](../docs/evaluation-and-claims.md#activities-and-roles).
+
 ## Implementation approach
 
 Define applicable duties, action boundaries, responsibilities and evidence before implementation. Use the detailed requirement and evaluation method to select controls.
@@ -41,6 +45,7 @@ The expected behaviour is absent, misleading or unavailable to an affected perso
 ## Worked application
 
 - [EX01: A booking agent times out after commitment](../examples/ex01.md)
+- [EX09: An agent helps someone contribute to a live workshop](../examples/ex09.md)
 
 ## Evidence and limits
 

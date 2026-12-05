@@ -22,7 +22,7 @@ Response: [To complete]
 
 ## Intervention
 
-Who may pause, cancel, change limits or take over? What response bounds and remote limitations apply?
+Who may pause, cancel, change limits or take over? Who can object or request review, including people affected without using the agent? Record the basis for a hold or review, who decides, who can provide a remedy, and the last point at which intervention can make a difference.
 
 Response: [To complete]
 

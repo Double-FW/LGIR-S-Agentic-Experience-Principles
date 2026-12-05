@@ -20,6 +20,10 @@ This is a rationale to investigate, not a measured effectiveness claim. Confirm 
 
 Apply across relevant people, roles, routes and the complete delegated task; record exclusions and uncertainties.
 
+At receiving, approving and challenging, check that people can inspect relevant evidence or understand its limits through their access route, with confidentiality intact.
+
+Select relevant activities and people using the [activities and roles map](../docs/evaluation-and-claims.md#activities-and-roles).
+
 ## Implementation approach
 
 Define applicable duties, action boundaries, responsibilities and evidence before implementation. Use the detailed requirement and evaluation method to select controls.
@@ -41,6 +45,7 @@ The expected behaviour is absent, misleading or unavailable to an affected perso
 ## Worked application
 
 - [EX03: A research assistant creates a fast but expensive-to-check report](../examples/ex03.md)
+- [EX10: A designer directs changes to a shared design model](../examples/ex10.md)
 
 ## Evidence and limits
 

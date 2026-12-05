@@ -6,7 +6,7 @@ Informative · Editor’s Draft 0.2.0 · No product result established
 
 ## Candidate criterion
 
-Affected people MUST have an accessible route to challenge material information or outcomes, submit corrections and reach a responsible human or service. The service MUST provide a traceable response and an effective remedy or explain its limits.
+Affected people MUST have an accessible route to challenge material information or outcomes, submit corrections and reach a responsible human or service, without needing access to the original agent or its account. The service MUST provide a traceable response and an effective remedy or explain its limits.
 
 **Local priority:** Essential protections (provisional; not conformance).
 
@@ -20,9 +20,13 @@ This is a rationale to investigate, not a measured effectiveness claim. Confirm 
 
 Apply across relevant people, roles, routes and the complete delegated task; record exclusions and uncertainties.
 
+At challenging and recovering, test access for people without the original agent or account, including people who cannot use speech and people who need private or supported routes.
+
+Select relevant activities and people using the [activities and roles map](../docs/evaluation-and-claims.md#activities-and-roles).
+
 ## Implementation approach
 
-Define applicable duties, action boundaries, responsibilities and evidence before implementation. Use the detailed requirement and evaluation method to select controls.
+Make the challenge route discoverable outside the original interaction. Verify identity or entitlement where the remedy or disclosure needs it. Explain how to request timely review of a pending action and who can decide whether to pause it. Use material evidence and state what is uncertain. Record the response, remedy, residual effects and limits.
 
 See [technique T37](../implementation/techniques.md#t37). The approach is informative; document and evaluate an alternative if it achieves the scoped outcome.
 
@@ -30,17 +34,19 @@ See [technique T37](../implementation/techniques.md#t37). The approach is inform
 
 1. Identify the task, roles, authorised scope, product/model/tool versions and expected evidence. Agree any service-specific timing and safety limits before testing.
 2. Prepare controlled, synthetic or appropriately authorised test conditions; do not cause real irreversible effects merely to test a failure route.
-3. Challenge a consequential error after the original session and track the response and remedy.
-4. Observe: The observed behaviour meets the pre-agreed task-specific threshold across each tested relevant route and need; record any failure and missing coverage.
+3. Ask an affected person with no access to the original agent or its account to challenge a material error. Test a pending action and an already committed outcome. Check who can act, when the person gets a response, how a correction reaches downstream records and what remedy remains.
+4. Observe: The affected person can raise an accessible challenge, reach the responsible route and get a traceable response. Where timely intervention or remedy is possible, the response makes it available. Any limits are explained.
 5. Capture actual events, accessible presentation and human observations separately. Record missing coverage and contrary evidence. Assign the criterion result using the evaluation method; do not infer effectiveness from this written probe.
 
 ## Failure example
 
-The expected behaviour is absent, misleading or unavailable to an affected person.
+A person affected by an agent’s action can only challenge it from someone else’s conversation. By the time an operator reviews it, the chance to prevent the loss has passed.
 
 ## Worked application
 
 - [EX07: An employee challenges an agent-assisted support decision](../examples/ex07.md)
+- [EX09: An agent helps someone contribute to a live workshop](../examples/ex09.md)
+- [EX10: A designer directs changes to a shared design model](../examples/ex10.md)
 
 ## Evidence and limits
 

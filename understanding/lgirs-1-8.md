@@ -6,13 +6,13 @@ Informative · Editor’s Draft 0.2.0 · No product result established
 
 ## Candidate criterion
 
-The service MUST show meaningful current state, pending decisions, actual effects and uncertain outcomes through accessible routes. It MUST distinguish a requested stop from confirmed cessation and avoid presenting predicted progress as observed completion.
+The service MUST show meaningful current state, pending decisions, actual effects and uncertain outcomes through accessible routes. When people need to act within a time window, it MUST provide actionable updates in time for them to understand and act. It MUST distinguish a requested stop from confirmed cessation and avoid presenting predicted progress as observed completion.
 
 **Local priority:** Essential protections (provisional; not conformance).
 
 ## Intent and potential benefit
 
-I can tell what is happening and what needs my attention.
+I can tell what is happening and what needs my attention in time to act.
 
 This is a rationale to investigate, not a measured effectiveness claim. Confirm its relevance with the affected people and the actual service.
 
@@ -20,9 +20,13 @@ This is a rationale to investigate, not a measured effectiveness claim. Confirm 
 
 Apply across relevant people, roles, routes and the complete delegated task; record exclusions and uncertainties.
 
+At supervising, taking part, stopping and taking back control, test when each relevant person can perceive, understand and act on a consequential update, using their usual access route and support.
+
+Select relevant activities and people using the [activities and roles map](../docs/evaluation-and-claims.md#activities-and-roles).
+
 ## Implementation approach
 
-Define applicable duties, action boundaries, responsibilities and evidence before implementation. Use the detailed requirement and evaluation method to select controls.
+Agree when the opportunity to act closes and how much time people need to perceive, understand and respond through their access routes. Use accessible, actionable notices for consequential events and retain their context in the task state. Let people review routine progress without demanding constant supervision.
 
 See [technique T28](../implementation/techniques.md#t28). The approach is informative; document and evaluate an alternative if it achieves the scoped outcome.
 
@@ -30,17 +34,19 @@ See [technique T28](../implementation/techniques.md#t28). The approach is inform
 
 1. Identify the task, roles, authorised scope, product/model/tool versions and expected evidence. Agree any service-specific timing and safety limits before testing.
 2. Prepare controlled, synthetic or appropriately authorised test conditions; do not cause real irreversible effects merely to test a failure route.
-3. Interrupt a queued task and compare the accessible status with actual events.
-4. Observe: The observed behaviour meets the pre-agreed task-specific threshold across each tested relevant route and need; record any failure and missing coverage.
+3. Interrupt a queued task or introduce a time-limited decision. Record when the event occurs and when the opportunity closes. Compare the accessible state with actual events and observe whether each person can find, understand and act on the update before the opportunity closes.
+4. Observe: The status accurately shows the event, uncertainty and available action. People using each evaluated route can understand and act within the agreed decision window.
 5. Capture actual events, accessible presentation and human observations separately. Record missing coverage and contrary evidence. Assign the criterion result using the evaluation method; do not infer effectiveness from this written probe.
 
 ## Failure example
 
-The expected behaviour is absent, misleading or unavailable to an affected person.
+A participant receives an accurate decision notice through their access route after the group closes the decision. They can read the notice and have lost the chance to act on it.
 
 ## Worked application
 
 - [EX01: A booking agent times out after commitment](../examples/ex01.md)
+- [EX09: An agent helps someone contribute to a live workshop](../examples/ex09.md)
+- [EX10: A designer directs changes to a shared design model](../examples/ex10.md)
 
 ## Evidence and limits
 

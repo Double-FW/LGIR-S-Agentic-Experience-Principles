@@ -8,7 +8,7 @@ This is an editorial design and evaluation lens, not a legal applicability deter
 
 Consider use without vision; with limited vision; without colour perception; without hearing; with limited hearing; without vocal capability; with limited manipulation or strength; with limited reach; with limited cognition; minimising photosensitive seizure triggers; and privacy when accessibility features are used. The directive states conditions for individual criteria: for example, its seizure criterion refers to products providing visual modes. Wider safeguards in LGIR+S are editorial proposals, not quotations or legal interpretations of Section VII.
 
-Test relevant needs, including combinations and changing needs, across asking, supervising, approving, stopping, recovering and challenging. For cognition, consider memory, attention, processing time, anxiety and decision fatigue. A nominal mode of operation does not establish an equally good experience: assess outcomes, effort, confidence, control, dignity and choice separately.
+Use the [activities and roles map](evaluation-and-claims.md#activities-and-roles) to test relevant needs, including combinations and changing needs, across the whole journey. Include delegation, taking part, receiving outputs, handovers and taking back control where relevant. Examine the experience of people who direct, receive and are affected by the agent. For cognition, consider memory, attention, processing time, anxiety and decision fatigue. Assess opportunity, actual outcomes, effort, confidence, control, dignity and choice alongside whether a mode of operation is available.
 
 ## Integration boundaries
 

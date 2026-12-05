@@ -10,6 +10,7 @@ import render_documents
 
 ROOT=Path(__file__).resolve().parents[1]
 OWNER_DEFINITION='Agentic systems, their underlying data, and their human-facing interfaces must be resilient, transparent, and interoperable enough to operate reliably across diverse models, shifting contexts, and human oversight mechanisms, both now and as capabilities evolve.'
+EXPECTED_EXAMPLE_IDS = {f'EX{number:02d}' for number in range(1, 11)}
 
 def operation_errors(record,schema):
     errors=[]
@@ -63,12 +64,12 @@ def check(root=ROOT):
             if s.get('public') is not True or not re.fullmatch('[a-f0-9]{40}',s.get('commit','')):fail('Double-FW source is not recorded as public/pinned')
             prefix=f"https://github.com/{s.get('repository')}/blob/{s.get('commit')}/"
             if not s['url'].startswith(prefix):fail('Double-FW source URL does not use its pinned revision')
-    if set(examples)!={f'EX{i:02d}' for i in range(1,9)}:fail('Expected eight worked cases')
+    if set(examples)!=EXPECTED_EXAMPLE_IDS:fail('Expected the ten worked cases EX01 to EX10')
     for eid,e in examples.items():
         if e.get('fictional') is not True or e.get('evaluation_status')!='not_evaluated':fail(eid+': fictional case falsely promoted to product evidence')
         if set(e.get('application',{}))!={'Legible','Governable','Interpretable','Robust','Satisfactory'}:fail(eid+': missing principle application')
     techniques=[]
-    required=['title','principle','requirement','intent','applicability','implementation_approach','evaluation_probe','expected_observation','failure_example','authority','tier_status']
+    required=['title','principle','requirement','intent','applicability','annex_i_needs','implementation_approach','evaluation_probe','expected_observation','failure_example','authority','tier_status']
     for c in criteria:
         cid=c.get('id','MISSING')
         for field in required:
@@ -121,4 +122,4 @@ def check(root=ROOT):
 if __name__=='__main__':
     errors=check()
     if errors:print('\n'.join(errors));raise SystemExit(1)
-    print(json.dumps({'status':'passed','candidate_criteria':20,'fictional_cases':8,'operation_examples':4,'scope':'record/reference integrity, generated-view consistency, local navigation and selected synthetic invariants','product_evaluation_performed':False,'live_external_link_audit':False}))
+    print(json.dumps({'status':'passed','candidate_criteria':20,'fictional_cases':len(EXPECTED_EXAMPLE_IDS),'operation_examples':4,'scope':'record/reference integrity, generated-view consistency, local navigation and selected synthetic invariants','product_evaluation_performed':False,'live_external_link_audit':False}))

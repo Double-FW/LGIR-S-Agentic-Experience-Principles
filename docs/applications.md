@@ -14,6 +14,8 @@ The framework can be used before implementation, during procurement, in design r
 | Model/provider or platform change | Are behaviour, permissions, oversight and human effort still acceptable on the supported combination? | [EX08](../examples/ex08.md); see the [specification](../SPECIFICATION.md)|
 | Coding and maintenance agent | Are writes bounded, changes reviewable, tests genuine and recovery conflict-aware? | Adapt EX05 and EX08 to branches, deployment and production effects |
 | Multi-agent coordination | Do task intent, limits, evidence and actual states survive each handover? | Adapt EX02 and EX04; preserve identities and authority across actors |
+| Live workshop or shared decision | Can people contribute while the decision is open, and challenge how an agent uses their words? | [EX09](../examples/ex09.md) |
+| Shared model or creative work | Can people independently verify the agent’s changes, retain authorship and remedy effects on other people’s work? | [EX10](../examples/ex10.md) |
 
 These routes are starting points, not exhaustive mappings or findings of legal applicability.
 

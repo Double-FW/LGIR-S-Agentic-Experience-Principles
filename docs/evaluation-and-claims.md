@@ -24,6 +24,24 @@ All 20 criterion records in this repository initially have product_evaluation_st
 
 Begin with what people want to do, take part in or enjoy, what quality means for that experience, and what the agent could make possible. Examine start, delegation, ordinary work, material decisions, external effects, handovers, completion and remedy. Include interrupted and partial paths. Relevant stress cases include stale or conflicting evidence, hostile retrieval, permission revocation, unfamiliar benign inputs, timeout after commit, late replies, duplicates, concurrent edits, model change and unavailable oversight.
 
+### Activities and roles
+
+Map people who **direct** the agent, **receive** its outputs and are **affected** by its actions. A person can occupy several roles or change roles as the journey progresses. For each relevant activity and role, note what the person needs to know or do, who has authority, when the opportunity closes and what would show a failure. Apply the [Annex I functional needs](annex-i-scope.md) to the relevant activities, including overlapping or changing needs and chosen support. Use the [assessment record](../templates/assessment-record.md) to capture the evidence. Record why an activity or role is outside the scope when it matters to the assessment.
+
+| Activity | What to check | Failure to look for |
+| --- | --- | --- |
+| Asking | People can express, inspect and revise the goal in their own way. | A polished answer addresses the wrong goal. |
+| Delegating | The authorised person understands what is handed over, how long for and what the agent may remember or do. | Authority quietly expands during the task. |
+| Taking part | People can follow, respond and influence the activity while their contribution still matters. | Access arrives after the decision or shared moment. |
+| Supervising | People can find out when to act with enough time to do so and without watching continuously. | Monitoring the agent becomes the main work. |
+| Approving | People can inspect the actual commitment and its consequences before deciding. | A single approval covers effects they had no opportunity to consider. |
+| Stopping | People can use an accessible intervention route and learn what will still happen. | Linked actions continue after the person believes they have stopped. |
+| Handing over | The receiving party gets the goal, effective limits, known state and necessary context. | A handover loses progress, expands disclosure or requires repeated explanation. |
+| Taking back control | People can understand the state and resume, seek help or stop safely. | The person inherits unresolved actions without enough information to act. |
+| Receiving | People can recognise material agent involvement, use the output and respond in their own way. | A generated summary passes as a person's own account. |
+| Recovering | People can reach someone able to help and learn what can still be repaired. | People have to chase several services or lose the moment even after recovery. |
+| Challenging | Affected people can raise an objection through an accessible route and get review or remedy. | The only route is inside an agent session they cannot access. |
+
 For each probe, record setup, actual inputs, expected observations, actual events, human observations, environment and limitations. Predefine relevant response tolerances and safe test conditions. Use a sandbox or simulation for consequential failures; do not cause real harm to demonstrate an incident. If a simulated path has not been checked in the real integration, say so.
 
 Repeat trials where generation varies and retain distributions and negative cases. A single successful response is not a reliability estimate. Do not invent a universal sample size or confidence threshold. Set the study and statistical method for the decision, including uncertainty and coverage.
@@ -46,6 +64,8 @@ Local repository checks are described in [validation](../VALIDATION.md). They do
 
 Before testing agree a task, accessible routes, relevant needs and intersections, independent minimum standards, a representative best-served reference, thresholds, serious-shortfall rule and decision owner. An outlier is not automatically the best-served reference; a poor best-served experience does not make a poor alternative acceptable. Differences need not mean identical interactions or timing.
 
-For every tested need and route, record outcome quality, total effort, control, confidence and whether it was justified, dignity, and choice including willingness to return when a real alternative exists. Ask what new options became available and whether people felt able to act on their own terms. Where relevant, compare participation while it could still make a difference, or enjoyment, creative expression and other qualities people came for. Compare each measure across routes and report exclusions alongside the results. Retain evidence from people who could not start or complete the experience, and record missing coverage and uncertainty. Test asking, supervision, approval, stopping, recovery and challenge.
+For every tested need, role and route, record the **opportunity** the person had, the **actual outcome** and **their account of the experience** as distinct findings. For example, check whether the person could contribute while a decision was open, whether the contribution reached the group in time to inform the decision, and whether the person felt able to participate on their own terms. A deadline, an event record and a participant account answer different questions.
+
+Compare quality, total effort, control, justified confidence, dignity, privacy and choice across routes. Ask what became newly possible and whether it brought extra effort, disclosure or dependency. Where relevant, include enjoyment, creative expression and the qualities people came for. Retain evidence from people who could not start or complete the experience. Record missing accounts, coverage and uncertainty alongside the results.
 
 A serious shortfall for any tested group is **Not met** whatever the aggregate. Evaluation of a poor result does not satisfy the criterion. Record a named owner's decision to remedy, restrict or not release; retest after changes. Untested needs remain Not evaluated, and insufficient or conflicting evidence remains Inconclusive. Do not infer equality from a small or unrepresentative sample. Include monitoring of skill, roles, repeated use and environmental cost over an appropriate period.

@@ -174,5 +174,51 @@
     "limits": "No model benchmark was run. Results from one supported combination cannot be generalised to every provider or future model.",
     "fictional": true,
     "evaluation_status": "not_evaluated"
+  },
+  "EX09": {
+    "title": "An agent helps someone contribute to a live workshop",
+    "situation": "A participant who uses live text support asks an agent to help follow a workshop and prepare a contribution. A facilitator manages the decision and the other participants receive contributions or have their words processed. The group moves towards a vote while the agent is delayed.",
+    "pour_review": "Check that discussion, decision notices, contribution controls and the supported non-agent route work for participants using different access modes. Include the pace, privacy and visibility of support.",
+    "remaining_problem": "Help can arrive after the decision, share a draft prematurely or misrepresent someone. A participant affected by processing or sharing needs a practical way to raise a concern with the facilitator.",
+    "application": {
+      "Legible": "Show the decision window, whether the contribution is private or shared, who receives it and where the agent is involved. Make changes available while people can still act.",
+      "Governable": "Let the participant choose when to share and how they receive support. Give the facilitator a defined basis to pause or reopen a decision. Give other participants a way to request review of the use of their words.",
+      "Interpretable": "Distinguish the participant’s words from the agent’s interpretation. Let someone correct a contribution or challenge how their words were used through the facilitator, without using the original agent.",
+      "Robust": "Use the agreed fallback when the agent is late or unavailable and keep unshared text private. If a chance to contribute has already passed, record that loss and what the facilitator can still remedy.",
+      "Satisfactory": "Record the opportunity to contribute before the decision, whether the contribution reached the group and influenced deliberation, and how the person experienced participation and privacy."
+    },
+    "why_additional": "Private support could let someone influence a decision while it is open and take part on their own terms. A missed decision window, a misrepresented contribution or unwanted disclosure would count against that hypothesis.",
+    "evaluation": [
+      "Agree the decision window, accessible contribution and challenge routes, and the facilitator’s authority before the exercise.",
+      "Simulate a delay after preparation and before sharing. Record when each person could perceive and act on the notice, when each route delivered the contribution, and whether it could still inform the decision.",
+      "Have another participant raise a concern through the facilitator. Observe whether they can request timely review, how the facilitator responds and what remains unresolved if a decision has closed.",
+      "Ask participants about privacy, control, influence and whether they could take part on their own terms. Record opportunity, actual outcome and personal accounts separately."
+    ],
+    "limits": "Use fictional workshop contributions. Agree recording, handling of private drafts and accessible ways to take part before any participant study. This scenario contains no live workshop evidence.",
+    "fictional": true,
+    "evaluation_status": "not_evaluated"
+  },
+  "EX10": {
+    "title": "A designer directs changes to a shared design model",
+    "situation": "A designer who works without vision directs an agent to change one component of a shared 3D model. A reviewer receives the result and a colleague owns an adjacent component. The agent reports success even though it has moved part of the colleague’s design.",
+    "pour_review": "Check access to the controls, model structure, preview, verification evidence and recovery route. Include the designer’s usual assistive technology, spatial or tactile methods and chosen support.",
+    "remaining_problem": "A plausible summary may hide a real change to shared work. The designer needs evidence of what changed that they can check independently and the affected colleague needs an accessible route to challenge or correct the effect.",
+    "application": {
+      "Legible": "Show which components were proposed for change, which actually changed and who owns them. Provide accessible before-and-after evidence from the model that the designer can inspect.",
+      "Governable": "Limit edits to the authorised component and version. Define who may approve a wider edit, stop further work or initiate restoration.",
+      "Interpretable": "Explain what evidence supports the reported change and where uncertainty remains. Let the colleague challenge the result and track correction without joining the original agent session.",
+      "Robust": "Contain edits beyond the agreed scope and restore affected content where possible. Preserve valid concurrent work and provide a safe handover when a change cannot be reconciled.",
+      "Satisfactory": "Compare the actual geometry and editing choices with the design intent. Ask whether the designer could verify and own the result with their chosen support, and record any burden placed on the colleague."
+    },
+    "why_additional": "Accessible evidence from the model and bounded, reversible edits could support independent verification and authorship. A change that can only be detected by asking someone to inspect it visually, or a remedy that destroys another person’s work, would count against the proposed benefit.",
+    "evaluation": [
+      "Use a disposable model with a known correct edit, an adjacent out-of-scope component and a simulated concurrent change. Agree acceptable precision and what independent verification means for the participant.",
+      "Compare the agent’s report with the actual model change. Observe whether the designer can inspect meaningful differences in their chosen way and tell what the agent did.",
+      "Ask the colleague to challenge the out-of-scope change. Check whether further edits can be contained and affected content restored without losing valid concurrent work.",
+      "Record the observed geometry, real options, verification and recovery work, and the designer’s and colleague’s accounts separately."
+    ],
+    "limits": "Use a synthetic model and simulated edits. The case makes no claim that a particular CAD system, access method or rollback implementation meets these outcomes.",
+    "fictional": true,
+    "evaluation_status": "not_evaluated"
   }
 }
