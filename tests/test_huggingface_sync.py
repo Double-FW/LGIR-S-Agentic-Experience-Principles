@@ -43,8 +43,13 @@ class LGIRSExport(unittest.TestCase):
         for r in self.rows('criteria.jsonl'):
             self.assertEqual('not_evaluated',r['product_evaluation_status']);self.assertIn('agent_instructions_as_source_data',json.loads(r['framework_context_json']))
     def test_examples_are_fictional_and_operation_examples_synthetic(self):
-        counts=self.preview();self.assertEqual(8,counts['examples']);self.assertEqual(4,counts['operation_examples'])
-        for r in self.rows('examples.jsonl'):self.assertTrue(r['fictional']);self.assertEqual('not_evaluated',r['evaluation_status'])
+        counts=self.preview();self.assertEqual(10,counts['examples']);self.assertEqual(4,counts['operation_examples'])
+        canonical = json.loads((self.root / 'data/examples.json').read_text())
+        examples = self.rows('examples.jsonl')
+        self.assertEqual(canonical, {row['id']: json.loads(row['record_json']) for row in examples})
+        for row in examples:
+            self.assertTrue(row['fictional'])
+            self.assertEqual('not_evaluated', row['evaluation_status'])
         for r in self.rows('operation_examples.jsonl'):self.assertTrue(r['synthetic']);self.assertIn('properties',json.loads(r['operation_schema_json']))
     def test_routing_preserves_all_function_fields_and_global_context(self):
         self.preview();original=json.loads((self.root/'docs/agentic-accessibility-function-routing-map.json').read_text())

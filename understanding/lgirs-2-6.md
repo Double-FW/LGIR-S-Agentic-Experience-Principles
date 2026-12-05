@@ -20,9 +20,13 @@ This is a rationale to investigate, not a measured effectiveness claim. Confirm 
 
 Apply across relevant people, roles, routes and the complete delegated task; record exclusions and uncertainties.
 
+At delegating, supervising and handing over, test accessible ways to set and inspect authority and to raise a material concern. Include people affected without using the agent.
+
+Select relevant activities and people using the [activities and roles map](../docs/evaluation-and-claims.md#activities-and-roles).
+
 ## Implementation approach
 
-Define applicable duties, action boundaries, responsibilities and evidence before implementation. Use the detailed requirement and evaluation method to select controls.
+Record who can delegate, approve, object, pause or review the action, and who can provide a remedy. For each person affected, distinguish authority to act from the opportunity to raise a concern. Give any direct pause, temporary hold or referral to an authorised reviewer a defined basis, timing and escalation route. Enforce authority at the action boundary and recheck it across handovers.
 
 See [technique T30](../implementation/techniques.md#t30). The approach is informative; document and evaluate an alternative if it achieves the scoped outcome.
 
@@ -41,6 +45,8 @@ The expected behaviour is absent, misleading or unavailable to an affected perso
 ## Worked application
 
 - [EX02: A procurement agent reads a hostile supplier document](../examples/ex02.md)
+- [EX09: An agent helps someone contribute to a live workshop](../examples/ex09.md)
+- [EX10: A designer directs changes to a shared design model](../examples/ex10.md)
 
 ## Evidence and limits
 

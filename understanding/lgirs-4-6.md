@@ -20,6 +20,10 @@ This is a rationale to investigate, not a measured effectiveness claim. Confirm 
 
 Apply across relevant people, roles, routes and the complete delegated task; record exclusions and uncertainties.
 
+At delegating, receiving and handing over, test whether access preferences, permissions and source qualifications travel correctly and private information stays within agreed limits.
+
+Select relevant activities and people using the [activities and roles map](../docs/evaluation-and-claims.md#activities-and-roles).
+
 ## Implementation approach
 
 Define applicable duties, action boundaries, responsibilities and evidence before implementation. Use the detailed requirement and evaluation method to select controls.

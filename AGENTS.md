@@ -31,7 +31,7 @@ When asked to use LGIR+S, an agent SHOULD:
 1. Establish what people want to do, take part in or enjoy, what the agent could make possible, and what might affect them or others. Record the service boundary, model/tool dependencies, roles, actual authority and operating context. Mark missing information as unknown.
 2. Read the [Specification](SPECIFICATION.md), the relevant [Understanding pages](understanding/README.md), implementation guidance, evaluation guidance and cited source records. Prefer the applicable criterion’s owning page over an isolated summary.
 3. Consider all five principles at the task level, then select relevant criteria. Record justified non-applicability and evidence limits; keep “not evaluated,” “unknown” and “failed” distinct.
-4. Examine the end-to-end task, including data and context, tool/action boundaries, interface accessibility, oversight, interruption, partial failure, recovery, handover and the human work left behind.
+4. Use the [activities and roles map](docs/evaluation-and-claims.md#activities-and-roles) to examine the end-to-end task. Include data and context, tool/action boundaries, interface accessibility, oversight, interruption, partial failure, recovery, handover and the human work left behind. Record where timing affects the opportunity to understand, act or challenge.
 5. Separate source requirements and adopted duties from this proposal, local choices, assumptions, evidence and recommendations. Treat proposed wording and local tiers as review material unless the responsible organisation adopts them.
 6. Return reviewable findings: criterion and version, scope, evidence and source, observed or proposed status, limitations, unresolved risks, accountable owner and decisions needed.
 
@@ -65,4 +65,4 @@ The weekly publisher and its [setup instructions](huggingface/SETUP.md) preserve
 
 ## Comparable outcomes and alternative routes
 
-Provide a non-agent route to an equivalent service outcome, including human support where needed. Compare each tested need and route against an independent minimum and representative best-served reference. A serious shortfall is Not met; require remedy, restriction or no release. Missing evidence is Not evaluated or Inconclusive. Keep testing plans separate from actual observations.
+Provide a non-agent route to an equivalent substantive service outcome, including human support where needed. Compare each tested need and route against an independent minimum and representative best-served reference. Describe additional capabilities and any access lost if the agent is unavailable. Record the opportunity available, actual outcome and people’s accounts separately. A serious shortfall is Not met; require remedy, restriction or no release. Missing evidence is Not evaluated or Inconclusive. Keep testing plans separate from actual observations.

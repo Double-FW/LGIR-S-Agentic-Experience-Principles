@@ -1,8 +1,8 @@
 # Canonical data and record boundaries
 
-- framework.json owns the purpose, the five principle names, headlines and definitions, and the attributed owner-supplied robustness definition.
+- framework.json owns the purpose, the five principle names, headlines, definitions and explanatory notes, and the attributed owner-supplied robustness definition.
 - criteria.json owns the 20 candidate criteria, priority labels, applicability, approaches, probes, failure examples and source/case/technique references.
-- examples.json owns the eight fictional case narratives.
+- examples.json owns the ten fictional case narratives.
 - sources.json owns the inspected source register and scope qualifications.
 
 The renderer derives SPECIFICATION.md, understanding/, the example case pages/index and implementation/techniques.md. Edit the canonical records and regenerate these views. Other implementation/evaluation/governance documents are independently authored and need coordinated editorial maintenance.

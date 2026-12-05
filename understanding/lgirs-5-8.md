@@ -20,6 +20,10 @@ This is a rationale to investigate, not a measured effectiveness claim. Confirm 
 
 Apply across relevant people, roles, routes and the complete delegated task; record exclusions and uncertainties.
 
+At taking part and taking back control, test whether people can change pace, presentation or support while keeping progress, meaningful choices and authorship.
+
+Select relevant activities and people using the [activities and roles map](../docs/evaluation-and-claims.md#activities-and-roles).
+
 ## Implementation approach
 
 Define applicable duties, action boundaries, responsibilities and evidence before implementation. Use the detailed requirement and evaluation method to select controls.
@@ -41,6 +45,7 @@ The expected behaviour is absent, misleading or unavailable to an affected perso
 ## Worked application
 
 - [EX04: A long-running assistant works alongside a screen-reader user](../examples/ex04.md)
+- [EX10: A designer directs changes to a shared design model](../examples/ex10.md)
 
 ## Evidence and limits
 

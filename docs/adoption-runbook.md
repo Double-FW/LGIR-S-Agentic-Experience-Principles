@@ -10,13 +10,13 @@ Output: a completed [project brief](../templates/project-brief.md), with unknown
 
 ## 2. Establish authority and boundaries
 
-Name the actual task owner, technical/security/data specialists as relevant, research owner and release/operational decision-maker. Identify who can delegate, approve, intervene and challenge. Record effective access, data restrictions, budgets, irreversible effects and required external requirements. Legal applicability requires actual source and specialist review, not inference from an acronym.
+Name the actual task owner, technical/security/data specialists as relevant, research owner and release/operational decision-maker. Identify who can delegate, approve, intervene and challenge, including how affected people can ask for review and who can decide on a pause or remedy. Record effective access, data restrictions, budgets, irreversible effects and required external requirements. Legal applicability requires actual source and specialist review, not inference from an acronym.
 
 Output: a [delegation record](../templates/delegation-record.md) and source/authority gaps.
 
 ## 3. Select and interpret the criteria
 
-Read the five principles and select relevant criteria for the scope. Use their Understanding pages, not a title-only checklist. Record applicability reasons and remaining coverage. Do not turn provisional tiers into a score or exclude a serious issue merely because it is labelled AA.
+Read the five principles and use the Understanding pages and the [activities and roles map](evaluation-and-claims.md#activities-and-roles) to select relevant criteria. All 20 current candidates are proposed as essential protections when applicable. Record the reason for each applicability decision and remaining coverage. Identify context-specific safeguards needed for the people, authority and consequences involved, including serious risks beyond the selected criteria. These priorities support judgement about the scope and evidence. Record material failures individually.
 
 Output: an initial [assessment record](../templates/assessment-record.md), all selected results initially Not evaluated.
 
@@ -34,7 +34,7 @@ Output: actual test records with scope and limitations. The written probes in th
 
 ## 6. Investigate the person's experience
 
-Use accessible, proportionate research with relevant people and appropriate privacy arrangements. Include total human effort, useful outcomes, control, support choices, dignity and reasons for satisfaction or dissatisfaction. Include people excluded from the successful path, and report missing coverage. Use [the experience study template](../templates/experience-study.md).
+Use accessible, proportionate research with relevant people and appropriate privacy arrangements. Record opportunity, actual outcome and people's accounts. Include total human effort, control, support choices, dignity and reasons for satisfaction or dissatisfaction. Include people excluded from the successful path and report missing coverage. Use [the experience study template](../templates/experience-study.md).
 
 Output: observations and participant accounts kept separate from estimates, explanations and hypotheses.
 

@@ -20,9 +20,13 @@ This is a rationale to investigate, not a measured effectiveness claim. Confirm 
 
 Apply across relevant people, roles, routes and the complete delegated task; record exclusions and uncertainties.
 
+Across taking part, receiving and challenging, compare real opportunity, outcome and experience by relevant need, role and route. Include people who could not participate and private use of support.
+
+Select relevant activities and people using the [activities and roles map](../docs/evaluation-and-claims.md#activities-and-roles).
+
 ## Implementation approach
 
-Define applicable duties, action boundaries, responsibilities and evidence before implementation. Use the detailed requirement and evaluation method to select controls.
+Record the available opportunity, actual outcome and the person’s account separately for each relevant need, route and role. Include people who could not enter or complete the experience. Record any new capability alongside the effort, disclosure or dependency involved, and assess material disadvantage separately from satisfaction.
 
 See [technique T45](../implementation/techniques.md#t45). The approach is informative; document and evaluate an alternative if it achieves the scoped outcome.
 
@@ -30,7 +34,7 @@ See [technique T45](../implementation/techniques.md#t45). The approach is inform
 
 1. Identify the task, roles, authorised scope, product/model/tool versions and expected evidence. Agree any service-specific timing and safety limits before testing.
 2. Prepare controlled, synthetic or appropriately authorised test conditions; do not cause real irreversible effects merely to test a failure route.
-3. Compare outcomes, control, privacy, burden and voluntary accounts separately across tested needs and routes.
+3. Compare practical opportunity, observed outcome and voluntary accounts across tested needs, roles and routes. Record control, privacy, effort, what became newly possible and any barriers that stopped people from starting or continuing.
 4. Observe: The observed behaviour meets the pre-agreed task-specific threshold across each tested relevant route and need; record any failure and missing coverage.
 5. Capture actual events, accessible presentation and human observations separately. Record missing coverage and contrary evidence. Assign the criterion result using the evaluation method; do not infer effectiveness from this written probe.
 
@@ -41,6 +45,8 @@ The expected behaviour is absent, misleading or unavailable to an affected perso
 ## Worked application
 
 - [EX07: An employee challenges an agent-assisted support decision](../examples/ex07.md)
+- [EX09: An agent helps someone contribute to a live workshop](../examples/ex09.md)
+- [EX10: A designer directs changes to a shared design model](../examples/ex10.md)
 
 ## Evidence and limits
 

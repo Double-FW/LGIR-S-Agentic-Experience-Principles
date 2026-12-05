@@ -4,6 +4,9 @@
 
 - Updated the one-page model and broadened the starting point to include what people want to do, take part in or enjoy, and how agents can affect others.
 - Extended Satisfactory experience guidance and evaluation prompts to cover autonomy, chosen support, adaptation and the qualities people value in the experience.
+- Added testable timing for consequential updates, guidance on shared authority and challenge, and a human explanation of safe recovery.
+- Expanded Annex I assessment activities, clarified equivalent non-agent outcomes and separated opportunity, observed outcome and participant accounts in the study template.
+- Added two fictional pilot scenarios and an independent review and participant walkthrough method. Clarified how to apply the current Essential protections labels.
 
 ## 0.2.0 — 3 December 2026
 

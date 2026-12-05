@@ -10,11 +10,21 @@ The person requesting work, the operator, the accountable decision-maker and the
 
 Document who may delegate, approve a commitment, change a limit, stop a workflow and accept a residual risk. A generated role map does not appoint anyone. Check that the proposed person has capacity, access and enough time to act; an alert arriving after an irreversible consequence is not meaningful oversight of that consequence.
 
+### Handle shared and disputed authority
+
+For each consequential action, record who can authorise it, who may be affected, how someone can raise an objection, who can pause or review the action and who can provide a remedy. Give people who receive outputs or are affected by actions an accessible route to challenge outside the original agent or its account. Decide in advance which circumstances justify an authorised pause, temporary hold or urgent human review. Set a response time that fits the remaining opportunity to intervene. Apply proportionate verification before disclosing protected information or making a correction.
+
+For example, an overnight rebooking may affect a companion who never used the agent. Establish who can commit each traveller, which changes need their agreement, and who can review the booking while another option is still available. If the commitment is already irreversible, tell the affected person what actually happened and what remedy they can seek.
+
+Use [Governable](../SPECIFICATION.md#2-governable) to test who can intervene, [Interpretable](../SPECIFICATION.md#3-interpretable) to test how people can challenge and obtain remedy, and [Robust](../SPECIFICATION.md#4-robust) to test containment and safe recovery. In a shared or supported decision, record whose preferences and decisions are represented and what authority each person actually holds.
+
 ## Make the important state available
 
 Provide an accessible task summary with the current goal, material constraints, progress, dependencies, actual effects and next decision. Let the person inspect more detail without requiring them to read an event log continuously. Distinguish agent-generated suggestions, observed tool results and human decisions.
 
 Use plain status language such as “Waiting for the provider to confirm; the booking outcome is not yet known.” Do not translate internal network errors into false certainty. If progress is an estimate, label it and avoid a fabricated percentage. Make consequential information persistent or retrievable, with relevant timestamps and scope.
+
+Where a decision or opportunity is time-sensitive, work back from the point when action can still matter. Check the time people need to notice, understand and act through their access routes, including when another person or service has to respond. Record the event time, when each person could act and when the window closed. Set the notification and intervention timing from that evidence.
 
 ## Design notification priority and control
 

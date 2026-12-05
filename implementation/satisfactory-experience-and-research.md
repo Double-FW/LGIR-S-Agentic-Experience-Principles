@@ -16,6 +16,12 @@ Ask what the person can now choose or do, which parts they want to do themselves
 
 Consider functional, technical, practical and emotional needs when adapting the experience. Identify which qualities people value in the original design, such as a game’s suspense or a service’s tone, and check that adaptations preserve those qualities and the person’s choices. Give people a way to adjust the adaptation. In a shared activity, check privacy, the accuracy of each person’s contributions and everyone’s chance to participate.
 
+### Compare the routes that people actually have
+
+Define the substantive service outcome and independent minimum with affected people. Compare the agent route and the accessible non-agent route, including chosen human support, on quality, access, timing, cost, privacy and control. Record any capability that the agent adds and check whether people have come to rely on it to achieve the substantive outcome. If a comparable route is unavailable, record who is affected, what would be lost when the agent is unavailable and who can provide a fallback. Treat any unmet outcome or agreed threshold as a shortfall.
+
+At an immersive festival, for example, ask visitors and the creative team which qualities matter, such as anticipation, atmosphere or surprise. Compare the routes available to visitors and ask whether an adaptation preserves those qualities and the opportunity to share the experience. Check what changed for other people in the shared setting and whether visitors can adjust the support or choose another route.
+
 ## Measure total human burden
 
 Capture relevant work across briefing, providing context, waiting, supervision, verification, correction, support and recovery. Separate active time from elapsed time and define how concurrent activity is counted. Do not add overlapping categories twice. Distinguish chosen review from forced checking caused by unreliable output, while retaining both where they consume real effort.
@@ -30,7 +36,9 @@ Use the same task-quality threshold and appropriately supported access condition
 
 | Outcome | Evidence | Important qualification |
 | --- | --- | --- |
-| Correct/useful completion | Task-specific inspection and observed outcomes | Define the goal independently of the tool's success flag |
+| Opportunity | Observable options, entry and contribution routes, and the time available to use them | Include people who could not use the opportunity |
+| Actual outcome | Task-specific inspection and observed quality, completion or contribution | Define the goal independently of the tool's success flag |
+| Account of the experience | Voluntary accounts of enjoyment, dignity, authorship, control or other qualities people value | Record missing or conflicting accounts alongside observed outcomes |
 | Time/effort | Active/elapsed time, corrections, assistance and recovery | Match scopes and avoid double counting |
 | Navigation/orientation | Observed choices, resumption and questions | Faster movement is not always better understanding |
 | Content use | Comprehension and application to the intended decision | Dwell time or scroll depth is not comprehension |
@@ -61,4 +69,4 @@ These are research prompts, not a validated scale. Avoid requiring every person 
 
 To investigate added value over an existing process, define the baseline precisely: a narrow interface checklist, a full accessibility/UX practice or another agentic method are different comparators. Preserve accessibility in all conditions. Use ethically appropriate pilots, account for learning/order effects and differences in task difficulty, and report failures, non-response and uncertainty.
 
-The eight examples in this repository are hypotheses about better-targeted questions. They contain no measured time savings, completed participant study or proof of superiority. Route findings to a named improvement owner, retest changes and keep complaint/incident evidence alongside research without treating complaints as a complete satisfaction measure.
+The worked examples in this repository propose hypotheses. Route findings to a named improvement owner, retest changes and keep complaint and incident evidence alongside participant accounts. Report the limits of each source of evidence.

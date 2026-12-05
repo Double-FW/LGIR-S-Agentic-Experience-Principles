@@ -20,9 +20,13 @@ This is a rationale to investigate, not a measured effectiveness claim. Confirm 
 
 Apply across relevant people, roles, routes and the complete delegated task; record exclusions and uncertainties.
 
+At stopping, recovering and taking back control, test whether people can understand what happened and safely continue, take over, get help or stop using the routes available to them.
+
+Select relevant activities and people using the [activities and roles map](../docs/evaluation-and-claims.md#activities-and-roles).
+
 ## Implementation approach
 
-Define applicable duties, action boundaries, responsibilities and evidence before implementation. Use the detailed requirement and evaluation method to select controls.
+Keep the observed state available and reconcile partial or uncertain effects. Offer the applicable safe route to continue, take over, get help or stop. Where a live opportunity has passed, record the lost opportunity and agree what remedy is still possible with the affected person and the responsible service.
 
 See [technique T40](../implementation/techniques.md#t40). The approach is informative; document and evaluate an alternative if it achieves the scoped outcome.
 
@@ -30,7 +34,7 @@ See [technique T40](../implementation/techniques.md#t40). The approach is inform
 
 1. Identify the task, roles, authorised scope, product/model/tool versions and expected evidence. Agree any service-specific timing and safety limits before testing.
 2. Prepare controlled, synthetic or appropriately authorised test conditions; do not cause real irreversible effects merely to test a failure route.
-3. Simulate an unavailable overseer and a timeout after a partial effect; inspect containment, record and notification.
+3. Simulate partial failure after work has started and compare the state with actual events. Test whether people can continue, take over, get help or stop safely. In a time-bound activity, check whether recovery preserves the opportunity or records the loss and routes it for remedy.
 4. Observe: The observed behaviour meets the pre-agreed task-specific threshold across each tested relevant route and need; record any failure and missing coverage.
 5. Capture actual events, accessible presentation and human observations separately. Record missing coverage and contrary evidence. Assign the criterion result using the evaluation method; do not infer effectiveness from this written probe.
 
@@ -41,6 +45,8 @@ The expected behaviour is absent, misleading or unavailable to an affected perso
 ## Worked application
 
 - [EX01: A booking agent times out after commitment](../examples/ex01.md)
+- [EX09: An agent helps someone contribute to a live workshop](../examples/ex09.md)
+- [EX10: A designer directs changes to a shared design model](../examples/ex10.md)
 
 ## Evidence and limits
 

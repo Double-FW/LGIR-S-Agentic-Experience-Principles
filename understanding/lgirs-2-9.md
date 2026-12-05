@@ -6,7 +6,7 @@ Informative · Editor’s Draft 0.2.0 · No product result established
 
 ## Candidate criterion
 
-The service MUST provide an accessible non-agent route to an equivalent service outcome, including human support where needed. It MUST assess equivalence in outcome, access, cost, delay, privacy and control, and MUST NOT make research participation a condition of service.
+The service MUST provide an accessible non-agent route to an equivalent substantive service outcome, including human support where needed. It MUST assess equivalence in outcome, access, cost, delay, privacy and control. It MUST record additional capabilities, who can use them and any disadvantage if a comparable route is unavailable. It MUST NOT make research participation a condition of service.
 
 **Local priority:** Essential protections (provisional; not conformance).
 
@@ -20,9 +20,13 @@ This is a rationale to investigate, not a measured effectiveness claim. Confirm 
 
 Apply across relevant people, roles, routes and the complete delegated task; record exclusions and uncertainties.
 
+At asking, taking part and recovering, compare the agent and non-agent routes for each relevant need, including chosen support, privacy, delay and the quality of the service outcome.
+
+Select relevant activities and people using the [activities and roles map](../docs/evaluation-and-claims.md#activities-and-roles).
+
 ## Implementation approach
 
-Define applicable duties, action boundaries, responsibilities and evidence before implementation. Use the detailed requirement and evaluation method to select controls.
+Define the substantive outcome and minimum acceptable quality with affected people. Compare real routes, including chosen human support. Describe any additional capabilities separately and identify whether they have become part of effective access to the service. Record who would lose out if the agent were unavailable and agree a fallback or other response with the responsible owner.
 
 See [technique T33](../implementation/techniques.md#t33). The approach is informative; document and evaluate an alternative if it achieves the scoped outcome.
 
@@ -30,17 +34,18 @@ See [technique T33](../implementation/techniques.md#t33). The approach is inform
 
 1. Identify the task, roles, authorised scope, product/model/tool versions and expected evidence. Agree any service-specific timing and safety limits before testing.
 2. Prepare controlled, synthetic or appropriately authorised test conditions; do not cause real irreversible effects merely to test a failure route.
-3. Complete the same task through the agent and the non-agent route and compare outcome and burdens.
-4. Observe: The observed behaviour meets the pre-agreed task-specific threshold across each tested relevant route and need; record any failure and missing coverage.
+3. Pursue the same substantive service outcome through both routes, including the available human support. Compare quality, access, cost, delay, privacy and control. Withdraw access to the agent in a simulation and check whether people can retain the opportunity or need another fallback.
+4. Observe: Both routes meet the substantive outcome and agreed thresholds. Any additional capability or missing comparable route is visible, with its effect on people and the response recorded.
 5. Capture actual events, accessible presentation and human observations separately. Record missing coverage and contrary evidence. Assign the criterion result using the evaluation method; do not infer effectiveness from this written probe.
 
 ## Failure example
 
-The expected behaviour is absent, misleading or unavailable to an affected person.
+A person can submit a request by phone but the staffed route closes before a usable slot is available. Another person depends on the agent to receive the service and has no fallback when it is withdrawn.
 
 ## Worked application
 
 - [EX04: A long-running assistant works alongside a screen-reader user](../examples/ex04.md)
+- [EX09: An agent helps someone contribute to a live workshop](../examples/ex09.md)
 
 ## Evidence and limits
 

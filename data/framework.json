@@ -31,13 +31,15 @@
       "number": 4,
       "name": "Robust",
       "definition": "Agentic systems, their underlying data, and their human-facing interfaces must be resilient, transparent, and interoperable enough to operate reliably across diverse models, shifting contexts, and human oversight mechanisms, both now and as capabilities evolve.",
-      "headline": "I can depend on it when things change or go wrong."
+      "headline": "I can depend on it when things change or go wrong.",
+      "experience_note": "If something changes or goes wrong, I can find out what happened and safely continue, take over, get help or stop."
     },
     {
       "number": 5,
       "name": "Satisfactory",
       "definition": "People with different needs, preferences and circumstances can achieve their purpose with comparable confidence, dignity, control and effort, without being made to feel lesser.",
-      "headline": "I have a fair chance to achieve or enjoy what matters to me, on my own terms, with dignity and comparable choice and quality."
+      "headline": "I have a fair chance to achieve or enjoy what matters to me, on my own terms, with dignity and comparable choice and quality.",
+      "experience_note": "Compare the opportunity people had, what they achieved or experienced, and how they judged it. Include what people could newly do, choose or enjoy with their chosen support, the quality that mattered to them and the effort it took. Record serious harms and exclusions regardless of satisfaction."
     }
   ]
 }

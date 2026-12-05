@@ -44,12 +44,13 @@ The owner-supplied Robust definition is preserved exactly in the [Specification]
 | Design human oversight and interaction | [Human-Agent Legibility & Co-Agency](implementation/human-agent-legibility-and-co-agency.md) |
 | Evaluate useful outcomes and human effort | [Satisfactory experience](implementation/satisfactory-experience-and-research.md) |
 | Apply the framework to an actual project | [Applications](docs/applications.md), [worked examples](examples/README.md), [adoption runbook](docs/adoption-runbook.md) |
-| Plan assessment and report limitations | [Evaluation and claims](docs/evaluation-and-claims.md), [templates](templates/README.md) |
+| Plan assessment and report limitations | [Evaluation and claims](docs/evaluation-and-claims.md), [activities and roles](docs/evaluation-and-claims.md#activities-and-roles), [templates](templates/README.md) |
+| Try the pilot scenarios | [Live workshop](examples/ex09.md), [shared design model](examples/ex10.md), [research plan](docs/research-and-open-questions.md#first-pilot-scenarios) |
 | Work with an AI assistant | [AGENTS.md](AGENTS.md) |
 
 ## What this edition contains
 
-Five principles; 20 candidate criteria; an Understanding page for each criterion; implementation techniques; eight fictional worked applications; reusable assessment templates; machine-readable criterion/source records; and illustrative operation records with local integrity checks. The examples and proposed evaluation probes are not executed product evidence.
+Five principles, 20 candidate criteria with Understanding pages, implementation techniques, ten fictional worked applications, assessment templates, machine-readable criterion and source records, and illustrative operation records with local integrity checks. The fictional cases and proposed probes support pilot planning.
 
 Use applicable accessibility, privacy and security requirements alongside this framework and involve affected people.
 

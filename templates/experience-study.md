@@ -4,7 +4,7 @@ Blank template · Complete for the actual project · No result or approval impli
 
 ## Question and population
 
-What is being investigated, who is relevant, and who could be excluded by recruitment or the current service?
+What is being investigated? Which people direct the agent, receive its outputs or are affected by its actions? Who could be excluded by recruitment or the current service?
 
 Response: [To complete]
 
@@ -16,7 +16,7 @@ Response: [To complete]
 
 ## Task and comparator
 
-Define what people want to do, take part in or enjoy, what makes that experience worthwhile and which comparisons use appropriate access conditions.
+Define what people want to do, take part in or enjoy and what makes the experience worthwhile. Record the activity, decision window if relevant, service outcome, comparison routes and available support. Describe any new capability and what people could still achieve if the agent were unavailable.
 
 Response: [To complete]
 
@@ -50,13 +50,15 @@ Before testing, document the independent minimum, representative best-served ref
 
 | Measure | Planned evidence and threshold | Results by tested need and route |
 | --- | --- | --- |
-| Outcome | Quality of the result, participation or enjoyment that matters to the person | [Not evaluated] |
+| Opportunity | Options available in practice, including entry, timing and ability to act while it matters | [Not evaluated] |
+| Actual outcome | What happened, including completion, quality, contribution or missed opportunity | [Not evaluated] |
+| Participant account | What people valued and how they experienced enjoyment, authorship, dignity or satisfaction | [Not evaluated] |
 | Effort | Active and elapsed time, checking, correction and recovery | [Not evaluated] |
 | Control | Ability to change course when wanted | [Not evaluated] |
 | Confidence | Understanding of state and whether confidence is justified | [Not evaluated] |
 | Dignity | Disclosure, repetition, delay, dependence and voluntary accounts | [Not evaluated] |
 | Choice | Real alternatives and willingness to use the route again | [Not evaluated] |
-| Independence and autonomy | New options, choice of support and ability to take part on one’s own terms | [Not evaluated] |
+| Independence and autonomy | New options, choice of support, ability to take part on one’s own terms and any added effort, disclosure or dependency | [Not evaluated] |
 | Environmental cost | Defined resource measure, boundary and comparison | [Not evaluated] |
 
 Record uncertainty and coverage without averaging away a serious shortfall. A serious shortfall is Not met; record the owner and remedy, restriction or no-release decision. Retest after changes.
