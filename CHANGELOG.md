@@ -1,5 +1,10 @@
 # Changes
 
+## Unreleased
+
+- Updated the one-page model and broadened the starting point to include what people want to do, take part in or enjoy, and how agents can affect others.
+- Extended Satisfactory experience guidance and evaluation prompts to cover autonomy, chosen support, adaptation and the qualities people value in the experience.
+
 ## 0.2.0 — 3 December 2026
 
 - Reorganised the draft around human outcomes, twenty criteria and comparable experience; retained the exact owner-supplied Robust definition.

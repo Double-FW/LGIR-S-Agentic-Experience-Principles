@@ -22,7 +22,7 @@ All 20 criterion records in this repository initially have product_evaluation_st
 
 ## Evaluate the complete task and its boundaries
 
-Begin with the intended goal and constraints. Examine start, delegation, ordinary work, material decisions, external effects, handovers, completion and remedy. Include interrupted and partial paths. Relevant stress cases include stale or conflicting evidence, hostile retrieval, permission revocation, unfamiliar benign inputs, timeout after commit, late replies, duplicates, concurrent edits, model change and unavailable oversight.
+Begin with what people want to do, take part in or enjoy, what quality means for that experience, and what the agent could make possible. Examine start, delegation, ordinary work, material decisions, external effects, handovers, completion and remedy. Include interrupted and partial paths. Relevant stress cases include stale or conflicting evidence, hostile retrieval, permission revocation, unfamiliar benign inputs, timeout after commit, late replies, duplicates, concurrent edits, model change and unavailable oversight.
 
 For each probe, record setup, actual inputs, expected observations, actual events, human observations, environment and limitations. Predefine relevant response tolerances and safe test conditions. Use a sandbox or simulation for consequential failures; do not cause real harm to demonstrate an incident. If a simulated path has not been checked in the real integration, say so.
 
@@ -30,7 +30,7 @@ Repeat trials where generation varies and retain distributions and negative case
 
 ## Preserve different evidence roles
 
-Keep interface access, source integrity, tool/action correctness, authority, fairness/appropriate treatment and human experience visible as separate findings. One observation can support several scoped questions, but it does not make their meanings equivalent. High satisfaction must not erase an access barrier or an unauthorised effect. A technically successful action must not erase unmet intent or dignity.
+Keep interface access, source integrity, tool/action correctness, authority, fair treatment and human experience visible as separate findings. Record access barriers, unmet intent and losses of dignity even when an action completes successfully. Record serious harm, coercion, privacy breaches and unauthorised effects regardless of satisfaction. Seek evidence from people affected by the agent’s actions and check whether they could understand and challenge what happened.
 
 Do not produce an overall percentage accessible, an LGIR certificate or a maturity score from the provisional tiers. An adopting organisation can define a transparent pilot profile, but must name it as its local decision and disclose deviations. Unmet actual legal or contractual duties require their own response; this draft cannot waive them.
 
@@ -46,6 +46,6 @@ Local repository checks are described in [validation](../VALIDATION.md). They do
 
 Before testing agree a task, accessible routes, relevant needs and intersections, independent minimum standards, a representative best-served reference, thresholds, serious-shortfall rule and decision owner. An outlier is not automatically the best-served reference; a poor best-served experience does not make a poor alternative acceptable. Differences need not mean identical interactions or timing.
 
-For every tested need and route record outcome, total effort, control, confidence and whether it was justified, dignity, and choice including willingness to return when a real alternative exists. Compare each separately; do not average away exclusion. Retain non-completers, missing coverage and uncertainty. Test asking, supervision, approval, stopping, recovery and challenge.
+For every tested need and route, record outcome quality, total effort, control, confidence and whether it was justified, dignity, and choice including willingness to return when a real alternative exists. Ask what new options became available and whether people felt able to act on their own terms. Where relevant, compare participation while it could still make a difference, or enjoyment, creative expression and other qualities people came for. Compare each measure across routes and report exclusions alongside the results. Retain evidence from people who could not start or complete the experience, and record missing coverage and uncertainty. Test asking, supervision, approval, stopping, recovery and challenge.
 
 A serious shortfall for any tested group is **Not met** whatever the aggregate. Evaluation of a poor result does not satisfy the criterion. Record a named owner's decision to remedy, restrict or not release; retest after changes. Untested needs remain Not evaluated, and insufficient or conflicting evidence remains Inconclusive. Do not infer equality from a small or unrepresentative sample. Include monitoring of skill, roles, repeated use and environmental cost over an appropriate period.

@@ -6,9 +6,15 @@ Satisfactory is an experience principle. Satisfaction is a person's assessment, 
 
 ## Define success around the actual purpose
 
-State the person's goal, material constraints and what would make the result correct and useful. A booking ID, generated report or resolved ticket is an output. Establish whether the journey is usable, the report supports its decision or the issue was actually resolved. Include adverse effects and unmet constraints rather than selecting only the positive endpoint.
+State what the person wants to do, take part in or enjoy, their material constraints and what makes the experience worthwhile. Establish whether a booked journey is usable, a report supports a decision, a player gets to discover the story, or a participant can contribute while the decision is still open. Include adverse effects and unmet constraints in the result.
 
 Preserve dignity, identity, choice and control as substantive outcomes. Some failures require action even when the group is small or an aggregate score improves. A favourable rating cannot waive an applicable requirement, correct a false conclusion or authorise a prohibited action.
+
+## Evaluate independence and adaptation
+
+Ask what the person can now choose or do, which parts they want to do themselves, and where they want agent or human support. An agent can make participation possible by reducing reliance on someone else’s availability. Test whether the person retains control over what help they get, what is shared and how adaptations change as their needs or preferences change.
+
+Consider functional, technical, practical and emotional needs when adapting the experience. Identify which qualities people value in the original design, such as a game’s suspense or a service’s tone, and check that adaptations preserve those qualities and the person’s choices. Give people a way to adjust the adaptation. In a shared activity, check privacy, the accuracy of each person’s contributions and everyone’s chance to participate.
 
 ## Measure total human burden
 
@@ -29,6 +35,7 @@ Use the same task-quality threshold and appropriately supported access condition
 | Navigation/orientation | Observed choices, resumption and questions | Faster movement is not always better understanding |
 | Content use | Comprehension and application to the intended decision | Dwell time or scroll depth is not comprehension |
 | Preferences/choice | Actual availability and equivalent task outcomes | A settings control does not prove preferences persist |
+| Independence/autonomy | Newly available options, chosen support and the person’s account of control | Taking on more of the work personally can increase burden |
 | Dignity/control | Voluntary accounts and observed service differences | Do not assign feelings or infer identity from behaviour |
 | Satisfaction | Clear questions, reasons and context | Report whose experience was actually captured |
 
@@ -41,6 +48,8 @@ Explain purpose, data use, recording, voluntary participation and withdrawal. Ma
 ## Example short questions
 
 - Did you achieve what you came to do? What remains unresolved?
+- What could you choose or do that was difficult or unavailable before? Did you feel able to do it on your own terms?
+- What did the adaptation preserve, add or take away from the experience you wanted?
 - What did you need to check or correct yourself?
 - Did you understand what the agent had and had not done?
 - Could you change your mind, pace or support route when you needed to?

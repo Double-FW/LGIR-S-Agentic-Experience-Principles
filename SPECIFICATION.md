@@ -4,7 +4,7 @@ Double-FW Editor’s Draft 0.2.0 · 2026-12-03
 
 ## Purpose
 
-Start with the person’s purpose, needs and circumstances. Examine the complete delegation, its effects on others and whether the experience is comparably good.
+Start with what a person wants to do, take part in or enjoy. Ask what matters to them, what the agent could make possible, and how its actions could affect them or others. Examine the complete experience of using, directing or being affected by an agent, including background work and handovers between services.
 
 ## Status and scope
 
@@ -18,7 +18,7 @@ Each criterion records a human outcome, service duties, relevant Annex I needs, 
 
 ## 1. Legible
 
-**I can tell what's happening, what has happened and what needs me.**
+**I can tell what's happening, what has happened and what needs my attention.**
 
 People can identify who is involved and responsible, understand the agent’s scope and memory, follow the state of their work, and find the sources and evidence needed for decisions.
 
@@ -92,7 +92,7 @@ People can identify who is involved and responsible, understand the agent’s sc
 
 ## 2. Governable
 
-**I decide what it may do, and I can change my mind, knowing what can't be undone.**
+**I decide what the agent may do on my behalf. I can change my mind and know what can still be stopped or undone.**
 
 People with the appropriate authority can set meaningful boundaries, decide before consequential commitments, interrupt or transfer work, and choose another route. The service makes the limits of reversal and recovery clear.
 
@@ -166,7 +166,7 @@ People with the appropriate authority can set meaningful boundaries, decide befo
 
 ## 3. Interpretable
 
-**I can understand why, question it and put it right.**
+**I can understand why the agent acted as it did, question the outcome and get it put right.**
 
 People can understand the intended action, material effects, reasons and uncertainty well enough to make decisions. They can question misleading or incorrect information and reach an effective route to correction and remedy.
 
@@ -314,7 +314,7 @@ Agentic systems, their underlying data, and their human-facing interfaces must b
 
 ## 5. Satisfactory
 
-**I get what I came for, with dignity and no less opportunity than anyone else.**
+**I have a fair chance to achieve or enjoy what matters to me, on my own terms, with dignity and comparable choice and quality.**
 
 People with different needs, preferences and circumstances can achieve their purpose with comparable confidence, dignity, control and effort, without being made to feel lesser.
 
