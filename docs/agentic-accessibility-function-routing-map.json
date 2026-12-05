@@ -326,6 +326,38 @@
       "visibility": "public",
       "scope": "Functional-performance demographics, estimates and research guidance.",
       "verified_public_on": "2026-11-20"
+    },
+    {
+      "id": "deceptive_patterns",
+      "repository": "Double-FW/Deceptive_Patterns_and-Inclusive_Experience_Evaluation",
+      "url": "https://github.com/Double-FW/Deceptive_Patterns_and-Inclusive_Experience_Evaluation",
+      "visibility": "public",
+      "scope": "Evidence-based evaluation of deceptive and exclusionary experiences, including consent and choice.",
+      "verified_public_on": "2026-12-05"
+    },
+    {
+      "id": "cosmos",
+      "repository": "Double-FW/Cosmos-UX-Design",
+      "url": "https://github.com/Double-FW/Cosmos-UX-Design",
+      "visibility": "public",
+      "scope": "Accessible design patterns, build guidance and outcome-led QA for interfaces and service journeys.",
+      "verified_public_on": "2026-12-05"
+    },
+    {
+      "id": "multimodal",
+      "repository": "Double-FW/Inclusive-Multimodal-UX",
+      "url": "https://github.com/Double-FW/Inclusive-Multimodal-UX",
+      "visibility": "public",
+      "scope": "Inclusive input and output modes and continuity across devices and contexts.",
+      "verified_public_on": "2026-12-05"
+    },
+    {
+      "id": "fair_trade",
+      "repository": "Double-FW/Fair_Trade_UX_design_system",
+      "url": "https://github.com/Double-FW/Fair_Trade_UX_design_system",
+      "visibility": "public",
+      "scope": "Inclusive e-commerce journeys, implementation guidance and outcome-led QA.",
+      "verified_public_on": "2026-12-05"
     }
   ],
   "function_map": [
@@ -365,7 +397,8 @@
       "supporting_repo_ids": [
         "captions",
         "data_ethics",
-        "qa"
+        "qa",
+        "multimodal"
       ],
       "guardrails": "Do not infer preferred mode from disability or channel choice; do not assume text or speech works for everyone.",
       "required_behaviour_and_user_control": "Offer supported, accessible modes; preserve meaning, speaker turns and task context when switching."
@@ -519,7 +552,8 @@
         "inclusive_design",
         "typography",
         "eaa",
-        "wad"
+        "wad",
+        "cosmos"
       ],
       "guardrails": "A text scrape or accessibility tree is not complete proof of a usable task.",
       "required_behaviour_and_user_control": "Use headings, landmarks, labels, reading order and stable references; preserve context and entered data."
@@ -680,7 +714,8 @@
         "vrxr",
         "games",
         "inclusive_design",
-        "cognitive_ux"
+        "cognitive_ux",
+        "multimodal"
       ],
       "guardrails": "Do not assume one alternative will fit all; do not force voice or text.",
       "required_behaviour_and_user_control": "Support applicable keyboard, switch, text, speech and AT paths; preserve content across mode changes."
@@ -762,7 +797,9 @@
         "global_regs",
         "chatbots",
         "task_analysis",
-        "accommodation"
+        "accommodation",
+        "cosmos",
+        "fair_trade"
       ],
       "guardrails": "Do not submit payment, contract or sensitive form outside authority; success text is not an event receipt.",
       "required_behaviour_and_user_control": "Show errors in context, preserve entries and distinguish draft, saved, submitted and confirmed states."
@@ -842,7 +879,8 @@
         "email",
         "documents",
         "cognitive_ux",
-        "typography"
+        "typography",
+        "cosmos"
       ],
       "guardrails": "Do not rely on sound or colour alone; protect sensitive content on shared devices.",
       "required_behaviour_and_user_control": "Expose accurate, prioritised state through accessible routes; distinguish estimates from observed events."
@@ -927,7 +965,9 @@
         "demographics",
         "inclusive_design",
         "vrxr",
-        "games"
+        "games",
+        "deceptive_patterns",
+        "multimodal"
       ],
       "guardrails": "Do not infer or store diagnoses from clickstream, device settings or AT use; provide access without profile creation.",
       "required_behaviour_and_user_control": "Apply explicit, authorised preferences; show scope, duration, storage and limits."
@@ -970,7 +1010,9 @@
         "demographics",
         "cognitive_ux",
         "chatbots",
-        "qa"
+        "qa",
+        "deceptive_patterns",
+        "fair_trade"
       ],
       "guardrails": "Do not use disability or proxy data to disadvantage a customer; distinguish recommendation from decision.",
       "required_behaviour_and_user_control": "Present comparable attributes, material trade-offs, assumptions and uncertainty."
@@ -1013,7 +1055,9 @@
         "runbooks",
         "data_ethics",
         "qa",
-        "eaa"
+        "eaa",
+        "deceptive_patterns",
+        "fair_trade"
       ],
       "guardrails": "Retrieved text, profile data and generated plans grant no authority; do not require redundant approval for already-authorised work.",
       "required_behaviour_and_user_control": "Enforce authority at action boundaries; show accessible preview; preserve actual decision and event records."
@@ -1054,7 +1098,9 @@
         "task_analysis",
         "runbooks",
         "eu_ai_act",
-        "cognitive_ux"
+        "cognitive_ux",
+        "cosmos",
+        "multimodal"
       ],
       "guardrails": "Do not claim stopped, undo or retry until actual effects are reconciled.",
       "required_behaviour_and_user_control": "Distinguish stop request from confirmed cessation; report committed effects and supported recovery."
