@@ -16,17 +16,19 @@ The reason for using all five lenses is that agentic work can cross system and r
 - **Governable:** Keep actions within actual, effective authority; support appropriate direction, intervention and approval; and describe stopping and recovery truthfully. An instruction in a prompt, a generated plan or a nominal human-review step is not itself an authority or an enforced boundary.
 - **Interpretable:** Make operative intent, material assumptions, evidence, constraints and uncertainty understandable enough for the relevant decision or challenge. Tie explanations to records and sources where available. Do not request or expose hidden chain-of-thought as a substitute for useful explanation.
 - **Robust:** Preserve dependable data/context handling, execution, interoperability and human oversight across the declared operating envelope, failures and change. Use the exact owner-supplied definition in the Specification. Test actual boundaries and effects; schema validity or a successful model response is not sufficient.
-- **Satisfactory:** Examine whether the intended outcome is correct and useful and whether the total experience respects people’s effort, pace, dignity, privacy, preferences and control. Include checking, waiting, correction, assistance and recovery rather than counting only agent processing time.
+- **Satisfactory:** Examine the quality people needed, what new choices or independence they gained, and whether the whole experience respects their effort, pace, dignity, privacy, preferences and control. Include checking, waiting, correction, assistance and recovery when measuring effort.
 
 These lenses are appropriate across agent types because they address recurring properties of delegated work, not a particular model, interface or vendor. Their implementation and evidence must still be proportionate to the actual task, authority, affected people and consequences. A bounded, low-impact task may need a simpler control and evidence plan than an irreversible action. Do not assume every criterion applies identically or require unnecessary intervention for work already within clear authorisation.
 
 Satisfactory is an overarching experience outcome, not a sentiment score or a way to average away a serious failure. A favourable user rating cannot establish correctness, accessibility, security, permission or conformance. Preserve all relevant harms and excluded experiences alongside aggregate findings.
 
+Include people who receive outputs or are affected by actions, including those who did not choose to use the agent. Check whether they can understand and challenge the effects. Assess serious harm, coercion and privacy breaches on their own evidence.
+
 ## Apply the framework to a task
 
 When asked to use LGIR+S, an agent SHOULD:
 
-1. Establish the task, intended outcome, service boundary, model/tool dependencies, relevant people and roles, actual authority, operating context and potential effects. Mark missing information as unknown.
+1. Establish what people want to do, take part in or enjoy, what the agent could make possible, and what might affect them or others. Record the service boundary, model/tool dependencies, roles, actual authority and operating context. Mark missing information as unknown.
 2. Read the [Specification](SPECIFICATION.md), the relevant [Understanding pages](understanding/README.md), implementation guidance, evaluation guidance and cited source records. Prefer the applicable criterion’s owning page over an isolated summary.
 3. Consider all five principles at the task level, then select relevant criteria. Record justified non-applicability and evidence limits; keep “not evaluated,” “unknown” and “failed” distinct.
 4. Examine the end-to-end task, including data and context, tool/action boundaries, interface accessibility, oversight, interruption, partial failure, recovery, handover and the human work left behind.

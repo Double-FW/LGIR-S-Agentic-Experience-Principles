@@ -1,16 +1,16 @@
 # Start here
 
-Begin with a person’s purpose and circumstances. An agent can help with a task, but its actions and failures can affect the person and others.
+Begin with what someone wants to do, take part in or enjoy. Ask what matters to them, what the agent could make possible and who else its actions could affect.
 
-| Principle | Human question |
+| Principle | What I should be able to expect |
 | --- | --- |
-| Legible | I can tell what's happening, what has happened and what needs me. |
-| Governable | I decide what it may do, and I can change my mind, knowing what can't be undone. |
-| Interpretable | I can understand why, question it and put it right. |
+| Legible | I can tell what's happening, what has happened and what needs my attention. |
+| Governable | I decide what the agent may do on my behalf. I can change my mind and know what can still be stopped or undone. |
+| Interpretable | I can understand why the agent acted as it did, question the outcome and get it put right. |
 | Robust | I can depend on it when things change or go wrong. |
-| Satisfactory | I get what I came for, with dignity and no less opportunity than anyone else. |
+| Satisfactory | I have a fair chance to achieve or enjoy what matters to me, on my own terms, with dignity and comparable choice and quality. |
 
-Use Annex I as a functional-needs lens, LGIR for safe agency, Rams for design quality and Satisfactory for the comparable experience. Consider the whole task and affected non-users. Provide an equivalent non-agent route.
+Use Annex I to find functional barriers, LGIR to examine safe agency, Rams to consider design quality and Satisfactory to judge the whole experience. Include what an agent can make possible, what matters to people affected by its actions and whether they can raise a challenge. Provide an equivalent non-agent route.
 
 1. Read the [rationale](docs/web-wcag-vs-agentic-ai.md) and [Annex I scope](docs/annex-i-scope.md).
 2. Agree the person’s purpose, relevant needs, authority and outcome thresholds.

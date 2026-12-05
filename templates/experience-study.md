@@ -16,7 +16,7 @@ Response: [To complete]
 
 ## Task and comparator
 
-Define correct/useful outcomes and comparable appropriate access conditions.
+Define what people want to do, take part in or enjoy, what makes that experience worthwhile and which comparisons use appropriate access conditions.
 
 Response: [To complete]
 
@@ -28,7 +28,7 @@ Response: [To complete]
 
 ## Participant account
 
-Choose proportionate questions about control, dignity, usefulness and reasons for satisfaction/dissatisfaction.
+Choose proportionate questions about control, dignity, usefulness and reasons for satisfaction or dissatisfaction. Ask what people could now choose or do and what the adaptation changed about the experience they wanted.
 
 Response: [To complete]
 
@@ -50,12 +50,13 @@ Before testing, document the independent minimum, representative best-served ref
 
 | Measure | Planned evidence and threshold | Results by tested need and route |
 | --- | --- | --- |
-| Outcome | Correct and useful completion | [Not evaluated] |
+| Outcome | Quality of the result, participation or enjoyment that matters to the person | [Not evaluated] |
 | Effort | Active and elapsed time, checking, correction and recovery | [Not evaluated] |
 | Control | Ability to change course when wanted | [Not evaluated] |
 | Confidence | Understanding of state and whether confidence is justified | [Not evaluated] |
 | Dignity | Disclosure, repetition, delay, dependence and voluntary accounts | [Not evaluated] |
 | Choice | Real alternatives and willingness to use the route again | [Not evaluated] |
+| Independence and autonomy | New options, choice of support and ability to take part on one’s own terms | [Not evaluated] |
 | Environmental cost | Defined resource measure, boundary and comparison | [Not evaluated] |
 
 Record uncertainty and coverage without averaging away a serious shortfall. A serious shortfall is Not met; record the owner and remedy, restriction or no-release decision. Retest after changes.

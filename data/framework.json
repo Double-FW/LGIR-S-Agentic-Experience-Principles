@@ -3,6 +3,7 @@
   "version": "0.2.0",
   "date": "2026-12-03",
   "status": "Double-FW editorial draft; no external endorsement or independent validation",
+  "purpose": "Start with what a person wants to do, take part in or enjoy. Ask what matters to them, what the agent could make possible, and how its actions could affect them or others. Examine the complete experience of using, directing or being affected by an agent, including background work and handovers between services.",
   "robust_definition": "Agentic systems, their underlying data, and their human-facing interfaces must be resilient, transparent, and interoperable enough to operate reliably across diverse models, shifting contexts, and human oversight mechanisms, both now and as capabilities evolve.",
   "robust_definition_origin": "Gareth Ford Williams, supplied in this conversation on 20 November 2026; wording retained unchanged",
   "satisfactory_definition": "People with different needs, preferences and circumstances can achieve their purpose with comparable confidence, dignity, control and effort, without being made to feel lesser.",
@@ -12,19 +13,19 @@
       "number": 1,
       "name": "Legible",
       "definition": "People can identify who is involved and responsible, understand the agent’s scope and memory, follow the state of their work, and find the sources and evidence needed for decisions.",
-      "headline": "I can tell what's happening, what has happened and what needs me."
+      "headline": "I can tell what's happening, what has happened and what needs my attention."
     },
     {
       "number": 2,
       "name": "Governable",
       "definition": "People with the appropriate authority can set meaningful boundaries, decide before consequential commitments, interrupt or transfer work, and choose another route. The service makes the limits of reversal and recovery clear.",
-      "headline": "I decide what it may do, and I can change my mind, knowing what can't be undone."
+      "headline": "I decide what the agent may do on my behalf. I can change my mind and know what can still be stopped or undone."
     },
     {
       "number": 3,
       "name": "Interpretable",
       "definition": "People can understand the intended action, material effects, reasons and uncertainty well enough to make decisions. They can question misleading or incorrect information and reach an effective route to correction and remedy.",
-      "headline": "I can understand why, question it and put it right."
+      "headline": "I can understand why the agent acted as it did, question the outcome and get it put right."
     },
     {
       "number": 4,
@@ -36,7 +37,7 @@
       "number": 5,
       "name": "Satisfactory",
       "definition": "People with different needs, preferences and circumstances can achieve their purpose with comparable confidence, dignity, control and effort, without being made to feel lesser.",
-      "headline": "I get what I came for, with dignity and no less opportunity than anyone else."
+      "headline": "I have a fair chance to achieve or enjoy what matters to me, on my own terms, with dignity and comparable choice and quality."
     }
   ]
 }

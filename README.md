@@ -4,19 +4,28 @@
 
 Double FW Ltd · Editor's Draft 0.2.0 · 3 December 2026 · MIT
 
-Start with the person: what are they trying to do, what matters to them, and what could happen to them or others? LGIR+S is a draft for designing and evaluating the complete experience of delegating work to an agent.
+Start with the person. What are they trying to do, take part in or enjoy? What matters to them? What could the agent make possible, and what could happen to them or to others?
+
+LGIR+S is a draft for designing and evaluating the complete experience of using, directing or being affected by an agent. Consider asking, delegating, supervising, approving, stopping, recovering and challenging, including when an agent works in the background or moves between services.
 
 ## The one-page model
 
-| Principle | Human question |
+| Principle | What I should be able to expect |
 | --- | --- |
-| Legible | I can tell what's happening, what has happened and what needs me. |
-| Governable | I decide what it may do, and I can change my mind, knowing what can't be undone. |
-| Interpretable | I can understand why, question it and put it right. |
+| Legible | I can tell what's happening, what has happened and what needs my attention. |
+| Governable | I decide what the agent may do on my behalf. I can change my mind and know what can still be stopped or undone. |
+| Interpretable | I can understand why the agent acted as it did, question the outcome and get it put right. |
 | Robust | I can depend on it when things change or go wrong. |
-| Satisfactory | I get what I came for, with dignity and no less opportunity than anyone else. |
+| Satisfactory | I have a fair chance to achieve or enjoy what matters to me, on my own terms, with dignity and comparable choice and quality. |
 
-Use four lenses throughout: Annex I functional needs; safe agency through LGIR; good design through Rams's ten principles; and comparable quality through Satisfactory. Consider asking, supervising, approving, stopping, recovering and challenging. Satisfactory is an overarching outcome, not a rating that can erase serious harm.
+- **EAA Annex I, Section VII** helps identify whose ways of taking part the design needs to consider and where barriers might arise. Consider overlapping and changing needs across the journey. See [Annex I scope](docs/annex-i-scope.md).
+- **LGIR** describes what people need to understand, direct, challenge and depend on agentic behaviour.
+- **Dieter Rams's ten principles** inform design quality. An agent can adapt how someone takes part and preserve what they value, such as suspense in a game or the character of a service. See the [design rationale](docs/web-wcag-vs-agentic-ai.md#rams-crosswalk).
+- **Satisfactory** is the overarching outcome. Compare what people can achieve, how they experience it, what it takes and what new options the agent opens up. See [Satisfactory experience](implementation/satisfactory-experience-and-research.md).
+
+Serious harm, coercion and breaches of privacy require action even when the person directing the agent is satisfied. People affected by an agent should also be able to understand and challenge what it did.
+
+In a live workshop, an agent might help someone follow the discussion privately and prepare a contribution. LGIR asks whether they know when the contribution will be shared, can control it, can correct the agent's interpretation and can keep taking part if the tool fails. Satisfactory asks whether they can influence the decision while it is still open and feel able to participate on their own terms.
 
 Agree the intended outcome, access needs, thresholds, evidence and responsible human before testing. Provide a non-agent route to an equivalent service outcome. A serious shortfall for any tested group is Not met; missing evidence is Not evaluated or Inconclusive. See the [evaluation method](docs/evaluation-and-claims.md).
 
