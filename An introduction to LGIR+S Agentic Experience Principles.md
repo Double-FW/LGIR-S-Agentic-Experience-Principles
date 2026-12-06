@@ -19,7 +19,7 @@ An accessible confirmation button still matters. So do the information and time 
 
 ### Dieter Rams and the quality of the design
 
-Dieter Rams’s ten principles of good design offer a way to discuss quality that applies to everyone using or affected by an agent. The principles arose in product design. Applying them to agents is the repository’s interpretation. They prompt us to ask whether the innovation is useful, whether the interaction suits its purpose, how much attention it demands and whether it remains dependable over time. None of those questions depends on whether a person identifies as disabled.
+Dieter Rams’s ten principles of good design offer a way to discuss quality that applies to everyone using or affected by an agent. The principles arose in product design in the 1970s and are still at the core of many design philosophies such as used by Apple. Applying them to agents prompt us to ask whether the innovation is useful, whether the interaction suits its purpose, how much attention it demands and whether it remains dependable over time. None of those questions depends on whether a person identifies as disabled.
 
 | Rams’s design principle, paraphrased | Application to agentic experience | Illustrative LGIR+S anchors |
 | --- | --- | --- |
@@ -55,6 +55,8 @@ The following is a design reading of the functional criteria, rather than statut
 Rams’s design ambitions apply across these ways of perceiving, interacting and taking part. For example, an unobtrusive update could be available for review in text, briefly announced or communicated through a chosen tactile cue. Each route should preserve what matters about the event and allow an appropriate response. Test combinations and changes in need, such as a person using magnification and switch input who also needs time to read and think. Avoid treating a modality or diagnosis as a fixed description of what works for someone.
 
 ## LGIR+S and why it applies to everyone
+
+LGIR+S is a combination of the relevant parts of POUR and agentic process design, Dieter Rams's principles and the different modalities of experience and need identified by the EAA.
 
 | Principle | Human expectation | Why it matters for agentic UX |
 | --- | --- | --- |
