@@ -38,6 +38,7 @@
     "examples/ex08.md",
     "examples/ex09.md",
     "examples/ex10.md",
+    "examples/ex11.md",
     "examples/records/README.md",
     "examples/records/failed-before-effect.json",
     "examples/records/irreversible-send.json",

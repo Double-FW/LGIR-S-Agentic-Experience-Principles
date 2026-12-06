@@ -16,6 +16,7 @@ The framework can be used before implementation, during procurement, in design r
 | Multi-agent coordination | Do task intent, limits, evidence and actual states survive each handover? | Adapt EX02 and EX04; preserve identities and authority across actors |
 | Live workshop or shared decision | Can people contribute while the decision is open, and challenge how an agent uses their words? | [EX09](../examples/ex09.md) |
 | Shared model or creative work | Can people independently verify the agent’s changes, retain authorship and remedy effects on other people’s work? | [EX10](../examples/ex10.md) |
+| Identity, chosen support and delegated booking | Can a person use an accessible identity route and chosen support while retaining control of their authority across services? | [EX11](../examples/ex11.md) and [delegation record](../templates/delegation-record.md) |
 
 These routes are starting points, not exhaustive mappings or findings of legal applicability.
 

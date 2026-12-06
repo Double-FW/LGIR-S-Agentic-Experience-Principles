@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added identity and chosen support guidance, an extended delegation record and a fictional cross-service booking case. Added FG-TIDA context with its submission and hypothetical status.
+
 - Updated the one-page model and broadened the starting point to include what people want to do, take part in or enjoy, and how agents can affect others.
 - Extended Satisfactory experience guidance and evaluation prompts to cover autonomy, chosen support, adaptation and the qualities people value in the experience.
 - Added testable timing for consequential updates, guidance on shared authority and challenge, and a human explanation of safe recovery.

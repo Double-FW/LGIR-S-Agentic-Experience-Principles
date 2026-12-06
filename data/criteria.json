@@ -16,7 +16,8 @@
       "failure_example": "The expected behaviour is absent, misleading or unavailable to an affected person.",
       "example_ids": [
         "EX01",
-        "EX09"
+        "EX09",
+        "EX11"
       ],
       "source_ids": [
         "DFW-COG",
@@ -46,7 +47,8 @@
       "expected_observation": "The observed behaviour meets the pre-agreed task-specific threshold across each tested relevant route and need; record any failure and missing coverage.",
       "failure_example": "The expected behaviour is absent, misleading or unavailable to an affected person.",
       "example_ids": [
-        "EX02"
+        "EX02",
+        "EX11"
       ],
       "source_ids": [
         "DFW-SYN",
@@ -79,7 +81,8 @@
       "example_ids": [
         "EX01",
         "EX09",
-        "EX10"
+        "EX10",
+        "EX11"
       ],
       "source_ids": [
         "MCP-CANCEL",
@@ -110,7 +113,8 @@
       "failure_example": "The expected behaviour is absent, misleading or unavailable to an affected person.",
       "example_ids": [
         "EX03",
-        "EX10"
+        "EX10",
+        "EX11"
       ],
       "source_ids": [
         "DFW-ETH",
@@ -143,12 +147,15 @@
       "example_ids": [
         "EX02",
         "EX09",
-        "EX10"
+        "EX10",
+        "EX11"
       ],
       "source_ids": [
         "OWASP-PI",
         "DFW-SYN",
-        "EAA-ANNEX-I"
+        "EAA-ANNEX-I",
+        "ITU-TIDA-TOR",
+        "ITU-TIDA-WG0-076"
       ],
       "technique_id": "T30",
       "authority": "Double-FW candidate requirement; editorial draft for local review/pilot only",
@@ -174,7 +181,8 @@
       "expected_observation": "The observed behaviour meets the pre-agreed task-specific threshold across each tested relevant route and need; record any failure and missing coverage.",
       "failure_example": "The expected behaviour is absent, misleading or unavailable to an affected person.",
       "example_ids": [
-        "EX05"
+        "EX05",
+        "EX11"
       ],
       "source_ids": [
         "DFW-SYN",
@@ -207,7 +215,8 @@
       "failure_example": "The expected behaviour is absent, misleading or unavailable to an affected person.",
       "example_ids": [
         "EX01",
-        "EX10"
+        "EX10",
+        "EX11"
       ],
       "source_ids": [
         "MCP-CANCEL",
@@ -239,12 +248,15 @@
       "failure_example": "A person can submit a request by phone but the staffed route closes before a usable slot is available. Another person depends on the agent to receive the service and has no fallback when it is withdrawn.",
       "example_ids": [
         "EX04",
-        "EX09"
+        "EX09",
+        "EX11"
       ],
       "source_ids": [
         "DFW-COG",
         "DFW-ETH",
-        "EAA-ANNEX-I"
+        "EAA-ANNEX-I",
+        "ITU-TIDA-TOR",
+        "ITU-TIDA-WG0-076"
       ],
       "technique_id": "T33",
       "authority": "Double-FW candidate requirement; editorial draft for local review/pilot only",
@@ -270,7 +282,8 @@
       "expected_observation": "The observed behaviour meets the pre-agreed task-specific threshold across each tested relevant route and need; record any failure and missing coverage.",
       "failure_example": "The expected behaviour is absent, misleading or unavailable to an affected person.",
       "example_ids": [
-        "EX06"
+        "EX06",
+        "EX11"
       ],
       "source_ids": [
         "DFW-SYN",
@@ -366,7 +379,8 @@
       "example_ids": [
         "EX07",
         "EX09",
-        "EX10"
+        "EX10",
+        "EX11"
       ],
       "source_ids": [
         "DFW-ETH",
@@ -397,7 +411,8 @@
       "expected_observation": "The observed behaviour meets the pre-agreed task-specific threshold across each tested relevant route and need; record any failure and missing coverage.",
       "failure_example": "The expected behaviour is absent, misleading or unavailable to an affected person.",
       "example_ids": [
-        "EX03"
+        "EX03",
+        "EX11"
       ],
       "source_ids": [
         "DFW-QA",
@@ -462,7 +477,8 @@
       "example_ids": [
         "EX01",
         "EX09",
-        "EX10"
+        "EX10",
+        "EX11"
       ],
       "source_ids": [
         "MCP-CANCEL",
@@ -525,7 +541,8 @@
       "failure_example": "The expected behaviour is absent, misleading or unavailable to an affected person.",
       "example_ids": [
         "EX06",
-        "EX10"
+        "EX10",
+        "EX11"
       ],
       "source_ids": [
         "DFW-POURS",
@@ -624,13 +641,16 @@
       "example_ids": [
         "EX07",
         "EX09",
-        "EX10"
+        "EX10",
+        "EX11"
       ],
       "source_ids": [
         "DFW-ETH",
         "DFW-POURS",
         "EAA-ANNEX-I",
-        "RAMS-TEN"
+        "RAMS-TEN",
+        "ITU-TIDA-TOR",
+        "ITU-TIDA-WG0-076"
       ],
       "technique_id": "T45",
       "authority": "Double-FW candidate requirement; editorial draft for local review/pilot only",

@@ -10,7 +10,7 @@ import render_documents
 
 ROOT=Path(__file__).resolve().parents[1]
 OWNER_DEFINITION='Agentic systems, their underlying data, and their human-facing interfaces must be resilient, transparent, and interoperable enough to operate reliably across diverse models, shifting contexts, and human oversight mechanisms, both now and as capabilities evolve.'
-EXPECTED_EXAMPLE_IDS = {f'EX{number:02d}' for number in range(1, 11)}
+EXPECTED_EXAMPLE_IDS = {f'EX{number:02d}' for number in range(1, 12)}
 
 def operation_errors(record,schema):
     errors=[]
@@ -64,7 +64,7 @@ def check(root=ROOT):
             if s.get('public') is not True or not re.fullmatch('[a-f0-9]{40}',s.get('commit','')):fail('Double-FW source is not recorded as public/pinned')
             prefix=f"https://github.com/{s.get('repository')}/blob/{s.get('commit')}/"
             if not s['url'].startswith(prefix):fail('Double-FW source URL does not use its pinned revision')
-    if set(examples)!=EXPECTED_EXAMPLE_IDS:fail('Expected the ten worked cases EX01 to EX10')
+    if set(examples)!=EXPECTED_EXAMPLE_IDS:fail('Expected the eleven worked cases EX01 to EX11')
     for eid,e in examples.items():
         if e.get('fictional') is not True or e.get('evaluation_status')!='not_evaluated':fail(eid+': fictional case falsely promoted to product evidence')
         if set(e.get('application',{}))!={'Legible','Governable','Interpretable','Robust','Satisfactory'}:fail(eid+': missing principle application')

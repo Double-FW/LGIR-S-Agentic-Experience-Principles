@@ -51,6 +51,7 @@ The expected behaviour is absent, misleading or unavailable to an affected perso
 - [EX02: A procurement agent reads a hostile supplier document](../examples/ex02.md)
 - [EX09: An agent helps someone contribute to a live workshop](../examples/ex09.md)
 - [EX10: A designer directs changes to a shared design model](../examples/ex10.md)
+- [EX11: A person delegates a booking with chosen identity support](../examples/ex11.md)
 
 ## Evidence and limits
 
@@ -61,3 +62,5 @@ Retain the requirement ID, exact evaluated scope, method, observed outcome, sour
 - [OWASP-PI: OWASP LLM01:2025 Prompt Injection](https://genai.owasp.org/llmrisk/llm01-prompt-injection/) — Threat reference; no guarantee that a listed defence prevents every attack.
 - [DFW-SYN: Double-FW/Synchronistic-Design-Formal-Operating-Model / README.md](https://github.com/Double-FW/Synchronistic-Design-Formal-Operating-Model/blob/8d3caf35eedc71c423f32c77947e3eb862066f61/README.md) — Public practitioner guidance; preserve original draft/adoption status. Not independently validated or a substitute for applicable primary requirements.
 - [EAA-ANNEX-I: Directive (EU) 2019/882, Annex I](https://eur-lex.europa.eu/eli/dir/2019/882/oj) — Primary text; applicability and relationship between sections require case-specific assessment.
+- [ITU-TIDA-TOR: ITU-T FG-TIDA terms of reference](https://www.itu.int/en/ITU-T/focusgroups/tida/Pages/ToR.aspx) — Focus group scope and planned pre-standardisation work; does not establish an adopted standard or endorsement of LGIR+S.
+- [ITU-TIDA-WG0-076: FG-TIDA WG0-076: assurance-equivalent access](https://tida-datatracker.org/doc/fg-tida-fg-tida-wg0use-cases-issue81-6923a16871/text/0.0/) — Public individual contribution, version 0.0, submitted and hypothetical; not a group-approved requirement or participant evidence.

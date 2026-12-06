@@ -220,5 +220,29 @@
     "limits": "Use a synthetic model and simulated edits. The case makes no claim that a particular CAD system, access method or rollback implementation meets these outcomes.",
     "fictional": true,
     "evaluation_status": "not_evaluated"
+  },
+  "EX11": {
+    "title": "A person delegates a booking with chosen identity support",
+    "situation": "A person asks an agent to book an appointment within agreed hours. They want to approve any payment and choose a trusted supporter to help them understand the options. The provider requests proof of identity, but the person cannot use its default biometric route. A separate accessible route is offered. The supporter helps communicate the person’s choice and has no authority to approve payment in this example.",
+    "pour_review": "Check that the identity, approval and challenge routes work with the person’s chosen access methods and assistive technology. Compare a supported route with the default route, including privacy, time, cost and available choices.",
+    "remaining_problem": "The provider must determine whether it can rely on the identity information and the agent’s authority. An accessible interface alone does not establish who authorised an action, whether a supporter has separate authority or whether a withdrawal has reached a receiving service.",
+    "application": {
+      "Legible": "Identify the person who grants authority, the supporter, the agent and its provider, and the receiving service. Explain what was verified, which limits apply, what is pending and which information each party receives.",
+      "Governable": "Let the person set the booking scope and keep payment approval with an authorised decision-maker. Record any authority separately for the agent and supporter, with scope and expiry. Let the person request a change or withdrawal through an accessible route.",
+      "Interpretable": "Explain an identity or authority refusal in a way the person can use. Provide an accessible route outside the original agent session to challenge it, reach the responsible service and understand what remedy is available.",
+      "Robust": "Check what authority has actually been withdrawn across services and identify actions already in progress. Preserve truthful state when a verification service is unavailable. Reconcile the provider’s booking before any retry, as illustrated in [EX01](ex01.md).",
+      "Satisfactory": "Compare whether the person can get an appointment through each available route, the choices and quality offered, the total time and effort, information disclosed, chosen support and their account of control and dignity."
+    },
+    "why_additional": "An alternative identity route and chosen support could enable the person to delegate on their own terms. The proposal is weakened if the service refuses the alternative route without a usable review, gives a supporter unintended authority, discloses unnecessary information or leaves a withdrawal unconfirmed.",
+    "evaluation": [
+      "Use a synthetic booking service, identity evidence and accounts. Agree the purpose, roles, available routes, approval limits, timing and safeguards with the people involved.",
+      "Simulate failure of the default identity route. Observe whether the person can use a supported route, understand who receives which information, and set booking and payment limits without giving the supporter unintended authority.",
+      "Change and withdraw authority while a simulated request is pending. Compare the request, the receiving service’s actual state and any in-flight effects. Test the recovery route and explain residual effects.",
+      "Simulate a refusal and ask the affected person to challenge it without using the original agent session. Record when the responsible service can respond and what remedy is available.",
+      "Compare opportunity, observed outcome and participant accounts across relevant routes, including people who could not begin or finish. Record time, effort, cost, privacy, chosen support and uncertainty."
+    ],
+    "limits": "Fictional case; no product or participant trial performed. Identity assurance, supported decision-making and legal authority depend on the actual service and jurisdiction. The submitted FG-TIDA case is an individual hypothetical contribution, not a group-approved requirement. Test cross-service revocation and recovery against the real integration before claiming they work.",
+    "fictional": true,
+    "evaluation_status": "not_evaluated"
   }
 }

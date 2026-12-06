@@ -48,6 +48,7 @@ The expected behaviour is absent, misleading or unavailable to an affected perso
 
 - [EX06: A travel agent optimises price but misses the actual goal](../examples/ex06.md)
 - [EX10: A designer directs changes to a shared design model](../examples/ex10.md)
+- [EX11: A person delegates a booking with chosen identity support](../examples/ex11.md)
 
 ## Evidence and limits
 

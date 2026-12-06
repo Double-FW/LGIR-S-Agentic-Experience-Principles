@@ -242,5 +242,21 @@
     "accessed": "2026-12-03",
     "retrieval_status": "content_retrieved",
     "source_type": "external_primary_reference"
+  },
+  {
+    "id": "ITU-TIDA-TOR",
+    "title": "ITU-T FG-TIDA terms of reference",
+    "url": "https://www.itu.int/en/ITU-T/focusgroups/tida/Pages/ToR.aspx",
+    "scope": "Focus group scope and planned pre-standardisation work; does not establish an adopted standard or endorsement of LGIR+S.",
+    "accessed": "2026-12-06",
+    "source_type": "external_primary"
+  },
+  {
+    "id": "ITU-TIDA-WG0-076",
+    "title": "FG-TIDA WG0-076: assurance-equivalent access",
+    "url": "https://tida-datatracker.org/doc/fg-tida-fg-tida-wg0use-cases-issue81-6923a16871/text/0.0/",
+    "scope": "Public individual contribution, version 0.0, submitted and hypothetical; not a group-approved requirement or participant evidence.",
+    "accessed": "2026-12-06",
+    "source_type": "external_contribution"
   }
 ]

@@ -8,7 +8,7 @@ The repository integrity checker and regression suite check documentation and da
 
 - Five named principles and preservation of the exact owner-supplied Agentic Robustness definition.
 - Twenty distinct candidate criterion IDs and their required context fields.
-- Ten fictional case records, with five-principle applications and explicit Not evaluated status.
+- Eleven fictional case records, with five-principle applications and explicit Not evaluated status.
 - Valid source, example and technique references and recorded public/pinned Double-FW source relationships.
 - Agreement between canonical records and generated specification, Understanding, technique and case views.
 - Relative Markdown destinations and fragments outside fenced literal examples.
@@ -22,7 +22,7 @@ They do not implement or evaluate an agent, verify real provider events, authent
 
 External primary reference pages and seven public Double-FW documents were inspected for this edition. The latter are recorded at exact commits. This is selected-source review, not an exhaustive audit of all linked content. Protocol versions are pinned examples rather than claims about the latest versions.
 
-All 20 product evaluation statuses remain Not evaluated. All ten cases are fictional. Normative-style candidate requirements, provisional local priorities and informative techniques are draft material for review and pilot.
+All 20 product evaluation statuses remain Not evaluated. All eleven cases are fictional. Normative-style candidate requirements, provisional local priorities and informative techniques are draft material for review and pilot.
 
 ## Run the checks
 

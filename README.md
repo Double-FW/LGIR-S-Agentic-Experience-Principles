@@ -47,11 +47,12 @@ The owner-supplied Robust definition is preserved exactly in the [Specification]
 | Connect agentic experience with EU AI governance | [EU AI Act governance runbook](https://github.com/Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery/blob/main/docs/governance-runbook.md) and its LGIR+S workflow mapping |
 | Plan assessment and report limitations | [Evaluation and claims](docs/evaluation-and-claims.md), [activities and roles](docs/evaluation-and-claims.md#activities-and-roles), [templates](templates/README.md) |
 | Try the pilot scenarios | [Live workshop](examples/ex09.md), [shared design model](examples/ex10.md), [research plan](docs/research-and-open-questions.md#first-pilot-scenarios) |
+| Explore identity and chosen support | [Identity and booking example](examples/ex11.md), [delegation record](templates/delegation-record.md) |
 | Work with an AI assistant | [AGENTS.md](AGENTS.md) |
 
 ## What this edition contains
 
-Five principles, 20 candidate criteria with Understanding pages, implementation techniques, ten fictional worked applications, assessment templates, machine-readable criterion and source records, and illustrative operation records with local integrity checks. The fictional cases and proposed probes support pilot planning.
+Five principles, 20 candidate criteria with Understanding pages, implementation techniques, eleven fictional worked applications, assessment templates, machine-readable criterion and source records, and illustrative operation records with local integrity checks. The fictional cases and proposed probes support pilot planning.
 
 Use applicable accessibility, privacy and security requirements alongside this framework and involve affected people.
 

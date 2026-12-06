@@ -49,6 +49,7 @@ A participant receives an accurate decision notice through their access route af
 - [EX01: A booking agent times out after commitment](../examples/ex01.md)
 - [EX09: An agent helps someone contribute to a live workshop](../examples/ex09.md)
 - [EX10: A designer directs changes to a shared design model](../examples/ex10.md)
+- [EX11: A person delegates a booking with chosen identity support](../examples/ex11.md)
 
 ## Evidence and limits
 
