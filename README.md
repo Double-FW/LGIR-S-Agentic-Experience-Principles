@@ -44,6 +44,7 @@ The owner-supplied Robust definition is preserved exactly in the [Specification]
 | Design human oversight and interaction | [Human-Agent Legibility & Co-Agency](implementation/human-agent-legibility-and-co-agency.md) |
 | Evaluate useful outcomes and human effort | [Satisfactory experience](implementation/satisfactory-experience-and-research.md) |
 | Apply the framework to an actual project | [Applications](docs/applications.md), [worked examples](examples/README.md), [adoption runbook](docs/adoption-runbook.md) |
+| Connect agentic experience with EU AI governance | [EU AI Act governance runbook](https://github.com/Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery/blob/main/docs/governance-runbook.md) and its LGIR+S workflow mapping |
 | Plan assessment and report limitations | [Evaluation and claims](docs/evaluation-and-claims.md), [activities and roles](docs/evaluation-and-claims.md#activities-and-roles), [templates](templates/README.md) |
 | Try the pilot scenarios | [Live workshop](examples/ex09.md), [shared design model](examples/ex10.md), [research plan](docs/research-and-open-questions.md#first-pilot-scenarios) |
 | Work with an AI assistant | [AGENTS.md](AGENTS.md) |

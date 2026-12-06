@@ -8,6 +8,8 @@ Record the purpose and decision; service/journey; affected people and roles; cha
 
 Select relevant candidate criteria with reasons. Give each a documented evaluation route. Use automation for reliable observable properties, manual/AT inspection for interaction, appropriate specialists for security/data/sector questions, and participation for actual experience. A source prompt, expected result or synthetic fixture is not an executed test.
 
+For a journey involving EU AI Act governance, the [EU AI Act governance runbook](https://github.com/Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery/blob/main/docs/governance-runbook.md) maps its workflows to relevant LGIR+S criteria. Use it to plan shared questions and evidence. Record the actual legal scope and role through the source and applicability workflows, and keep those decisions separate from candidate criteria and product or participant findings.
+
 ## Use distinct result states
 
 | State | Meaning |

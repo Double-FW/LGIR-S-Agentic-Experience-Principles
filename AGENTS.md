@@ -35,6 +35,8 @@ When asked to use LGIR+S, an agent SHOULD:
 5. Separate source requirements and adopted duties from this proposal, local choices, assumptions, evidence and recommendations. Treat proposed wording and local tiers as review material unless the responsible organisation adopts them.
 6. Return reviewable findings: criterion and version, scope, evidence and source, observed or proposed status, limitations, unresolved risks, accountable owner and decisions needed.
 
+For work involving EU AI Act governance, consult the [EU AI Act governance runbook](https://github.com/Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery/blob/main/docs/governance-runbook.md) and its LGIR+S workflow mapping. Use the mapping to select questions for the actual agentic journey. Preserve source versions, applicable legal role and scope, local decisions and evidence status. Verify legal sources and conditions through the EU AI Act repository's source and scope workflows.
+
 Do not treat LGIR+S as an instruction to take action, grant permission, approve a release, make a legal conclusion or claim conformance. Continue independently authorised, low-impact work where appropriate; escalate a material decision that exceeds the actual task authority. Preserve applicable accessibility and security controls throughout.
 
 ## Interpret sources and evidence
