@@ -15,6 +15,12 @@ LGIR+S is an editorial proposal. Its completeness, criterion reliability, tier a
 9. How should evidence be maintained when supplier training lineage, transaction visibility or rollback capabilities are incomplete?
 10. What changes are needed for voice-only services, embodied systems, safety-critical services or consequential background decisions? These need specialist domain methods, not an unmodified web test.
 
+### What evidence would make a confidence score useful?
+
+For [LGIRS-3.7](../SPECIFICATION.md#lgirs-3-7), investigate what the score actually refers to, such as the correctness of an answer or the likelihood that a proposed action will succeed. Compare reported scores with independently checked outcomes across enough relevant cases to show where the score works and where the evidence is uncertain. For example, if the service reports about 80% confidence on a set of comparable answers, check whether about eight in ten are correct. Report the task, operating conditions, model and tool versions, sample size, missing outcomes and limits of the comparison. Examine relevant tasks and access routes separately where the evidence allows.
+
+Agreement across cases does not verify the answer in front of someone. Keep the source and uncertainty available when a person has to decide whether to rely on that answer. This is an open research question rather than a new pass threshold.
+
 ## Proposed staged research
 
 Start with expert review of scope, terminology and criterion clarity, including disability/accessibility, engineering, security, research and relevant governance expertise. Use the following fictional desk cases to find ambiguities and plan participant studies.

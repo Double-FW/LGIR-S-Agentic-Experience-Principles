@@ -6,13 +6,17 @@ Informative · Editor’s Draft 0.2.0 · No product result established
 
 ## Candidate criterion
 
-The service MUST provide an accessible non-agent route to an equivalent substantive service outcome, including human support where needed. It MUST assess equivalence in outcome, access, cost, delay, privacy and control. It MUST record additional capabilities, who can use them and any disadvantage if a comparable route is unavailable. It MUST NOT make research participation a condition of service.
+Provide an accessible way to get the same essential result without using the agent. Include help from a person where needed.
+
+Compare what people can achieve through each route, how easy it is to use, what it costs, how long it takes, what they have to share and how much control they have.
+
+Record what extra options the agent provides, who can use them and who is disadvantaged if there is no comparable alternative. People must be able to use the service without taking part in research.
 
 **Local priority:** Essential protections (provisional; not conformance).
 
 ## Intent and potential benefit
 
-I can choose a route that does not use the agent.
+I can get the same essential result without using the agent. I can get help from a person if I need it.
 
 This is a rationale to investigate, not a measured effectiveness claim. Confirm its relevance with the affected people and the actual service.
 

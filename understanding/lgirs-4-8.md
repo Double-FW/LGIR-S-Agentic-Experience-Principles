@@ -6,13 +6,15 @@ Informative · Editor’s Draft 0.2.0 · No product result established
 
 ## Candidate criterion
 
-When execution, an agent, an oversight channel or its outcome is uncertain, the service MUST contain further effects, preserve truthful state and use a safe fallback or escalation. Retries MUST account for duplicate and partial effects. It MUST maintain protected action records, detect incidents and notify affected people where appropriate.
+If the agent, the work it is doing or the way people oversee it fails, prevent the problem from affecting other actions or people. Do the same if the service can’t confirm the outcome. Keep an accurate record of what happened and what is still uncertain. Give people a safe way to continue or put them in touch with someone who can help.
+
+Before trying again, check whether any part of the action already happened so it isn’t repeated by mistake. Keep action records secure, identify incidents and tell affected people when they need to know.
 
 **Local priority:** Essential protections (provisional; not conformance).
 
 ## Intent and potential benefit
 
-I know what happens when work fails and can recover safely.
+If something goes wrong or the service can’t confirm the result, I can find out what happened, what’s still uncertain and how to carry on or get help.
 
 This is a rationale to investigate, not a measured effectiveness claim. Confirm its relevance with the affected people and the actual service.
 

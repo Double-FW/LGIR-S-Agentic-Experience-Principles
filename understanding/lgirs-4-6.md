@@ -6,13 +6,17 @@ Informative · Editor’s Draft 0.2.0 · No product result established
 
 ## Candidate criterion
 
-The service MUST protect context and data integrity, record available provenance, transformations and evidence gaps, and preserve qualifications through retrieval and export. It MUST limit personal data to stated purposes, minimise collection, set retention and control onward disclosure. It MUST protect memory from poisoning and unauthorised cross-context use.
+Keep information tied to the right person, task or record. Where known, record where it came from and how it was changed. Record what is missing or uncertain. Keep those details and any warnings or limits with the information when the service looks it up, reuses it or passes it on.
+
+Collect and use only the personal information needed for the stated purpose. Set how long it is kept and control who it can be shared with.
+
+Protect the agent’s saved information so that untrusted content cannot tamper with it. Prevent the agent from using saved information in another task or service without permission.
 
 **Local priority:** Essential protections (provisional; not conformance).
 
 ## Intent and potential benefit
 
-I can trust that relevant information is handled accurately and privately.
+I can trust the agent to use information in the right context, keep any warnings or limits with the information and protect my personal information.
 
 This is a rationale to investigate, not a measured effectiveness claim. Confirm its relevance with the affected people and the actual service.
 

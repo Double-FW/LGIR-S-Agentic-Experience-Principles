@@ -6,13 +6,15 @@ Informative · Editor’s Draft 0.2.0 · No product result established
 
 ## Candidate criterion
 
-The service MUST make material provenance and evidence accessible to authorised people or disclose evidence gaps, while respecting confidentiality and source limitations.
+Show where the information behind an important claim or action came from. Give people who have permission a way to find and use the evidence in a format they can access.
+
+Explain what is missing and what the available sources can and cannot establish. Protect confidential information and respect any limits on what can be shared.
 
 **Local priority:** Essential protections (provisional; not conformance).
 
 ## Intent and potential benefit
 
-I can find what supports an important claim or action.
+I can check what supports an important claim or action. If the evidence is missing or I can’t see it, I can find out why.
 
 This is a rationale to investigate, not a measured effectiveness claim. Confirm its relevance with the affected people and the actual service.
 

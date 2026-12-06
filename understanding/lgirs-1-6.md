@@ -6,13 +6,15 @@ Informative · Editor’s Draft 0.2.0 · No product result established
 
 ## Candidate criterion
 
-The service MUST identify material agent involvement, the responsible service and a named human owner for outcomes and risk acceptance. It MUST distinguish proposals, generated content and confirmed results.
+The service must make clear when an agent makes a meaningful contribution. It must identify the service responsible and name the person who is accountable for the outcome and for deciding which risks to accept.
+
+It must make clear what the agent has proposed, what it has generated and what has been confirmed.
 
 **Local priority:** Essential protections (provisional; not conformance).
 
 ## Intent and potential benefit
 
-I know when an agent is involved and who is responsible.
+I can tell when an agent has made a meaningful contribution and who is responsible for the result.
 
 This is a rationale to investigate, not a measured effectiveness claim. Confirm its relevance with the affected people and the actual service.
 

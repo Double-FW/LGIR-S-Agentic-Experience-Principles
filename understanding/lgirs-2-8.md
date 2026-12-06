@@ -6,13 +6,15 @@ Informative · Editor’s Draft 0.2.0 · No product result established
 
 ## Candidate criterion
 
-On request the service MUST stop new actions within an agreed limit, reconcile in-flight work, report what happened and what remains uncertain, and identify what can be undone, compensated or handed over. It MUST preserve appropriate work and disclose residual effects and recovery limits.
+When someone asks the agent to stop, stop it from starting new actions within the agreed time. Check what happened to any actions already under way. Tell the person what was stopped, what went ahead and what is still uncertain.
+
+Explain what can be undone, what can be put right in another way and what can be handed over to the person or someone who can help. Keep the work they need to continue and explain any effects that will remain or limits on what can be recovered.
 
 **Local priority:** Essential protections (provisional; not conformance).
 
 ## Intent and potential benefit
 
-I can interrupt the work and know where that leaves me.
+I can stop the agent. I know what it has already done, what it can still stop and what I can do next.
 
 This is a rationale to investigate, not a measured effectiveness claim. Confirm its relevance with the affected people and the actual service.
 
