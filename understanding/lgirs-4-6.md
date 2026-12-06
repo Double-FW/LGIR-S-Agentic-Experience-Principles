@@ -49,6 +49,7 @@ The expected behaviour is absent, misleading or unavailable to an affected perso
 ## Worked application
 
 - [EX03: A research assistant creates a fast but expensive-to-check report](../examples/ex03.md)
+- [EX11: A person delegates a booking with chosen identity support](../examples/ex11.md)
 
 ## Evidence and limits
 

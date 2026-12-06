@@ -49,6 +49,7 @@ A person affected by an agent’s action can only challenge it from someone else
 - [EX07: An employee challenges an agent-assisted support decision](../examples/ex07.md)
 - [EX09: An agent helps someone contribute to a live workshop](../examples/ex09.md)
 - [EX10: A designer directs changes to a shared design model](../examples/ex10.md)
+- [EX11: A person delegates a booking with chosen identity support](../examples/ex11.md)
 
 ## Evidence and limits
 

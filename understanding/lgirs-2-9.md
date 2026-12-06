@@ -50,6 +50,7 @@ A person can submit a request by phone but the staffed route closes before a usa
 
 - [EX04: A long-running assistant works alongside a screen-reader user](../examples/ex04.md)
 - [EX09: An agent helps someone contribute to a live workshop](../examples/ex09.md)
+- [EX11: A person delegates a booking with chosen identity support](../examples/ex11.md)
 
 ## Evidence and limits
 
@@ -60,3 +61,5 @@ Retain the requirement ID, exact evaluated scope, method, observed outcome, sour
 - [DFW-COG: Double-FW/Cognitive-UX-Design / Cognitive Design Principles.md](https://github.com/Double-FW/Cognitive-UX-Design/blob/34d2e3cd2eb4a92409b198338f155fa42e0ba9ed/Cognitive%20Design%20Principles.md) — Public practitioner guidance; preserve original draft/adoption status. Not independently validated or a substitute for applicable primary requirements.
 - [DFW-ETH: Double-FW/Data_Ethics_and_Disability / README.md](https://github.com/Double-FW/Data_Ethics_and_Disability/blob/77163fa48b6df5839e1294ec02797abf67c73980/README.md) — Public practitioner guidance; preserve original draft/adoption status. Not independently validated or a substitute for applicable primary requirements.
 - [EAA-ANNEX-I: Directive (EU) 2019/882, Annex I](https://eur-lex.europa.eu/eli/dir/2019/882/oj) — Primary text; applicability and relationship between sections require case-specific assessment.
+- [ITU-TIDA-TOR: ITU-T FG-TIDA terms of reference](https://www.itu.int/en/ITU-T/focusgroups/tida/Pages/ToR.aspx) — Focus group scope and planned pre-standardisation work; does not establish an adopted standard or endorsement of LGIR+S.
+- [ITU-TIDA-WG0-076: FG-TIDA WG0-076: assurance-equivalent access](https://tida-datatracker.org/doc/fg-tida-fg-tida-wg0use-cases-issue81-6923a16871/text/0.0/) — Public individual contribution, version 0.0, submitted and hypothetical; not a group-approved requirement or participant evidence.

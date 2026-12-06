@@ -14,6 +14,7 @@ LGIR+S is an editorial proposal. Its completeness, criterion reliability, tier a
 8. Which requirements need splitting to become reliably testable? Combined concepts such as appropriate effort or effective explanation need task-specific operational definitions.
 9. How should evidence be maintained when supplier training lineage, transaction visibility or rollback capabilities are incomplete?
 10. What changes are needed for voice-only services, embodied systems, safety-critical services or consequential background decisions? These need specialist domain methods, not an unmodified web test.
+11. Can a person use chosen support to establish identity and delegate authority while retaining meaningful control and a comparable opportunity to achieve their goal? Investigate alternatives to default identity routes, the actual authority of supporters, privacy, timing, revocation across services, refusal and remedy. Record opportunity, observed outcome and personal accounts separately, including people who could not start or complete the journey. Use the fictional [identity and booking case](../examples/ex11.md) to develop a study with affected people.
 
 ### What evidence would make a confidence score useful?
 

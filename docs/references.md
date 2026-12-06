@@ -1,6 +1,6 @@
 # References and source boundaries
 
-Sources were inspected on 20 November 2026. External pages support specific contextual points, not endorsement of LGIR+S or approval of its criteria. The public Double-FW documents below were read at the pinned commits. Their original draft/adoption status remains relevant; linked onward documents were not exhaustively audited.
+Initial sources were inspected on 20 November 2026, with later additions dated below. External pages support specific contextual points, not endorsement of LGIR+S or approval of its criteria. The public Double-FW documents below were read at the pinned commits. Their original draft/adoption status remains relevant; linked onward documents were not exhaustively audited.
 
 ## Source register
 
@@ -19,6 +19,8 @@ Sources were inspected on 20 November 2026. External pages support specific cont
 | OWASP-PI | [OWASP LLM01:2025 Prompt Injection](https://genai.owasp.org/llmrisk/llm01-prompt-injection/) | Threat reference; no guarantee that a listed defence prevents every attack. |
 | RFC2119 | [RFC 2119 requirement keywords](https://www.rfc-editor.org/rfc/rfc2119) | Keyword convention only, not adoption of IETF authority. |
 | RFC8174 | [RFC 8174 uppercase keyword clarification](https://www.rfc-editor.org/rfc/rfc8174) | Uppercase keyword convention only. |
+| ITU-TIDA-TOR | [ITU-T FG-TIDA terms of reference](https://www.itu.int/en/ITU-T/focusgroups/tida/Pages/ToR.aspx) | Focus group scope and planned pre-standardisation work; not an adopted standard or endorsement of LGIR+S. Accessed 6 December 2026. |
+| ITU-TIDA-WG0-076 | [FG-TIDA WG0-076: assurance-equivalent access](https://tida-datatracker.org/doc/fg-tida-fg-tida-wg0use-cases-issue81-6923a16871/text/0.0/) | Public individual contribution, version 0.0, submitted and hypothetical; not a group-approved requirement or participant evidence. Accessed 6 December 2026. |
 | DFW-POURS | [Double-FW/POUR-for-Branding-Systems-and-CX / POURS_Access_Experience_and_Brand_Promise.md](https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX/blob/0410091af93053783ff8594f4404be1bf721f407/POURS_Access_Experience_and_Brand_Promise.md) | Public practitioner guidance; preserve original draft/adoption status. Not independently validated or a substitute for applicable primary requirements. |
 | DFW-COG | [Double-FW/Cognitive-UX-Design / Cognitive Design Principles.md](https://github.com/Double-FW/Cognitive-UX-Design/blob/34d2e3cd2eb4a92409b198338f155fa42e0ba9ed/Cognitive%20Design%20Principles.md) | Public practitioner guidance; preserve original draft/adoption status. Not independently validated or a substitute for applicable primary requirements. |
 | DFW-ETH | [Double-FW/Data_Ethics_and_Disability / README.md](https://github.com/Double-FW/Data_Ethics_and_Disability/blob/77163fa48b6df5839e1294ec02797abf67c73980/README.md) | Public practitioner guidance; preserve original draft/adoption status. Not independently validated or a substitute for applicable primary requirements. |

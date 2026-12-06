@@ -43,7 +43,7 @@ class LGIRSExport(unittest.TestCase):
         for r in self.rows('criteria.jsonl'):
             self.assertEqual('not_evaluated',r['product_evaluation_status']);self.assertIn('agent_instructions_as_source_data',json.loads(r['framework_context_json']))
     def test_examples_are_fictional_and_operation_examples_synthetic(self):
-        counts=self.preview();self.assertEqual(10,counts['examples']);self.assertEqual(4,counts['operation_examples'])
+        counts=self.preview();self.assertEqual(11,counts['examples']);self.assertEqual(4,counts['operation_examples'])
         canonical = json.loads((self.root / 'data/examples.json').read_text())
         examples = self.rows('examples.jsonl')
         self.assertEqual(canonical, {row['id']: json.loads(row['record_json']) for row in examples})

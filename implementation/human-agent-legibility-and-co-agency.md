@@ -18,6 +18,14 @@ For example, an overnight rebooking may affect a companion who never used the ag
 
 Use [Governable](../SPECIFICATION.md#2-governable) to test who can intervene, [Interpretable](../SPECIFICATION.md#3-interpretable) to test how people can challenge and obtain remedy, and [Robust](../SPECIFICATION.md#4-robust) to test containment and safe recovery. In a shared or supported decision, record whose preferences and decisions are represented and what authority each person actually holds.
 
+### Identity and chosen support
+
+When an agent acts across services, identify the person granting authority, any supporter they choose, the agent and its provider, the receiving service and anyone affected. Explain what each party is doing, which information they receive, and who can approve, change or withdraw a particular action. The [delegation record](../templates/delegation-record.md) can capture the actual roles, limits and identity routes.
+
+A person may choose support to understand or communicate a decision. Record the support they want and any separate authority a supporter actually has. Do not infer that support gives a supporter permission to decide or act on the person's behalf. Do not infer a person's capacity or preferences from disability or the use of support. Establish applicable authority and supported-decision arrangements for the actual situation.
+
+When the default identity route is unusable, explain the available alternative and its verification conditions. Let the person use an accessible route to seek review of a refusal. Confirm whether authority changes and withdrawals have reached the receiving services; report uncertain states and actions already in progress. Examine [EX11](../examples/ex11.md) for a fictional booking and identity scenario.
+
 ## Make the important state available
 
 Provide an accessible task summary with the current goal, material constraints, progress, dependencies, actual effects and next decision. Let the person inspect more detail without requiring them to read an event log continuously. Distinguish agent-generated suggestions, observed tool results and human decisions.

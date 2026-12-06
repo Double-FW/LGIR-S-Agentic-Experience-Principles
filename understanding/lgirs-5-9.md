@@ -49,6 +49,7 @@ The expected behaviour is absent, misleading or unavailable to an affected perso
 - [EX07: An employee challenges an agent-assisted support decision](../examples/ex07.md)
 - [EX09: An agent helps someone contribute to a live workshop](../examples/ex09.md)
 - [EX10: A designer directs changes to a shared design model](../examples/ex10.md)
+- [EX11: A person delegates a booking with chosen identity support](../examples/ex11.md)
 
 ## Evidence and limits
 
@@ -60,3 +61,5 @@ Retain the requirement ID, exact evaluated scope, method, observed outcome, sour
 - [DFW-POURS: Double-FW/POUR-for-Branding-Systems-and-CX / POURS_Access_Experience_and_Brand_Promise.md](https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX/blob/0410091af93053783ff8594f4404be1bf721f407/POURS_Access_Experience_and_Brand_Promise.md) — Public practitioner guidance; preserve original draft/adoption status. Not independently validated or a substitute for applicable primary requirements.
 - [EAA-ANNEX-I: Directive (EU) 2019/882, Annex I](https://eur-lex.europa.eu/eli/dir/2019/882/oj) — Primary text; applicability and relationship between sections require case-specific assessment.
 - [RAMS-TEN: Dieter Rams: ten principles for good design](https://www.vitsoe.com/gb/about/good-design) — Published principles; application to agentic services is editorial interpretation.
+- [ITU-TIDA-TOR: ITU-T FG-TIDA terms of reference](https://www.itu.int/en/ITU-T/focusgroups/tida/Pages/ToR.aspx) — Focus group scope and planned pre-standardisation work; does not establish an adopted standard or endorsement of LGIR+S.
+- [ITU-TIDA-WG0-076: FG-TIDA WG0-076: assurance-equivalent access](https://tida-datatracker.org/doc/fg-tida-fg-tida-wg0use-cases-issue81-6923a16871/text/0.0/) — Public individual contribution, version 0.0, submitted and hypothetical; not a group-approved requirement or participant evidence.

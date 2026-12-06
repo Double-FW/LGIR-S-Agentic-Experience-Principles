@@ -14,3 +14,4 @@ All examples are fictional design cases. Benefits are hypotheses, not observed p
 | [EX08](ex08.md) | A provider change preserves syntax but changes behaviour |
 | [EX09](ex09.md) | An agent helps someone contribute to a live workshop |
 | [EX10](ex10.md) | A designer directs changes to a shared design model |
+| [EX11](ex11.md) | A person delegates a booking with chosen identity support |
