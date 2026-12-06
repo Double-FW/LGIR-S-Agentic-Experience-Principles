@@ -6,13 +6,17 @@ Informative · Editor’s Draft 0.2.0 · No product result established
 
 ## Candidate criterion
 
-Before a consequential commitment requiring approval, the service MUST provide an accessible preview and obtain an actual decision. The operator MUST have sufficient time, information, competence and a manageable approval volume; the service MUST test oversight with seeded errors.
+Before carrying out an action with significant consequences that needs approval, show the person what the agent plans to do in a format they can use. Wait for a clear decision from someone with permission to approve it.
+
+Make sure that person has enough time, the right information and the knowledge and skills to make the decision. Keep the number of requests they have to review manageable.
+
+Test whether people can spot problems before approving an action. Deliberately put mistakes in test previews, such as a message addressed to the wrong person, and check whether reviewers catch them.
 
 **Local priority:** Essential protections (provisional; not conformance).
 
 ## Intent and potential benefit
 
-I have the time and information to make a real decision.
+Before the agent does something important that needs my approval, I can see what it plans to do and can take the time I need to decide whether to let it go ahead.
 
 This is a rationale to investigate, not a measured effectiveness claim. Confirm its relevance with the affected people and the actual service.
 

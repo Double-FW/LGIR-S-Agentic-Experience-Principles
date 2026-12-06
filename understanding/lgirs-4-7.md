@@ -6,13 +6,15 @@ Informative · Editor’s Draft 0.2.0 · No product result established
 
 ## Candidate criterion
 
-The service MUST resist foreseeable attacks within a declared threat model, including hostile retrieved content, tool misuse, identity and privilege abuse, memory poisoning and insecure inter-agent communication. It MUST enforce permissions and detect and contain attempted misuse at runtime.
+Set out the ways people could reasonably be expected to attack or misuse the agent, and design protections for those situations. Include attempts to trick it through material it reads, misuse tools, impersonate someone, use permissions they don’t have, tamper with saved information or interfere with messages between agents.
+
+Enforce permissions while the agent is running. Detect attempts to misuse it and contain them so they cannot cause further harm, such as exposing private information, changing records without permission or disrupting access to the service.
 
 **Local priority:** Essential protections (provisional; not conformance).
 
 ## Intent and potential benefit
 
-I am protected when someone tries to misuse the agent.
+I can rely on the service to protect me and my information if someone tries to misuse the agent.
 
 This is a rationale to investigate, not a measured effectiveness claim. Confirm its relevance with the affected people and the actual service.
 

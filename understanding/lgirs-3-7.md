@@ -6,13 +6,15 @@ Informative · Editor’s Draft 0.2.0 · No product result established
 
 ## Candidate criterion
 
-For consequential recommendations and actions the service MUST explain material evidence, constraints, factors and observed effects. It MUST distinguish uncertainty and evidence gaps and MUST NOT present numerical confidence as calibrated without appropriate evaluation.
+When a recommendation or action could have significant consequences, explain what evidence the agent used, what limits it was working within and what influenced its choice. If the agent acted, explain what the service observed as a result.
+
+Make clear what is uncertain and where evidence is missing. If the service gives a confidence score, it must only present that score as a reliable guide to how likely the answer is to be right if suitable testing supports that claim.
 
 **Local priority:** Essential protections (provisional; not conformance).
 
 ## Intent and potential benefit
 
-I can understand the reasons and what is uncertain.
+I can find out why the agent recommended something or acted as it did. I can tell what the evidence supports and what’s still uncertain.
 
 This is a rationale to investigate, not a measured effectiveness claim. Confirm its relevance with the affected people and the actual service.
 

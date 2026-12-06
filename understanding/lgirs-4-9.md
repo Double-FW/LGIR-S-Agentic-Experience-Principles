@@ -6,13 +6,17 @@ Informative · Editor’s Draft 0.2.0 · No product result established
 
 ## Candidate criterion
 
-The service MUST assess material model, prompt, tool, integration and oversight changes before affected release against behaviour, accessibility and recovery expectations. It MUST maintain versioned capability, intent and state contracts, human ownership, rollback or alternatives, and review longer-term effects including skill loss and changing roles.
+Before releasing a change that could affect how the agent works, check that it still behaves as expected, that people can still use and oversee it, and that they can recover if something goes wrong. Do this when changing the model, its instructions, the tools or services it uses, or how people oversee its work.
+
+For each version, keep a record of what the agent can do, what it is meant to do and how the service shows what is happening. Keep a person accountable and make sure there is a working way to restore the previous version or continue another way.
+
+Review the effects over time. Check whether the change affects who does the work or whether people lose skills they still need.
 
 **Local priority:** Essential protections (provisional; not conformance).
 
 ## Intent and potential benefit
 
-I can depend on the service as its components and my circumstances change.
+I can still use and oversee the agent when the service changes or my circumstances change. If an update makes a route unusable, I have a way to carry on.
 
 This is a rationale to investigate, not a measured effectiveness claim. Confirm its relevance with the affected people and the actual service.
 

@@ -6,13 +6,15 @@ Informative · Editor’s Draft 0.2.0 · No product result established
 
 ## Candidate criterion
 
-The service MUST show meaningful current state, pending decisions, actual effects and uncertain outcomes through accessible routes. When people need to act within a time window, it MUST provide actionable updates in time for them to understand and act. It MUST distinguish a requested stop from confirmed cessation and avoid presenting predicted progress as observed completion.
+Show people, in a way they can access, what the agent is doing, what has changed, which decisions are still open and what the service cannot yet confirm. When someone needs to act within a limited time, tell them what they can do and give them enough time to understand the update and respond.
+
+If someone asks the agent to stop, acknowledge the request and confirm separately when the work has actually stopped. Make clear when progress is an estimate and when the service has verified that the work is complete.
 
 **Local priority:** Essential protections (provisional; not conformance).
 
 ## Intent and potential benefit
 
-I can tell what is happening and what needs my attention in time to act.
+I can tell what the agent is doing, what has happened, what’s still uncertain and whether I need to do anything. If I need to act, I find out in time.
 
 This is a rationale to investigate, not a measured effectiveness claim. Confirm its relevance with the affected people and the actual service.
 

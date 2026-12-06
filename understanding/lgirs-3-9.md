@@ -6,13 +6,15 @@ Informative · Editor’s Draft 0.2.0 · No product result established
 
 ## Candidate criterion
 
-Affected people MUST have an accessible route to challenge material information or outcomes, submit corrections and reach a responsible human or service, without needing access to the original agent or its account. The service MUST provide a traceable response and an effective remedy or explain its limits.
+Give anyone affected an accessible way to challenge important information or an outcome, submit a correction and reach a person or service with responsibility for dealing with it. People must be able to do this without access to the original agent or the account used to run it.
+
+Give people a response they can follow up on. Put the problem right in a way that addresses what happened, or explain what can be done and where the limits are.
 
 **Local priority:** Essential protections (provisional; not conformance).
 
 ## Intent and potential benefit
 
-I can question a result and get it put right.
+If the agent says or does something that affects me, I can question it, ask for a correction and reach someone who can help, even if I’ve never used the agent.
 
 This is a rationale to investigate, not a measured effectiveness claim. Confirm its relevance with the affected people and the actual service.
 

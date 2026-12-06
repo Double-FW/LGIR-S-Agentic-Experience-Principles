@@ -6,13 +6,13 @@ Informative · Editor’s Draft 0.2.0 · No product result established
 
 ## Candidate criterion
 
-The service MUST accurately represent its identity, ability, certainty and limitations. It MUST NOT use manipulation, sycophancy, false reassurance, emotional pressure or misleading human-like cues to induce reliance or consent.
+Be honest about who or what is responding, what the agent can do, what it knows, how sure it is and where its limits are. Don’t manipulate people into relying on the agent or giving consent, for example by giving false reassurance, flattering them, agreeing with someone just to win their trust or putting them under emotional pressure. Don’t use a name, voice or appearance that could mislead someone about whether a person is involved.
 
 **Local priority:** Essential protections (provisional; not conformance).
 
 ## Intent and potential benefit
 
-I can make up my own mind without being misled or pressured.
+I know I’m dealing with an agent, what it can do and how sure it is. I can make up my own mind about whether to rely on it or agree to what it proposes.
 
 This is a rationale to investigate, not a measured effectiveness claim. Confirm its relevance with the affected people and the actual service.
 

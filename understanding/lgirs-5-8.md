@@ -6,13 +6,15 @@ Informative · Editor’s Draft 0.2.0 · No product result established
 
 ## Candidate criterion
 
-The service MUST support relevant choices of pace, presentation, assistance and delegation, respect the person’s judgement and expression, and make language, rhythm and presentation clear and appropriate.
+Give people useful choices about how quickly the interaction moves, how information is presented, what help they get and what they hand over to the agent. Use language, timing and presentation that are clear and suit what the person is doing.
+
+Respect people’s judgement and how they want to express themselves. Let them change how they take part or how much help they get without losing their progress or having the agent take over choices they want to make.
 
 **Local priority:** Essential protections (provisional; not conformance).
 
 ## Intent and potential benefit
 
-I can work at my pace, express my own judgement and choose how I interact.
+I can take part at a pace that works for me, choose how I interact and decide which parts I want to do myself. I can express things in my own way.
 
 This is a rationale to investigate, not a measured effectiveness claim. Confirm its relevance with the affected people and the actual service.
 

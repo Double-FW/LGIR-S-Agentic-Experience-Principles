@@ -6,13 +6,15 @@ Informative · Editor’s Draft 0.2.0 · No product result established
 
 ## Candidate criterion
 
-The service MUST establish the person’s intended purpose and material constraints, support a correct and useful outcome, and identify when the purpose remains unmet or cannot be verified.
+Find out what the person wants to achieve or experience and what the result needs to offer for them to use it or take part. That might mean arriving by a particular time, staying within a budget, using a step-free route, taking part without speaking or keeping personal information private. Check what is essential and where the person is willing to consider alternatives.
+
+Help the person get a result that is accurate and meets those needs. If the result falls short, explain where. If the service can’t check whether it meets a need, say what it couldn’t confirm.
 
 **Local priority:** Essential protections (provisional; not conformance).
 
 ## Intent and potential benefit
 
-I get the result I came for, and it works for my circumstances.
+I get a result that does what I asked for and fits my needs. If the service can’t confirm that it does, it tells me.
 
 This is a rationale to investigate, not a measured effectiveness claim. Confirm its relevance with the affected people and the actual service.
 

@@ -6,13 +6,13 @@ Informative · Editor’s Draft 0.2.0 · No product result established
 
 ## Candidate criterion
 
-Before a material commitment the service MUST make the operative goal, assumptions, planned effects, foreseeable impacts on other people and irreversible consequences understandable and inspectable.
+Before the agent commits to an action that could have significant consequences, show what it understands the goal to be, what assumptions it is making and what it expects to change. Explain how the action could affect other people and which effects cannot be undone. Make that information easy to find, understand and check.
 
 **Local priority:** Essential protections (provisional; not conformance).
 
 ## Intent and potential benefit
 
-I can understand what the agent intends and what its actions could change.
+Before the agent does something that could have significant consequences, I can check what it’s trying to achieve, what it expects to change and who could be affected.
 
 This is a rationale to investigate, not a measured effectiveness claim. Confirm its relevance with the affected people and the actual service.
 

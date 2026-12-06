@@ -6,13 +6,15 @@ Informative · Editor’s Draft 0.2.0 · No product result established
 
 ## Candidate criterion
 
-The service MUST provide comparable access, control, privacy and service quality across relevant needs and routes; avoid unnecessary disclosure, repeated explanation, delay or dependency; and address material disadvantage to users and other affected people.
+Give people with different access needs comparable access, control, privacy and service quality, whichever route they use. Avoid making people share more personal information than necessary, explain the same thing again, wait longer than necessary or rely on someone else when they could do it themselves.
+
+Where the service puts someone at a significant disadvantage, address it. This includes people affected by the agent’s actions who never chose to use it.
 
 **Local priority:** Essential protections (provisional; not conformance).
 
 ## Intent and potential benefit
 
-I am treated with dignity and have a comparable opportunity to achieve my purpose.
+I’m treated with dignity and have a fair chance to do what I came for. Using a different route or asking for support shouldn’t mean giving up privacy, control or the quality of the experience.
 
 This is a rationale to investigate, not a measured effectiveness claim. Confirm its relevance with the affected people and the actual service.
 

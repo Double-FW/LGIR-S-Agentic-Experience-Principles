@@ -6,13 +6,15 @@ Informative · Editor’s Draft 0.2.0 · No product result established
 
 ## Candidate criterion
 
-The service MUST minimise avoidable waiting, checking, correction, repeated explanation and recovery; ask and show only what is needed; and assess and reduce avoidable environmental cost. It MUST consider whether agency improves on an appropriate non-agent route.
+Reduce avoidable waiting and the work people have to do to check, correct or recover from what the agent does. Ask for only the information needed and show only what is useful at that point. Avoid putting unnecessary pressure on people to respond, approve something or keep interacting.
+
+Check whether using the agent improves the experience compared with a suitable way to do the same task without it. Include the work people have to do before, during and after the task. Assess the environmental cost of providing the service and reduce what can be avoided.
 
 **Local priority:** Essential protections (provisional; not conformance).
 
 ## Intent and potential benefit
 
-I can get the benefit without unnecessary work, pressure or resource use.
+The agent makes the task easier to manage. I don’t have to keep checking on it, repeat myself or spend time fixing avoidable mistakes.
 
 This is a rationale to investigate, not a measured effectiveness claim. Confirm its relevance with the affected people and the actual service.
 

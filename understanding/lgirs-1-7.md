@@ -6,13 +6,15 @@ Informative · Editor’s Draft 0.2.0 · No product result established
 
 ## Candidate criterion
 
-The service MUST explain effective scope, capabilities, duration, memory and cross-context recall before delegation and when materially changed. It MUST let the person inspect, correct and delete applicable persistent memories, communicate retention and expiry, and prevent unauthorised recall.
+Before someone hands work over to the agent, explain what it can do, what information it can use, how long it can act and what it can remember or reuse from other tasks or services. Explain again if any of those limits change in a way that matters.
+
+Explain how long saved information is kept and when it expires. Let people see, correct and delete saved information where those controls apply. Prevent the agent from recalling information it does not have permission to use.
 
 **Local priority:** Essential protections (provisional; not conformance).
 
 ## Intent and potential benefit
 
-I know what the agent can use, remember and do.
+I know what the agent can use and do, how long it can keep working, and what it can remember or bring into another task. I can see, correct or delete the information it has saved about me where those controls apply.
 
 This is a rationale to investigate, not a measured effectiveness claim. Confirm its relevance with the affected people and the actual service.
 

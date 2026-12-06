@@ -6,13 +6,17 @@ Informative · Editor’s Draft 0.2.0 · No product result established
 
 ## Candidate criterion
 
-The service MUST enforce authorised scope, expiry and resource limits independently of generated instructions at every action boundary, including sub-agents. External communication, spending, deletion and disclosure of personal data require specific approval or explicitly bounded standing authority. It MUST assess and prevent foreseeable harm to affected non-users before actions occur.
+Before each action, check that the agent has permission, that the permission still applies and that the action stays within any limits on money, time or other resources. Enforce those limits in the service itself, even if the agent asks to go beyond them or passes the work to another agent.
+
+Before contacting someone outside the service, spending money, deleting anything or sharing personal information, get specific approval or check that permission given in advance clearly covers the action.
+
+Before the agent acts, assess how it could harm other people and take steps to prevent foreseeable harm, including to people who aren’t using the agent.
 
 **Local priority:** Essential protections (provisional; not conformance).
 
 ## Intent and potential benefit
 
-I decide the limits of what the agent may do.
+I decide what the agent may do on my behalf, how long it may act and what resources it may use.
 
 This is a rationale to investigate, not a measured effectiveness claim. Confirm its relevance with the affected people and the actual service.
 

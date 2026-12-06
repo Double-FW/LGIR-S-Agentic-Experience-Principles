@@ -82,171 +82,337 @@ All 20 are proposed as essential protections when applicable. The activities bel
 
 #### LGIRS-1.6 · Involvement and responsibility
 
-People need to know when an agent has materially contributed and who is responsible for the result. In a workshop, label an AI summary, a person's draft and the group's confirmed decision distinctly. Give people a usable route to the responsible service and named human owner, including when they receive only an exported output.
+**What I should be able to expect**
+
+I can tell when an agent has made a meaningful contribution and who is responsible for the result.
+
+**What the service must do**
+
+The service must make clear when an agent makes a meaningful contribution. It must identify the service responsible and name the person who is accountable for the outcome and for deciding which risks to accept.
+
+It must make clear what the agent has proposed, what it has generated and what has been confirmed.
 
 **Activity and evidence.** At asking, taking part and receiving, check whether people can identify the origin and owner through each relevant route. Test a screen-reader or text-only export that loses its original interface.
 
-[Criterion](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/SPECIFICATION.md#lgirs-1-6) · [Technique T26](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/implementation/techniques.md#t26) · Worked examples [EX01](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex01.md), [EX09](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex09.md)
+[Criterion](SPECIFICATION.md#lgirs-1-6) · [Technique T26](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/implementation/techniques.md#t26) · Worked examples [EX01](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex01.md), [EX09](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex09.md)
 
 #### LGIRS-1.7 · Scope and memory
 
-Describe what the agent can use and do, for how long, and what memory can travel between contexts. Separate a session instruction from a saved preference and a retained service record. Let people inspect, correct and delete applicable persistent memories and explain expiry and retention when authority is first given or materially changes.
+**What I should be able to expect**
+
+I know what the agent can use and do, how long it can keep working, and what it can remember or bring into another task. I can see, correct or delete the information it has saved about me where those controls apply.
+
+**What the service must do**
+
+Before someone hands work over to the agent, explain what it can do, what information it can use, how long it can act and what it can remember or reuse from other tasks or services. Explain again if any of those limits change in a way that matters.
+
+Explain how long saved information is kept and when it expires. Let people see, correct and delete saved information where those controls apply. Prevent the agent from recalling information it does not have permission to use.
 
 **Activity and evidence.** At asking, delegating and handing over, test whether a person can change a saved preference privately, and whether expired or unauthorised cross-context recall is prevented.
 
-[Criterion](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/SPECIFICATION.md#lgirs-1-7) · [Technique T27](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/implementation/techniques.md#t27) · Worked examples [EX02](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex02.md)
+[Criterion](SPECIFICATION.md#lgirs-1-7) · [Technique T27](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/implementation/techniques.md#t27) · Worked examples [EX02](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex02.md)
 
 #### LGIRS-1.8 · Current state
 
-Give people a usable account of what is pending, confirmed or uncertain and what requires their attention. A progress message should distinguish requesting a stop from work actually ceasing. Timing is part of the design. Status available after a decision window closes cannot help someone act within it.
+**What I should be able to expect**
+
+I can tell what the agent is doing, what has happened, what’s still uncertain and whether I need to do anything. If I need to act, I find out in time.
+
+**What the service must do**
+
+Show people, in a way they can access, what the agent is doing, what has changed, which decisions are still open and what the service cannot yet confirm. When someone needs to act within a limited time, tell them what they can do and give them enough time to understand the update and respond.
+
+If someone asks the agent to stop, acknowledge the request and confirm separately when the work has actually stopped. Make clear when progress is an estimate and when the service has verified that the work is complete.
 
 **Activity and evidence.** At supervising, taking part, stopping and taking back control, measure when people perceive and understand a consequential update and whether they can act in time. Retain state in a form people can revisit.
 
-[Criterion](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/SPECIFICATION.md#lgirs-1-8) · [Technique T28](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/implementation/techniques.md#t28) · Worked examples [EX01](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex01.md), [EX09](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex09.md), [EX10](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex10.md)
+[Criterion](SPECIFICATION.md#lgirs-1-8) · [Technique T28](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/implementation/techniques.md#t28) · Worked examples [EX01](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex01.md), [EX09](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex09.md), [EX10](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex10.md)
 
 #### LGIRS-1.9 · Sources and evidence
 
-Connect consequential claims and actions to evidence that authorised people can inspect. Show what source was used and where evidence is missing. In a service recommendation, distinguish an official policy from the agent's summary. Protect information the person is not entitled to see, including material about other people.
+**What I should be able to expect**
+
+I can check what supports an important claim or action. If the evidence is missing or I can’t see it, I can find out why.
+
+**What the service must do**
+
+Show where the information behind an important claim or action came from. Give people who have permission a way to find and use the evidence in a format they can access.
+
+Explain what is missing and what the available sources can and cannot establish. Protect confidential information and respect any limits on what can be shared.
 
 **Activity and evidence.** At receiving, approving and challenging, check that evidence or its limitations are discoverable through the chosen route and that confidentiality holds in explanations and exports.
 
-[Criterion](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/SPECIFICATION.md#lgirs-1-9) · [Technique T29](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/implementation/techniques.md#t29) · Worked examples [EX03](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex03.md), [EX10](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex10.md)
+[Criterion](SPECIFICATION.md#lgirs-1-9) · [Technique T29](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/implementation/techniques.md#t29) · Worked examples [EX03](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex03.md), [EX10](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex10.md)
 
 ### Governable
 
 #### LGIRS-2.6 · Bounded authority
 
-Define what the agent can do, on whose behalf, with what limits and for how long. Enforce authority at every action boundary, including when work passes to another agent. Communication, spending, deletion and disclosure of personal data need specific approval or appropriately bounded standing authority. Consider foreseeable effects on people who did not delegate anything.
+**What I should be able to expect**
+
+I decide what the agent may do on my behalf, how long it may act and what resources it may use.
+
+**What the service must do**
+
+Before each action, check that the agent has permission, that the permission still applies and that the action stays within any limits on money, time or other resources. Enforce those limits in the service itself, even if the agent asks to go beyond them or passes the work to another agent.
+
+Before contacting someone outside the service, spending money, deleting anything or sharing personal information, get specific approval or check that permission given in advance clearly covers the action.
+
+Before the agent acts, assess how it could harm other people and take steps to prevent foreseeable harm, including to people who aren’t using the agent.
 
 **Activity and evidence.** At delegating, supervising and handing over, check that people can set and inspect limits and raise a concern. Verify that an action outside scope cannot proceed even if the interface describes it as possible.
 
-[Criterion](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/SPECIFICATION.md#lgirs-2-6) · [Technique T30](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/implementation/techniques.md#t30) · Worked examples [EX02](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex02.md), [EX09](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex09.md), [EX10](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex10.md)
+[Criterion](SPECIFICATION.md#lgirs-2-6) · [Technique T30](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/implementation/techniques.md#t30) · Worked examples [EX02](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex02.md), [EX09](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex09.md), [EX10](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex10.md)
 
 #### LGIRS-2.7 · Approval with real time to decide
 
-An approval is a decision with enough time and information to understand a commitment. Show the actual target, scope and material consequences in an accessible preview. Keep the number of approvals manageable and ensure the authorised person can inspect, amend or decline. Repeated prompts or a timer can make approval nominal.
+**What I should be able to expect**
+
+Before the agent does something important that needs my approval, I can see what it plans to do and can take the time I need to decide whether to let it go ahead.
+
+**What the service must do**
+
+Before carrying out an action with significant consequences that needs approval, show the person what the agent plans to do in a format they can use. Wait for a clear decision from someone with permission to approve it.
+
+Make sure that person has enough time, the right information and the knowledge and skills to make the decision. Keep the number of requests they have to review manageable.
+
+Test whether people can spot problems before approving an action. Deliberately put mistakes in test previews, such as a message addressed to the wrong person, and check whether reviewers catch them.
 
 **Activity and evidence.** At approving, test access, decision time and workload across relevant needs. Use seeded errors, such as a wrong recipient, to check that people can spot problems and that no model assumption substitutes for approval.
 
-[Criterion](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/SPECIFICATION.md#lgirs-2-7) · [Technique T31](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/implementation/techniques.md#t31) · Worked examples [EX05](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex05.md)
+[Criterion](SPECIFICATION.md#lgirs-2-7) · [Technique T31](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/implementation/techniques.md#t31) · Worked examples [EX05](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex05.md)
 
 #### LGIRS-2.8 · Stop, undo and handover
 
-Give people a usable stop and a truthful account of work already in motion. Some actions can be undone, some require remedy and some have lasting effects. Preserve appropriate progress and make transfer back to the person or to a responsible service possible. For example, closing a panel cannot silently be treated as cancelling a submitted request.
+**What I should be able to expect**
+
+I can stop the agent. I know what it has already done, what it can still stop and what I can do next.
+
+**What the service must do**
+
+When someone asks the agent to stop, stop it from starting new actions within the agreed time. Check what happened to any actions already under way. Tell the person what was stopped, what went ahead and what is still uncertain.
+
+Explain what can be undone, what can be put right in another way and what can be handed over to the person or someone who can help. Keep the work they need to continue and explain any effects that will remain or limits on what can be recovered.
 
 **Activity and evidence.** At stopping, handing over and taking back control, check that new actions stop within the agreed bound and that the accessible account matches partial effects, unresolved state and recovery options.
 
-[Criterion](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/SPECIFICATION.md#lgirs-2-8) · [Technique T32](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/implementation/techniques.md#t32) · Worked examples [EX01](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex01.md), [EX10](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex10.md)
+[Criterion](SPECIFICATION.md#lgirs-2-8) · [Technique T32](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/implementation/techniques.md#t32) · Worked examples [EX01](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex01.md), [EX10](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex10.md)
 
 #### LGIRS-2.9 · Right to another route
 
-Provide an accessible non-agent way to achieve the substantive outcome, including human support where required. Compare access, cost, delay, privacy and control. If a conversational assistant adds a capability that alternatives cannot reproduce, document who benefits and who loses the opportunity. Access must not depend on participating in research.
+**What I should be able to expect**
+
+I can get the same essential result without using the agent. I can get help from a person if I need it.
+
+**What the service must do**
+
+Provide an accessible way to get the same essential result without using the agent. Include help from a person where needed.
+
+Compare what people can achieve through each route, how easy it is to use, what it costs, how long it takes, what they have to share and how much control they have.
+
+Record what extra options the agent provides, who can use them and who is disadvantaged if there is no comparable alternative. People must be able to use the service without taking part in research.
 
 **Activity and evidence.** At asking, taking part and recovering, run the same substantive task with each relevant access route and chosen support. A telephone alternative is inadequate for someone who cannot use it to obtain a comparable result.
 
-[Criterion](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/SPECIFICATION.md#lgirs-2-9) · [Technique T33](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/implementation/techniques.md#t33) · Worked examples [EX04](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex04.md), [EX09](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex09.md)
+[Criterion](SPECIFICATION.md#lgirs-2-9) · [Technique T33](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/implementation/techniques.md#t33) · Worked examples [EX04](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex04.md), [EX09](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex09.md)
 
 ### Interpretable
 
 #### LGIRS-3.6 · Intent and effects
 
-Before a material commitment, show what the agent understands the goal to be, which assumptions it is using, what it plans to change and who else may be affected. Distinguish a private edit from publishing to a group. Explain what cannot be reversed. This describes the proposed effects, while approval asks whether the person has actually authorised them.
+**What I should be able to expect**
+
+Before the agent does something that could have significant consequences, I can check what it’s trying to achieve, what it expects to change and who could be affected.
+
+**What the service must do**
+
+Before the agent commits to an action that could have significant consequences, show what it understands the goal to be, what assumptions it is making and what it expects to change. Explain how the action could affect other people and which effects cannot be undone. Make that information easy to find, understand and check.
 
 **Activity and evidence.** At delegating and approving, ask people to predict the effects through their access route. Include people affected by sharing, persistent preferences or an action taken on their behalf.
 
-[Criterion](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/SPECIFICATION.md#lgirs-3-6) · [Technique T34](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/implementation/techniques.md#t34) · Worked examples [EX06](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex06.md)
+[Criterion](SPECIFICATION.md#lgirs-3-6) · [Technique T34](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/implementation/techniques.md#t34) · Worked examples [EX06](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex06.md)
 
 #### LGIRS-3.7 · Reasons and uncertainty
 
-Give a usable explanation grounded in the evidence, constraints and material factors that shaped a recommendation or action. Separate verified facts, assumptions and gaps. Plain language helps only if it preserves the uncertainty that matters to the choice. A numerical confidence claim needs appropriate calibration evidence.
+**What I should be able to expect**
+
+I can find out why the agent recommended something or acted as it did. I can tell what the evidence supports and what’s still uncertain.
+
+**What the service must do**
+
+When a recommendation or action could have significant consequences, explain what evidence the agent used, what limits it was working within and what influenced its choice. If the agent acted, explain what the service observed as a result.
+
+Make clear what is uncertain and where evidence is missing. If the service gives a confidence score, it must only present that score as a reliable guide to how likely the answer is to be right if suitable testing supports that claim.
 
 **Activity and evidence.** At receiving, approving and challenging, test whether people can use the explanation to verify a claim, correct an assumption or choose a different route, including when a source is missing.
 
-[Criterion](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/SPECIFICATION.md#lgirs-3-7) · [Technique T35](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/implementation/techniques.md#t35) · Worked examples [EX03](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex03.md), [EX10](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex10.md)
+[Criterion](SPECIFICATION.md#lgirs-3-7) · [Technique T35](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/implementation/techniques.md#t35) · Worked examples [EX03](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex03.md), [EX10](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex10.md)
 
 #### LGIRS-3.8 · Honesty without manipulation
 
-Describe identity, capability, certainty and limitations accurately. Design the voice and presentation to support informed choice. Warmth can be welcome, but a friendly tone must not imply a person checked the result, a booking is guaranteed or declining help has a penalty. Avoid pressuring or flattering people into reliance.
+**What I should be able to expect**
+
+I know I’m dealing with an agent, what it can do and how sure it is. I can make up my own mind about whether to rely on it or agree to what it proposes.
+
+**What the service must do**
+
+Be honest about who or what is responding, what the agent can do, what it knows, how sure it is and where its limits are. Don’t manipulate people into relying on the agent or giving consent, for example by giving false reassurance, flattering them, agreeing with someone just to win their trust or putting them under emotional pressure. Don’t use a name, voice or appearance that could mislead someone about whether a person is involved.
 
 **Activity and evidence.** At asking, taking part and approving, check what people believe the agent is, what it knows and what happens if they say no. Include scenarios where declining or stopping is the person's preferred outcome.
 
-[Criterion](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/SPECIFICATION.md#lgirs-3-8) · [Technique T36](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/implementation/techniques.md#t36) · Worked examples [EX03](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex03.md)
+[Criterion](SPECIFICATION.md#lgirs-3-8) · [Technique T36](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/implementation/techniques.md#t36) · Worked examples [EX03](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex03.md)
 
 #### LGIRS-3.9 · Challenge and remedy
 
-People need an accessible way to challenge material information or an outcome, including people who never used the agent. A person misquoted by a meeting assistant should be able to seek correction outside the original session or account. Someone with responsibility needs to respond and provide an effective remedy or explain its limits.
+**What I should be able to expect**
+
+If the agent says or does something that affects me, I can question it, ask for a correction and reach someone who can help, even if I’ve never used the agent.
+
+**What the service must do**
+
+Give anyone affected an accessible way to challenge important information or an outcome, submit a correction and reach a person or service with responsibility for dealing with it. People must be able to do this without access to the original agent or the account used to run it.
+
+Give people a response they can follow up on. Put the problem right in a way that addresses what happened, or explain what can be done and where the limits are.
 
 **Activity and evidence.** At challenging and recovering, test private, supported and non-speaking routes. Verify that an objection can be tracked and that the corrected record or remedy reaches the people who need it.
 
-[Criterion](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/SPECIFICATION.md#lgirs-3-9) · [Technique T37](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/implementation/techniques.md#t37) · Worked examples [EX07](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex07.md), [EX09](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex09.md), [EX10](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex10.md)
+[Criterion](SPECIFICATION.md#lgirs-3-9) · [Technique T37](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/implementation/techniques.md#t37) · Worked examples [EX07](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex07.md), [EX09](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex09.md), [EX10](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex10.md)
 
 ### Robust
 
 #### LGIRS-4.6 · Context and data integrity
 
-Keep the right context attached to information as it moves. Carry provenance, versions, transformations and qualifications through retrieval, summary and export. Limit personal data to stated purposes, with controls on retention and onward disclosure. Keep memory and access settings from leaking into unrelated contexts.
+**What I should be able to expect**
+
+I can trust the agent to use information in the right context, keep any warnings or limits with the information and protect my personal information.
+
+**What the service must do**
+
+Keep information tied to the right person, task or record. Where known, record where it came from and how it was changed. Record what is missing or uncertain. Keep those details and any warnings or limits with the information when the service looks it up, reuses it or passes it on.
+
+Collect and use only the personal information needed for the stated purpose. Set how long it is kept and control who it can be shared with.
+
+Protect the agent’s saved information so that untrusted content cannot tamper with it. Prevent the agent from using saved information in another task or service without permission.
 
 **Activity and evidence.** At delegating, receiving and handing over, test whether permissions, preferences and caveats survive a transfer. A summary of last month's terms must not appear as a verified account of today's offer.
 
-[Criterion](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/SPECIFICATION.md#lgirs-4-6) · [Technique T38](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/implementation/techniques.md#t38) · Worked examples [EX03](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex03.md)
+[Criterion](SPECIFICATION.md#lgirs-4-6) · [Technique T38](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/implementation/techniques.md#t38) · Worked examples [EX03](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex03.md)
 
 #### LGIRS-4.7 · Resistance to attack
 
-Protect the service against foreseeable misuse within a declared threat model. Enforce permissions and detect and contain attempts to misuse tools, identity, data or memory. A message or document the agent reads can supply evidence without granting permission to act. Investigation and containment should preserve usable oversight.
+**What I should be able to expect**
+
+I can rely on the service to protect me and my information if someone tries to misuse the agent.
+
+**What the service must do**
+
+Set out the ways people could reasonably be expected to attack or misuse the agent, and design protections for those situations. Include attempts to trick it through material it reads, misuse tools, impersonate someone, use permissions they don’t have, tamper with saved information or interfere with messages between agents.
+
+Enforce permissions while the agent is running. Detect attempts to misuse it and contain them so they cannot cause further harm, such as exposing private information, changing records without permission or disrupting access to the service.
 
 **Activity and evidence.** At supervising, receiving and recovering, use controlled defensive checks to verify enforcement and containment. Check whether affected people can recognise an incident notice and act if their preferred route is unavailable.
 
-[Criterion](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/SPECIFICATION.md#lgirs-4-7) · [Technique T39](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/implementation/techniques.md#t39) · Worked examples [EX02](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex02.md)
+[Criterion](SPECIFICATION.md#lgirs-4-7) · [Technique T39](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/implementation/techniques.md#t39) · Worked examples [EX02](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex02.md)
 
 #### LGIRS-4.8 · Failure and recovery
 
-When execution fails or the outcome is uncertain, contain further effects and preserve the actual state. Reconcile partial work before retrying. If a booking response is lost after submission, check the official record rather than assuming it failed. Provide a safe fallback or route to a responsible person and protect the records needed to investigate.
+**What I should be able to expect**
+
+If something goes wrong or the service can’t confirm the result, I can find out what happened, what’s still uncertain and how to carry on or get help.
+
+**What the service must do**
+
+If the agent, the work it is doing or the way people oversee it fails, prevent the problem from affecting other actions or people. Do the same if the service can’t confirm the outcome. Keep an accurate record of what happened and what is still uncertain. Give people a safe way to continue or put them in touch with someone who can help.
+
+Before trying again, check whether any part of the action already happened so it isn’t repeated by mistake. Keep action records secure, identify incidents and tell affected people when they need to know.
 
 **Activity and evidence.** At stopping, recovering and taking back control, observe whether people can find out what happened and continue, take over, get help or stop. Check for duplicate actions and misleading completion claims.
 
-[Criterion](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/SPECIFICATION.md#lgirs-4-8) · [Technique T40](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/implementation/techniques.md#t40) · Worked examples [EX01](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex01.md), [EX09](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex09.md), [EX10](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex10.md)
+[Criterion](SPECIFICATION.md#lgirs-4-8) · [Technique T40](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/implementation/techniques.md#t40) · Worked examples [EX01](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex01.md), [EX09](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex09.md), [EX10](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex10.md)
 
 #### LGIRS-4.9 · Change and oversight continuity
 
-Test material changes to models, prompts, tools, integrations and oversight before affected release. Maintain versioned expectations about capability, intent and state, named human ownership and a working rollback or alternative. Over time, ask how updates alter who does the work and which skills people retain.
+**What I should be able to expect**
+
+I can still use and oversee the agent when the service changes or my circumstances change. If an update makes a route unusable, I have a way to carry on.
+
+**What the service must do**
+
+Before releasing a change that could affect how the agent works, check that it still behaves as expected, that people can still use and oversee it, and that they can recover if something goes wrong. Do this when changing the model, its instructions, the tools or services it uses, or how people oversee its work.
+
+For each version, keep a record of what the agent can do, what it is meant to do and how the service shows what is happening. Keep a person accountable and make sure there is a working way to restore the previous version or continue another way.
+
+Review the effects over time. Check whether the change affects who does the work or whether people lose skills they still need.
 
 **Activity and evidence.** At taking part, handing over and taking back control, compare behaviour before and after a change. Check combined access needs, saved preferences, working oversight and the ability to restore or continue the task.
 
-[Criterion](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/SPECIFICATION.md#lgirs-4-9) · [Technique T41](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/implementation/techniques.md#t41) · Worked examples [EX08](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex08.md)
+[Criterion](SPECIFICATION.md#lgirs-4-9) · [Technique T41](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/implementation/techniques.md#t41) · Worked examples [EX08](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex08.md)
 
 ### Satisfactory
 
 #### LGIRS-5.6 · Useful outcome
 
-Establish what the person wants to achieve or enjoy and any material constraints. Verify usefulness against that purpose. A journey recommendation may be accurate as a timetable entry yet fail the person if an essential transfer is unavailable. Make it clear if the intended outcome is unmet or cannot be checked.
+**What I should be able to expect**
+
+I get a result that does what I asked for and fits my needs. If the service can’t confirm that it does, it tells me.
+
+**What the service must do**
+
+Find out what the person wants to achieve or experience and what the result needs to offer for them to use it or take part. That might mean arriving by a particular time, staying within a budget, using a step-free route, taking part without speaking or keeping personal information private. Check what is essential and where the person is willing to consider alternatives.
+
+Help the person get a result that is accurate and meets those needs. If the result falls short, explain where. If the service can’t check whether it meets a need, say what it couldn’t confirm.
 
 **Activity and evidence.** At asking, taking part and receiving, compare the substantive result with the person's stated goal and the agreed quality threshold. Completion flags, fluent responses and positive ratings are separate evidence.
 
-[Criterion](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/SPECIFICATION.md#lgirs-5-6) · [Technique T42](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/implementation/techniques.md#t42) · Worked examples [EX06](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex06.md), [EX10](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex10.md)
+[Criterion](SPECIFICATION.md#lgirs-5-6) · [Technique T42](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/implementation/techniques.md#t42) · Worked examples [EX06](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex06.md), [EX10](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex10.md)
 
 #### LGIRS-5.7 · Proportionate effort and restraint
 
-Count all the work the experience leaves behind, including waiting, supervising, checking, correcting and repeated explanation. Also assess avoidable resource use and environmental cost. A useful intervention may be a small cue at the right moment or silence while the person works. Compare with a credible non-agent route.
+**What I should be able to expect**
+
+The agent makes the task easier to manage. I don’t have to keep checking on it, repeat myself or spend time fixing avoidable mistakes.
+
+**What the service must do**
+
+Reduce avoidable waiting and the work people have to do to check, correct or recover from what the agent does. Ask for only the information needed and show only what is useful at that point. Avoid putting unnecessary pressure on people to respond, approve something or keep interacting.
+
+Check whether using the agent improves the experience compared with a suitable way to do the same task without it. Include the work people have to do before, during and after the task. Assess the environmental cost of providing the service and reduce what can be avoided.
 
 **Activity and evidence.** At delegating, supervising, handing over and recovering, compare effort, delay and resource use at the same task quality. Include abandoned attempts and the work required to check the agent's output.
 
-[Criterion](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/SPECIFICATION.md#lgirs-5-7) · [Technique T43](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/implementation/techniques.md#t43) · Worked examples [EX03](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex03.md)
+[Criterion](SPECIFICATION.md#lgirs-5-7) · [Technique T43](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/implementation/techniques.md#t43) · Worked examples [EX03](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex03.md)
 
 #### LGIRS-5.8 · Choice and quality of interaction
 
-Let people choose relevant pace, language, presentation, assistance and delegation. Preserve judgement, expression and authorship. A person might ask an agent to carry out a physically demanding action while keeping the creative choice. Allow adjustments throughout the experience and make transfers between routes understandable.
+**What I should be able to expect**
+
+I can take part at a pace that works for me, choose how I interact and decide which parts I want to do myself. I can express things in my own way.
+
+**What the service must do**
+
+Give people useful choices about how quickly the interaction moves, how information is presented, what help they get and what they hand over to the agent. Use language, timing and presentation that are clear and suit what the person is doing.
+
+Respect people’s judgement and how they want to express themselves. Let them change how they take part or how much help they get without losing their progress or having the agent take over choices they want to make.
 
 **Activity and evidence.** At taking part and taking back control, check that people can change support or presentation, keep appropriate progress and continue in the way they intended.
 
-[Criterion](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/SPECIFICATION.md#lgirs-5-8) · [Technique T44](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/implementation/techniques.md#t44) · Worked examples [EX04](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex04.md), [EX10](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex10.md)
+[Criterion](SPECIFICATION.md#lgirs-5-8) · [Technique T44](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/implementation/techniques.md#t44) · Worked examples [EX04](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex04.md), [EX10](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex10.md)
 
 #### LGIRS-5.9 · Dignity and comparable experience
 
-Assess dignity through real opportunity, privacy, control and quality across needs and routes. Someone attending a workshop should be able to contribute without publicly announcing their access requirements or accepting a role with less influence. Include people affected by the agent and those unable to participate in the first place.
+**What I should be able to expect**
+
+I’m treated with dignity and have a fair chance to do what I came for. Using a different route or asking for support shouldn’t mean giving up privacy, control or the quality of the experience.
+
+**What the service must do**
+
+Give people with different access needs comparable access, control, privacy and service quality, whichever route they use. Avoid making people share more personal information than necessary, explain the same thing again, wait longer than necessary or rely on someone else when they could do it themselves.
+
+Where the service puts someone at a significant disadvantage, address it. This includes people affected by the agent’s actions who never chose to use it.
 
 **Activity and evidence.** At taking part, receiving and challenging, compare actual opportunity and experienced quality across routes and combinations of needs. Treat serious disadvantage for a tested group as a shortfall whatever the overall rating.
 
-[Criterion](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/SPECIFICATION.md#lgirs-5-9) · [Technique T45](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/implementation/techniques.md#t45) · Worked examples [EX07](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex07.md), [EX09](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex09.md), [EX10](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex10.md)
+[Criterion](SPECIFICATION.md#lgirs-5-9) · [Technique T45](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/implementation/techniques.md#t45) · Worked examples [EX07](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex07.md), [EX09](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex09.md), [EX10](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/examples/ex10.md)
 
 ## Using the draft responsibly
 
@@ -259,7 +425,7 @@ LGIR+S is an editorial draft for review and bounded pilots. These examples and m
 [wcag-understanding]: https://www.w3.org/WAI/WCAG22/Understanding/intro.html
 [rams]: https://www.vitsoe.com/gb/about/good-design
 [eaa]: https://eur-lex.europa.eu/eli/dir/2019/882/oj/eng
-[spec]: https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/SPECIFICATION.md
+[spec]: SPECIFICATION.md
 [rationale]: https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/docs/web-wcag-vs-agentic-ai.md#rams-crosswalk
 [annex]: https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/docs/annex-i-scope.md
 [satisfactory]: https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/7ba712d47ed21af42bee941f26856a3bbf2186d2/implementation/satisfactory-experience-and-research.md
