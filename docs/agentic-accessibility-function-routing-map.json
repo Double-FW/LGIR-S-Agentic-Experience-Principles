@@ -113,11 +113,11 @@
     },
     {
       "id": "inclusive_design",
-      "repository": "Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base",
-      "url": "https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base",
+      "repository": "Double-FW/Design_Thinking",
+      "url": "https://github.com/Double-FW/Design_Thinking/blob/main/foundations/human-reality/barriers-opportunities-and-comparable-experience.md",
       "visibility": "public",
-      "scope": "Articles and workflow guidance for accessibility and inclusive design.",
-      "verified_public_on": "2026-11-20"
+      "scope": "Design Thinking draft for review: barriers, opportunities and comparable experience; not production approved.",
+      "verified_public_on": "2026-12-19"
     },
     {
       "id": "typography",
@@ -129,11 +129,11 @@
     },
     {
       "id": "synchronistic_design",
-      "repository": "Double-FW/Synchronistic-Design-Formal-Operating-Model",
-      "url": "https://github.com/Double-FW/Synchronistic-Design-Formal-Operating-Model",
+      "repository": "Double-FW/Design_Thinking",
+      "url": "https://github.com/Double-FW/Design_Thinking/blob/main/operating-model/alignment-and-routing/synchronistic-operating-cycle.md",
       "visibility": "public",
-      "scope": "Connects intent, human contexts, design, delivery, evidence and decisions.",
-      "verified_public_on": "2026-11-20"
+      "scope": "Design Thinking draft for review: connects intent, human contexts, design, delivery, evidence and decisions; not production approved.",
+      "verified_public_on": "2026-12-19"
     },
     {
       "id": "chatbots",
@@ -345,11 +345,11 @@
     },
     {
       "id": "multimodal",
-      "repository": "Double-FW/Inclusive-Multimodal-UX",
-      "url": "https://github.com/Double-FW/Inclusive-Multimodal-UX",
+      "repository": "Double-FW/Design_Thinking",
+      "url": "https://github.com/Double-FW/Design_Thinking/blob/main/methodology/multimodal-design/meaning-input-output-and-continuity.md",
       "visibility": "public",
-      "scope": "Inclusive input and output modes and continuity across devices and contexts.",
-      "verified_public_on": "2026-12-05"
+      "scope": "Design Thinking draft for review: input and output modes and continuity across devices and contexts; not production approved.",
+      "verified_public_on": "2026-12-19"
     },
     {
       "id": "fair_trade",
