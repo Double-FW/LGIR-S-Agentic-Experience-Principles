@@ -1,0 +1,543 @@
+{
+  "schema_version": "1.1.0",
+  "repository": "Double-FW/LGIR-S-Agentic-Experience-Principles",
+  "sources": [
+    {
+      "id": "LGIRS-S001",
+      "path": "STATUS.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "edition": "0.2.0 editorial draft; see STATUS.md",
+        "canonical_json": false,
+        "qualification": "No independent validation; generated views are not independent evidence."
+      }
+    },
+    {
+      "id": "LGIRS-S002",
+      "path": "data/criteria.json",
+      "kind": "json_criteria",
+      "authority": "canonical editorial draft; no independent validation",
+      "selection_role": "review_only",
+      "source_context": {
+        "edition": "0.2.0 editorial draft; see STATUS.md",
+        "canonical_json": true,
+        "qualification": "No independent validation; generated views are not independent evidence."
+      }
+    },
+    {
+      "id": "LGIRS-S003",
+      "path": "data/examples.json",
+      "kind": "json_examples",
+      "authority": "fictional example; not evaluated",
+      "selection_role": "review_only",
+      "source_context": {
+        "edition": "0.2.0 editorial draft; see STATUS.md",
+        "canonical_json": true,
+        "qualification": "No independent validation; generated views are not independent evidence."
+      }
+    },
+    {
+      "id": "LGIRS-S004",
+      "path": "data/framework.json",
+      "kind": "json_root",
+      "authority": "canonical editorial draft; no independent validation",
+      "selection_role": "review_only",
+      "source_context": {
+        "edition": "0.2.0 editorial draft; see STATUS.md",
+        "canonical_json": true,
+        "qualification": "No independent validation; generated views are not independent evidence."
+      }
+    },
+    {
+      "id": "LGIRS-S005",
+      "path": "data/sources.json",
+      "kind": "json_sources",
+      "authority": "source register metadata; not external source content",
+      "selection_role": "review_only",
+      "source_context": {
+        "edition": "0.2.0 editorial draft; see STATUS.md",
+        "canonical_json": true,
+        "qualification": "No independent validation; generated views are not independent evidence."
+      }
+    },
+    {
+      "id": "LGIRS-S006",
+      "path": "docs/adoption-runbook.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "edition": "0.2.0 editorial draft; see STATUS.md",
+        "canonical_json": false,
+        "qualification": "No independent validation; generated views are not independent evidence."
+      }
+    },
+    {
+      "id": "LGIRS-S007",
+      "path": "docs/annex-i-scope.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "edition": "0.2.0 editorial draft; see STATUS.md",
+        "canonical_json": false,
+        "qualification": "No independent validation; generated views are not independent evidence."
+      }
+    },
+    {
+      "id": "LGIRS-S008",
+      "path": "docs/applications.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "edition": "0.2.0 editorial draft; see STATUS.md",
+        "canonical_json": false,
+        "qualification": "No independent validation; generated views are not independent evidence."
+      }
+    },
+    {
+      "id": "LGIRS-S009",
+      "path": "docs/design-history-and-crosswalk.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "edition": "0.2.0 editorial draft; see STATUS.md",
+        "canonical_json": false,
+        "qualification": "No independent validation; generated views are not independent evidence."
+      }
+    },
+    {
+      "id": "LGIRS-S010",
+      "path": "docs/evaluation-and-claims.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "edition": "0.2.0 editorial draft; see STATUS.md",
+        "canonical_json": false,
+        "qualification": "No independent validation; generated views are not independent evidence."
+      }
+    },
+    {
+      "id": "LGIRS-S011",
+      "path": "docs/research-and-open-questions.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "edition": "0.2.0 editorial draft; see STATUS.md",
+        "canonical_json": false,
+        "qualification": "No independent validation; generated views are not independent evidence."
+      }
+    },
+    {
+      "id": "LGIRS-S012",
+      "path": "docs/terminology.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "edition": "0.2.0 editorial draft; see STATUS.md",
+        "canonical_json": false,
+        "qualification": "No independent validation; generated views are not independent evidence."
+      }
+    },
+    {
+      "id": "LGIRS-S013",
+      "path": "docs/web-wcag-vs-agentic-ai.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "edition": "0.2.0 editorial draft; see STATUS.md",
+        "canonical_json": false,
+        "qualification": "No independent validation; generated views are not independent evidence."
+      }
+    },
+    {
+      "id": "LGIRS-S014",
+      "path": "examples/records/failed-before-effect.json",
+      "kind": "json_operation",
+      "authority": "synthetic operation example; never observed evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "edition": "0.2.0 editorial draft; see STATUS.md",
+        "canonical_json": true,
+        "qualification": "No independent validation; generated views are not independent evidence."
+      }
+    },
+    {
+      "id": "LGIRS-S015",
+      "path": "examples/records/irreversible-send.json",
+      "kind": "json_operation",
+      "authority": "synthetic operation example; never observed evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "edition": "0.2.0 editorial draft; see STATUS.md",
+        "canonical_json": true,
+        "qualification": "No independent validation; generated views are not independent evidence."
+      }
+    },
+    {
+      "id": "LGIRS-S016",
+      "path": "examples/records/reconciled-completion.json",
+      "kind": "json_operation",
+      "authority": "synthetic operation example; never observed evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "edition": "0.2.0 editorial draft; see STATUS.md",
+        "canonical_json": true,
+        "qualification": "No independent validation; generated views are not independent evidence."
+      }
+    },
+    {
+      "id": "LGIRS-S017",
+      "path": "examples/records/timeout-unknown.json",
+      "kind": "json_operation",
+      "authority": "synthetic operation example; never observed evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "edition": "0.2.0 editorial draft; see STATUS.md",
+        "canonical_json": true,
+        "qualification": "No independent validation; generated views are not independent evidence."
+      }
+    },
+    {
+      "id": "LGIRS-S018",
+      "path": "implementation/epistemic-and-data-integrity.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "edition": "0.2.0 editorial draft; see STATUS.md",
+        "canonical_json": false,
+        "qualification": "No independent validation; generated views are not independent evidence."
+      }
+    },
+    {
+      "id": "LGIRS-S019",
+      "path": "implementation/execution-and-architectural-compatibility.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "edition": "0.2.0 editorial draft; see STATUS.md",
+        "canonical_json": false,
+        "qualification": "No independent validation; generated views are not independent evidence."
+      }
+    },
+    {
+      "id": "LGIRS-S020",
+      "path": "implementation/human-agent-legibility-and-co-agency.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "edition": "0.2.0 editorial draft; see STATUS.md",
+        "canonical_json": false,
+        "qualification": "No independent validation; generated views are not independent evidence."
+      }
+    },
+    {
+      "id": "LGIRS-S021",
+      "path": "implementation/satisfactory-experience-and-research.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "edition": "0.2.0 editorial draft; see STATUS.md",
+        "canonical_json": false,
+        "qualification": "No independent validation; generated views are not independent evidence."
+      }
+    },
+    {
+      "id": "LGIRS-S022",
+      "path": "templates/assessment-record.md",
+      "kind": "markdown",
+      "authority": "blank template; not approval or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "edition": "0.2.0 editorial draft; see STATUS.md",
+        "canonical_json": false,
+        "qualification": "No independent validation; generated views are not independent evidence."
+      }
+    },
+    {
+      "id": "LGIRS-S023",
+      "path": "templates/decision-and-change-record.md",
+      "kind": "markdown",
+      "authority": "blank template; not approval or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "edition": "0.2.0 editorial draft; see STATUS.md",
+        "canonical_json": false,
+        "qualification": "No independent validation; generated views are not independent evidence."
+      }
+    },
+    {
+      "id": "LGIRS-S024",
+      "path": "templates/delegation-record.md",
+      "kind": "markdown",
+      "authority": "blank template; not approval or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "edition": "0.2.0 editorial draft; see STATUS.md",
+        "canonical_json": false,
+        "qualification": "No independent validation; generated views are not independent evidence."
+      }
+    },
+    {
+      "id": "LGIRS-S025",
+      "path": "templates/experience-study.md",
+      "kind": "markdown",
+      "authority": "blank template; not approval or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "edition": "0.2.0 editorial draft; see STATUS.md",
+        "canonical_json": false,
+        "qualification": "No independent validation; generated views are not independent evidence."
+      }
+    },
+    {
+      "id": "LGIRS-S026",
+      "path": "templates/project-brief.md",
+      "kind": "markdown",
+      "authority": "blank template; not approval or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "edition": "0.2.0 editorial draft; see STATUS.md",
+        "canonical_json": false,
+        "qualification": "No independent validation; generated views are not independent evidence."
+      }
+    },
+    {
+      "id": "LGIRS-S027",
+      "path": "templates/source-record.md",
+      "kind": "markdown",
+      "authority": "blank template; not approval or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "edition": "0.2.0 editorial draft; see STATUS.md",
+        "canonical_json": false,
+        "qualification": "No independent validation; generated views are not independent evidence."
+      }
+    }
+  ],
+  "dependencies": [
+    "docs/agentic-accessibility-function-routing-map.json",
+    "schemas/operation-record.schema.json"
+  ],
+  "reviewed_exclusions": [
+    "AGENTS.md",
+    "An introduction to LGIR+S Agentic Experience Principles.md",
+    "CHANGELOG.md",
+    "CONTRIBUTING.md",
+    "MAINTENANCE.md",
+    "NOTICE.md",
+    "README.md",
+    "SPECIFICATION.md",
+    "START_HERE.md",
+    "VALIDATION.md",
+    "data/README.md",
+    "docs/agentic-accessibility-function-routing-map.json",
+    "docs/references.md",
+    "docs/remaining-reference-mentions.md",
+    "examples/README.md",
+    "examples/ex01.md",
+    "examples/ex02.md",
+    "examples/ex03.md",
+    "examples/ex04.md",
+    "examples/ex05.md",
+    "examples/ex06.md",
+    "examples/ex07.md",
+    "examples/ex08.md",
+    "examples/ex09.md",
+    "examples/ex10.md",
+    "examples/ex11.md",
+    "examples/records/README.md",
+    "huggingface/SETUP.md",
+    "huggingface/export-config.json",
+    "implementation/techniques.md",
+    "schemas/operation-record.schema.json",
+    "templates/README.md",
+    "understanding/README.md",
+    "understanding/lgirs-1-6.md",
+    "understanding/lgirs-1-7.md",
+    "understanding/lgirs-1-8.md",
+    "understanding/lgirs-1-9.md",
+    "understanding/lgirs-2-6.md",
+    "understanding/lgirs-2-7.md",
+    "understanding/lgirs-2-8.md",
+    "understanding/lgirs-2-9.md",
+    "understanding/lgirs-3-6.md",
+    "understanding/lgirs-3-7.md",
+    "understanding/lgirs-3-8.md",
+    "understanding/lgirs-3-9.md",
+    "understanding/lgirs-4-6.md",
+    "understanding/lgirs-4-7.md",
+    "understanding/lgirs-4-8.md",
+    "understanding/lgirs-4-9.md",
+    "understanding/lgirs-5-6.md",
+    "understanding/lgirs-5-7.md",
+    "understanding/lgirs-5-8.md",
+    "understanding/lgirs-5-9.md"
+  ],
+  "selection": "Canonical framework, 20 criteria, fictional examples and source register, synthetic operation records and separately authored guidance. Generated views, source-navigation and administration excluded; routing map and operation schema pinned.",
+  "candidate_roots": [
+    ".",
+    "data",
+    "docs",
+    "examples",
+    "implementation",
+    "templates",
+    "understanding",
+    "schemas",
+    "huggingface"
+  ],
+  "candidate_extensions": [
+    ".md",
+    ".json"
+  ],
+  "routes": [
+    {
+      "task": "Principles and criteria",
+      "start_with": [
+        {
+          "path": "data/framework.json",
+          "source_id": "LGIRS-S004"
+        },
+        {
+          "path": "data/criteria.json",
+          "source_id": "LGIRS-S002"
+        },
+        {
+          "path": "STATUS.md",
+          "source_id": "LGIRS-S001"
+        }
+      ],
+      "required_context": [
+        "person and goal",
+        "delegation",
+        "actual evidence",
+        "tested routes"
+      ],
+      "limitations": "Candidate criteria, not conformance or approved action; examples fictional."
+    },
+    {
+      "task": "Delegate and recover",
+      "start_with": [
+        {
+          "path": "data/criteria.json",
+          "source_id": "LGIRS-S002"
+        },
+        {
+          "path": "implementation/execution-and-architectural-compatibility.md",
+          "source_id": "LGIRS-S019"
+        },
+        {
+          "path": "examples/records/timeout-unknown.json",
+          "source_id": "LGIRS-S017"
+        }
+      ],
+      "required_context": [
+        "person and goal",
+        "delegation",
+        "actual evidence",
+        "tested routes"
+      ],
+      "limitations": "Candidate criteria, not conformance or approved action; examples fictional."
+    },
+    {
+      "task": "Evidence and claims",
+      "start_with": [
+        {
+          "path": "docs/evaluation-and-claims.md",
+          "source_id": "LGIRS-S010"
+        },
+        {
+          "path": "STATUS.md",
+          "source_id": "LGIRS-S001"
+        },
+        {
+          "path": "implementation/satisfactory-experience-and-research.md",
+          "source_id": "LGIRS-S021"
+        }
+      ],
+      "required_context": [
+        "person and goal",
+        "delegation",
+        "actual evidence",
+        "tested routes"
+      ],
+      "limitations": "Candidate criteria, not conformance or approved action; examples fictional."
+    },
+    {
+      "task": "Data and source authority",
+      "start_with": [
+        {
+          "path": "implementation/epistemic-and-data-integrity.md",
+          "source_id": "LGIRS-S018"
+        },
+        {
+          "path": "data/sources.json",
+          "source_id": "LGIRS-S005"
+        }
+      ],
+      "required_context": [
+        "person and goal",
+        "delegation",
+        "actual evidence",
+        "tested routes"
+      ],
+      "limitations": "Candidate criteria, not conformance or approved action; examples fictional."
+    },
+    {
+      "task": "Human control and experience",
+      "start_with": [
+        {
+          "path": "implementation/human-agent-legibility-and-co-agency.md",
+          "source_id": "LGIRS-S020"
+        },
+        {
+          "path": "docs/annex-i-scope.md",
+          "source_id": "LGIRS-S007"
+        }
+      ],
+      "required_context": [
+        "person and goal",
+        "delegation",
+        "actual evidence",
+        "tested routes"
+      ],
+      "limitations": "Candidate criteria, not conformance or approved action; examples fictional."
+    },
+    {
+      "task": "Adoption and local records",
+      "start_with": [
+        {
+          "path": "docs/adoption-runbook.md",
+          "source_id": "LGIRS-S006"
+        },
+        {
+          "path": "templates/assessment-record.md",
+          "source_id": "LGIRS-S022"
+        },
+        {
+          "path": "templates/delegation-record.md",
+          "source_id": "LGIRS-S024"
+        }
+      ],
+      "required_context": [
+        "person and goal",
+        "delegation",
+        "actual evidence",
+        "tested routes"
+      ],
+      "limitations": "Candidate criteria, not conformance or approved action; examples fictional."
+    }
+  ]
+}

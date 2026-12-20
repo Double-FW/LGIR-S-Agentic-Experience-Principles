@@ -1,0 +1,365 @@
+{
+  "schema_version": "1.1.0",
+  "source_repository": "Double-FW/LGIR-S-Agentic-Experience-Principles",
+  "source_revision": "c0e10ff7bc007a31311dbde7593ad123b4a42cbf",
+  "source_count": 27,
+  "selection": "Canonical framework, 20 criteria, fictional examples and source register, synthetic operation records and separately authored guidance. Generated views, source-navigation and administration excluded; routing map and operation schema pinned.",
+  "sources": [
+    {
+      "id": "LGIRS-S001",
+      "path": "STATUS.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "edition": "0.2.0 editorial draft; see STATUS.md",
+        "canonical_json": false,
+        "qualification": "No independent validation; generated views are not independent evidence."
+      },
+      "git_blob": "85cc4191100ddfe7daef5bc489eae356c276102b"
+    },
+    {
+      "id": "LGIRS-S002",
+      "path": "data/criteria.json",
+      "kind": "json_criteria",
+      "authority": "canonical editorial draft; no independent validation",
+      "selection_role": "review_only",
+      "source_context": {
+        "edition": "0.2.0 editorial draft; see STATUS.md",
+        "canonical_json": true,
+        "qualification": "No independent validation; generated views are not independent evidence."
+      },
+      "git_blob": "b2b7957a0b8a10147c4a77ad6f9aac408cb47ef1"
+    },
+    {
+      "id": "LGIRS-S003",
+      "path": "data/examples.json",
+      "kind": "json_examples",
+      "authority": "fictional example; not evaluated",
+      "selection_role": "review_only",
+      "source_context": {
+        "edition": "0.2.0 editorial draft; see STATUS.md",
+        "canonical_json": true,
+        "qualification": "No independent validation; generated views are not independent evidence."
+      },
+      "git_blob": "8319e870ccd6d568425a27b39381e5953d25045f"
+    },
+    {
+      "id": "LGIRS-S004",
+      "path": "data/framework.json",
+      "kind": "json_root",
+      "authority": "canonical editorial draft; no independent validation",
+      "selection_role": "review_only",
+      "source_context": {
+        "edition": "0.2.0 editorial draft; see STATUS.md",
+        "canonical_json": true,
+        "qualification": "No independent validation; generated views are not independent evidence."
+      },
+      "git_blob": "ee3057e6b87553f913714aa637107b0866c990cf"
+    },
+    {
+      "id": "LGIRS-S005",
+      "path": "data/sources.json",
+      "kind": "json_sources",
+      "authority": "source register metadata; not external source content",
+      "selection_role": "review_only",
+      "source_context": {
+        "edition": "0.2.0 editorial draft; see STATUS.md",
+        "canonical_json": true,
+        "qualification": "No independent validation; generated views are not independent evidence."
+      },
+      "git_blob": "633cfb729bc3340279d55b9551f869f6a6ea92b2"
+    },
+    {
+      "id": "LGIRS-S006",
+      "path": "docs/adoption-runbook.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "edition": "0.2.0 editorial draft; see STATUS.md",
+        "canonical_json": false,
+        "qualification": "No independent validation; generated views are not independent evidence."
+      },
+      "git_blob": "4214fc87ec3807add684c9915369ea96cbe7399a"
+    },
+    {
+      "id": "LGIRS-S007",
+      "path": "docs/annex-i-scope.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "edition": "0.2.0 editorial draft; see STATUS.md",
+        "canonical_json": false,
+        "qualification": "No independent validation; generated views are not independent evidence."
+      },
+      "git_blob": "014951069e84694d4f2fb2c8f7ff9a3715a55935"
+    },
+    {
+      "id": "LGIRS-S008",
+      "path": "docs/applications.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "edition": "0.2.0 editorial draft; see STATUS.md",
+        "canonical_json": false,
+        "qualification": "No independent validation; generated views are not independent evidence."
+      },
+      "git_blob": "2d01f23a63214e0d745fd0baa70accc1fd41d937"
+    },
+    {
+      "id": "LGIRS-S009",
+      "path": "docs/design-history-and-crosswalk.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "edition": "0.2.0 editorial draft; see STATUS.md",
+        "canonical_json": false,
+        "qualification": "No independent validation; generated views are not independent evidence."
+      },
+      "git_blob": "ecdd3b3f4cb5a5696aad7e6f30d887e4b3e7adb8"
+    },
+    {
+      "id": "LGIRS-S010",
+      "path": "docs/evaluation-and-claims.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "edition": "0.2.0 editorial draft; see STATUS.md",
+        "canonical_json": false,
+        "qualification": "No independent validation; generated views are not independent evidence."
+      },
+      "git_blob": "9d83c81336996cc74381784e712afc5e16c963af"
+    },
+    {
+      "id": "LGIRS-S011",
+      "path": "docs/research-and-open-questions.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "edition": "0.2.0 editorial draft; see STATUS.md",
+        "canonical_json": false,
+        "qualification": "No independent validation; generated views are not independent evidence."
+      },
+      "git_blob": "1d7d81e2c461c91d9d728362d0cbbe4a90450137"
+    },
+    {
+      "id": "LGIRS-S012",
+      "path": "docs/terminology.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "edition": "0.2.0 editorial draft; see STATUS.md",
+        "canonical_json": false,
+        "qualification": "No independent validation; generated views are not independent evidence."
+      },
+      "git_blob": "c3969b27fc6b4a36bea180ba720d178040ced9f9"
+    },
+    {
+      "id": "LGIRS-S013",
+      "path": "docs/web-wcag-vs-agentic-ai.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "edition": "0.2.0 editorial draft; see STATUS.md",
+        "canonical_json": false,
+        "qualification": "No independent validation; generated views are not independent evidence."
+      },
+      "git_blob": "3b45fda0d3befd521d1ef7ccba473bbd86f86959"
+    },
+    {
+      "id": "LGIRS-S014",
+      "path": "examples/records/failed-before-effect.json",
+      "kind": "json_operation",
+      "authority": "synthetic operation example; never observed evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "edition": "0.2.0 editorial draft; see STATUS.md",
+        "canonical_json": true,
+        "qualification": "No independent validation; generated views are not independent evidence."
+      },
+      "git_blob": "fa2f34d687e2b88d5f2a30d294c255bb7139dc09"
+    },
+    {
+      "id": "LGIRS-S015",
+      "path": "examples/records/irreversible-send.json",
+      "kind": "json_operation",
+      "authority": "synthetic operation example; never observed evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "edition": "0.2.0 editorial draft; see STATUS.md",
+        "canonical_json": true,
+        "qualification": "No independent validation; generated views are not independent evidence."
+      },
+      "git_blob": "de686e56a42b4eef003fbe7e1ab9e054b4ebef86"
+    },
+    {
+      "id": "LGIRS-S016",
+      "path": "examples/records/reconciled-completion.json",
+      "kind": "json_operation",
+      "authority": "synthetic operation example; never observed evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "edition": "0.2.0 editorial draft; see STATUS.md",
+        "canonical_json": true,
+        "qualification": "No independent validation; generated views are not independent evidence."
+      },
+      "git_blob": "189e489abe6e87a37a2cfce20a19977097f830f0"
+    },
+    {
+      "id": "LGIRS-S017",
+      "path": "examples/records/timeout-unknown.json",
+      "kind": "json_operation",
+      "authority": "synthetic operation example; never observed evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "edition": "0.2.0 editorial draft; see STATUS.md",
+        "canonical_json": true,
+        "qualification": "No independent validation; generated views are not independent evidence."
+      },
+      "git_blob": "d6d5d93f3c959738700f14409b65b92d8918eb65"
+    },
+    {
+      "id": "LGIRS-S018",
+      "path": "implementation/epistemic-and-data-integrity.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "edition": "0.2.0 editorial draft; see STATUS.md",
+        "canonical_json": false,
+        "qualification": "No independent validation; generated views are not independent evidence."
+      },
+      "git_blob": "3b6b17100caecc9f4b2cc05fa921f8b6b61eb5c5"
+    },
+    {
+      "id": "LGIRS-S019",
+      "path": "implementation/execution-and-architectural-compatibility.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "edition": "0.2.0 editorial draft; see STATUS.md",
+        "canonical_json": false,
+        "qualification": "No independent validation; generated views are not independent evidence."
+      },
+      "git_blob": "a43c5bb65f043beff51bfab39a2a620eba7c86e2"
+    },
+    {
+      "id": "LGIRS-S020",
+      "path": "implementation/human-agent-legibility-and-co-agency.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "edition": "0.2.0 editorial draft; see STATUS.md",
+        "canonical_json": false,
+        "qualification": "No independent validation; generated views are not independent evidence."
+      },
+      "git_blob": "617cf377b0aed9ab2edcb23421e100fd538db163"
+    },
+    {
+      "id": "LGIRS-S021",
+      "path": "implementation/satisfactory-experience-and-research.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "edition": "0.2.0 editorial draft; see STATUS.md",
+        "canonical_json": false,
+        "qualification": "No independent validation; generated views are not independent evidence."
+      },
+      "git_blob": "6d7249413a9abba3ffb601450e7e66e3d72e7a50"
+    },
+    {
+      "id": "LGIRS-S022",
+      "path": "templates/assessment-record.md",
+      "kind": "markdown",
+      "authority": "blank template; not approval or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "edition": "0.2.0 editorial draft; see STATUS.md",
+        "canonical_json": false,
+        "qualification": "No independent validation; generated views are not independent evidence."
+      },
+      "git_blob": "ec43e389b74b9269cb606685795987ad9bef0bb3"
+    },
+    {
+      "id": "LGIRS-S023",
+      "path": "templates/decision-and-change-record.md",
+      "kind": "markdown",
+      "authority": "blank template; not approval or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "edition": "0.2.0 editorial draft; see STATUS.md",
+        "canonical_json": false,
+        "qualification": "No independent validation; generated views are not independent evidence."
+      },
+      "git_blob": "44ef748b46b28c115599a2fa4f25f9621a772058"
+    },
+    {
+      "id": "LGIRS-S024",
+      "path": "templates/delegation-record.md",
+      "kind": "markdown",
+      "authority": "blank template; not approval or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "edition": "0.2.0 editorial draft; see STATUS.md",
+        "canonical_json": false,
+        "qualification": "No independent validation; generated views are not independent evidence."
+      },
+      "git_blob": "1e06e395271e98e5d8afb5dcd5a64be17fe68ac2"
+    },
+    {
+      "id": "LGIRS-S025",
+      "path": "templates/experience-study.md",
+      "kind": "markdown",
+      "authority": "blank template; not approval or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "edition": "0.2.0 editorial draft; see STATUS.md",
+        "canonical_json": false,
+        "qualification": "No independent validation; generated views are not independent evidence."
+      },
+      "git_blob": "5b048841cf184f72c3d38da061dc54d69ce7d655"
+    },
+    {
+      "id": "LGIRS-S026",
+      "path": "templates/project-brief.md",
+      "kind": "markdown",
+      "authority": "blank template; not approval or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "edition": "0.2.0 editorial draft; see STATUS.md",
+        "canonical_json": false,
+        "qualification": "No independent validation; generated views are not independent evidence."
+      },
+      "git_blob": "42a3ee2b14226db30fe082d387c58d5d61422c67"
+    },
+    {
+      "id": "LGIRS-S027",
+      "path": "templates/source-record.md",
+      "kind": "markdown",
+      "authority": "blank template; not approval or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "edition": "0.2.0 editorial draft; see STATUS.md",
+        "canonical_json": false,
+        "qualification": "No independent validation; generated views are not independent evidence."
+      },
+      "git_blob": "03320acd421a358ebb8d2b6f94c92ac5c654dd1e"
+    }
+  ],
+  "dependency_blobs": {
+    "docs/agentic-accessibility-function-routing-map.json": "6a44b3b6de34176417a5e21050d9c3819b40556e",
+    "schemas/operation-record.schema.json": "8f87ed1a3bfe1154a2f9cc90eaaa9149be08d4c5"
+  },
+  "repository_licence_blob": "101ac4ceec78e82710fb25f9ae8c5de10dc24e06"
+}

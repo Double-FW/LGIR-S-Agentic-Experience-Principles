@@ -1,0 +1,144 @@
+[
+  {
+    "task": "Principles and criteria",
+    "start_with": [
+      {
+        "path": "data/framework.json",
+        "source_id": "LGIRS-S004"
+      },
+      {
+        "path": "data/criteria.json",
+        "source_id": "LGIRS-S002"
+      },
+      {
+        "path": "STATUS.md",
+        "source_id": "LGIRS-S001"
+      }
+    ],
+    "required_context": [
+      "person and goal",
+      "delegation",
+      "actual evidence",
+      "tested routes"
+    ],
+    "limitations": "Candidate criteria, not conformance or approved action; examples fictional.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Delegate and recover",
+    "start_with": [
+      {
+        "path": "data/criteria.json",
+        "source_id": "LGIRS-S002"
+      },
+      {
+        "path": "implementation/execution-and-architectural-compatibility.md",
+        "source_id": "LGIRS-S019"
+      },
+      {
+        "path": "examples/records/timeout-unknown.json",
+        "source_id": "LGIRS-S017"
+      }
+    ],
+    "required_context": [
+      "person and goal",
+      "delegation",
+      "actual evidence",
+      "tested routes"
+    ],
+    "limitations": "Candidate criteria, not conformance or approved action; examples fictional.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Evidence and claims",
+    "start_with": [
+      {
+        "path": "docs/evaluation-and-claims.md",
+        "source_id": "LGIRS-S010"
+      },
+      {
+        "path": "STATUS.md",
+        "source_id": "LGIRS-S001"
+      },
+      {
+        "path": "implementation/satisfactory-experience-and-research.md",
+        "source_id": "LGIRS-S021"
+      }
+    ],
+    "required_context": [
+      "person and goal",
+      "delegation",
+      "actual evidence",
+      "tested routes"
+    ],
+    "limitations": "Candidate criteria, not conformance or approved action; examples fictional.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Data and source authority",
+    "start_with": [
+      {
+        "path": "implementation/epistemic-and-data-integrity.md",
+        "source_id": "LGIRS-S018"
+      },
+      {
+        "path": "data/sources.json",
+        "source_id": "LGIRS-S005"
+      }
+    ],
+    "required_context": [
+      "person and goal",
+      "delegation",
+      "actual evidence",
+      "tested routes"
+    ],
+    "limitations": "Candidate criteria, not conformance or approved action; examples fictional.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Human control and experience",
+    "start_with": [
+      {
+        "path": "implementation/human-agent-legibility-and-co-agency.md",
+        "source_id": "LGIRS-S020"
+      },
+      {
+        "path": "docs/annex-i-scope.md",
+        "source_id": "LGIRS-S007"
+      }
+    ],
+    "required_context": [
+      "person and goal",
+      "delegation",
+      "actual evidence",
+      "tested routes"
+    ],
+    "limitations": "Candidate criteria, not conformance or approved action; examples fictional.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Adoption and local records",
+    "start_with": [
+      {
+        "path": "docs/adoption-runbook.md",
+        "source_id": "LGIRS-S006"
+      },
+      {
+        "path": "templates/assessment-record.md",
+        "source_id": "LGIRS-S022"
+      },
+      {
+        "path": "templates/delegation-record.md",
+        "source_id": "LGIRS-S024"
+      }
+    ],
+    "required_context": [
+      "person and goal",
+      "delegation",
+      "actual evidence",
+      "tested routes"
+    ],
+    "limitations": "Candidate criteria, not conformance or approved action; examples fictional.",
+    "unresolved_paths": []
+  }
+]

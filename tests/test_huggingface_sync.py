@@ -9,7 +9,7 @@ import unittest
 
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'scripts'))
-from export_huggingface import build
+from export_huggingface import build, public_routing_reference
 from publish_huggingface import publish
 from lgirs_hf_common import MANAGED,SOURCE,TARGET
 from huggingface_hub.errors import EntryNotFoundError
@@ -60,6 +60,16 @@ class LGIRSExport(unittest.TestCase):
     def test_documents_are_exact_and_generated_views_excluded(self):
         self.preview()
         for r in self.rows('guidance.jsonl'):self.assertEqual((self.root/r['source_path']).read_text(),r['text']);self.assertFalse(r['source_path'].startswith('understanding/'))
+    def test_public_routing_deep_link_is_scoped_to_declared_repository(self):
+        root='https://github.com/Double-FW/Design_Thinking'
+        record={'repository':'Double-FW/Design_Thinking','visibility':'public','url':root}
+        self.assertTrue(public_routing_reference(record))
+        self.assertTrue(public_routing_reference(dict(record,url=root+'/blob/main/foundations/guide.md')))
+        for url in (root+'-other/blob/main/guide.md', root+'/blob/main/../guide.md',
+                    root+'/blob/main/%2e%2e/guide.md',root+'/blob/main/guide.md?x=1',
+                    'https://example.org/Double-FW/Design_Thinking'):
+            self.assertFalse(public_routing_reference(dict(record,url=url)))
+        self.assertFalse(public_routing_reference(dict(record,visibility='private')))
     def test_unresolved_routing_criterion_stops_export(self):
         p=self.root/'docs/agentic-accessibility-function-routing-map.json';v=json.loads(p.read_text());v['function_map'][0]['relevant_lgirs_criteria'].append('LGIRS-99.99');p.write_text(json.dumps(v));self.commit()
         with self.assertRaisesRegex(ValueError,'routing criterion'):self.preview()

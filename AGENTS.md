@@ -70,3 +70,7 @@ The weekly publisher and its [setup instructions](huggingface/SETUP.md) preserve
 ## Comparable outcomes and alternative routes
 
 Provide a non-agent route to an equivalent substantive service outcome, including human support where needed. Compare each tested need and route against an independent minimum and representative best-served reference. Describe additional capabilities and any access lost if the agent is unavailable. Record the opportunity available, actual outcome and people’s accounts separately. A serious shortfall is Not met; require remedy, restriction or no release. Missing evidence is Not evaluated or Inconclusive. Keep testing plans separate from actual observations.
+
+## RAG and MCP review package
+
+Use the [RAG review package](RAG%20Server%20Documentation/README.md) for pinned source selection, a chunk manifest, task routing and retrieval checks. Default production retrieval is empty until authorised. Cite original committed sources and applicable IDs; preserve evidence roles and follow the existing instructions above. This package does not deploy a server or certify a service.
