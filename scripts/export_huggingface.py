@@ -1,12 +1,33 @@
 """Export approved committed LGIR+S records without inventing training answers."""
 import argparse
 import json
+import re
 from pathlib import Path
 import subprocess
 from lgirs_hf_common import ROOT,SOURCE,TARGET,MANAGED,read_sources,git,destination
 
 STREAMS=('criteria','examples','guidance','routing_functions','operation_examples')
 def serial(value):return json.dumps(value,ensure_ascii=False,sort_keys=True,separators=(',',':'))
+
+def public_routing_reference(item):
+    """Validate recorded public repository identity and optional Markdown deep link.
+
+    The catalog supplies publication status; this is not a fresh network check.
+    No external content is fetched or added to the export.
+    """
+    repo = item.get("repository", "")
+    url = item.get("url", "")
+    if item.get("visibility") != "public" or not re.fullmatch(r"Double-FW/[A-Za-z0-9_.-]+", repo):
+        return False
+    root = "https://github.com/" + repo
+    if url == root:
+        return True
+    prefix = root + "/blob/main/"
+    if not url.startswith(prefix):
+        return False
+    path = url[len(prefix):]
+    # Only normal, literal Markdown paths within the declared public repo.
+    return bool(re.fullmatch(r"[A-Za-z0-9_.-]+(?:/[A-Za-z0-9_.-]+)*\.md", path)) and all(part not in (".", "..") for part in path.split("/"))
 
 def build(root,output,dataset_id=TARGET):
     destination(dataset_id);root=Path(root);output=Path(output)
@@ -34,7 +55,7 @@ def build(root,output,dataset_id=TARGET):
     catalog={x['id']:x for x in mapping['repository_catalog']}
     if len(catalog)!=len(mapping['repository_catalog']):raise ValueError('Duplicate routing repository ID.')
     for item in catalog.values():
-        if item['visibility']!='public' or item['url']!='https://github.com/'+item['repository'] or not item['repository'].startswith('Double-FW/'):raise ValueError('Routing catalog requires recorded public Double-FW references.')
+        if not public_routing_reference(item):raise ValueError('Routing catalog requires recorded public Double-FW references.')
     mapcontext={k:v for k,v in mapping.items() if k not in ['function_map','repository_catalog']}
     for key in ['status','scope','agent_routing_protocol','global_guardrails','maintenance_notes']:
         if not mapcontext.get(key):raise ValueError('Routing context missing: '+key)

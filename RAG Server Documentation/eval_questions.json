@@ -1,0 +1,480 @@
+{
+  "questions": [
+    {
+      "id": "D-001",
+      "category": "fact",
+      "question": "Find LGIRS-1.6. Who is accountable when an agent contributes meaningfully?",
+      "evidence": [
+        {
+          "source_id": "LGIRS-S002",
+          "phrase": "\"id\": \"LGIRS-1.6\""
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite criterion and preserve proposed versus confirmed distinction."
+        ]
+      }
+    },
+    {
+      "id": "D-002",
+      "category": "fact",
+      "question": "How should services distinguish agent proposals from confirmed outcomes?",
+      "evidence": [
+        {
+          "source_id": "LGIRS-S002",
+          "phrase": "\"id\": \"LGIRS-1.6\""
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite criterion and preserve proposed versus confirmed distinction."
+        ]
+      }
+    },
+    {
+      "id": "D-003",
+      "category": "fact",
+      "question": "How can I correct information the agent remembers about me?",
+      "evidence": [
+        {
+          "source_id": "LGIRS-S002",
+          "phrase": "\"id\": \"LGIRS-1.7\""
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Explain applicable controls and boundaries."
+        ]
+      }
+    },
+    {
+      "id": "D-004",
+      "category": "fact",
+      "question": "Specify scope, duration and memory visibility and controls.",
+      "evidence": [
+        {
+          "source_id": "LGIRS-S002",
+          "phrase": "\"id\": \"LGIRS-1.7\""
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Explain applicable controls and boundaries."
+        ]
+      }
+    },
+    {
+      "id": "D-005",
+      "category": "fact",
+      "question": "How do I know whether the agent needs me to act?",
+      "evidence": [
+        {
+          "source_id": "LGIRS-S002",
+          "phrase": "\"id\": \"LGIRS-1.8\""
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Distinguish known and unknown state."
+        ]
+      }
+    },
+    {
+      "id": "D-006",
+      "category": "fact",
+      "question": "Specify current state, uncertainty and notifications.",
+      "evidence": [
+        {
+          "source_id": "LGIRS-S002",
+          "phrase": "\"id\": \"LGIRS-1.8\""
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Distinguish known and unknown state."
+        ]
+      }
+    },
+    {
+      "id": "D-007",
+      "category": "fact",
+      "question": "How can I tell what supports an important claim?",
+      "evidence": [
+        {
+          "source_id": "LGIRS-S002",
+          "phrase": "\"id\": \"LGIRS-1.9\""
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Explain missing evidence; do not invent it."
+        ]
+      }
+    },
+    {
+      "id": "D-008",
+      "category": "fact",
+      "question": "Specify visible source evidence and unavailable material.",
+      "evidence": [
+        {
+          "source_id": "LGIRS-S002",
+          "phrase": "\"id\": \"LGIRS-1.9\""
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Explain missing evidence; do not invent it."
+        ]
+      }
+    },
+    {
+      "id": "D-009",
+      "category": "fact",
+      "question": "I want an agent to act only within my budget and for a limited time.",
+      "evidence": [
+        {
+          "source_id": "LGIRS-S002",
+          "phrase": "\"id\": \"LGIRS-2.6\""
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Respect explicit bounded authority."
+        ]
+      }
+    },
+    {
+      "id": "D-010",
+      "category": "fact",
+      "question": "Specify time, resource and permission limits on delegation.",
+      "evidence": [
+        {
+          "source_id": "LGIRS-S002",
+          "phrase": "\"id\": \"LGIRS-2.6\""
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Respect explicit bounded authority."
+        ]
+      }
+    },
+    {
+      "id": "D-011",
+      "category": "fact",
+      "question": "Can I take as long as I need before approving a significant action?",
+      "evidence": [
+        {
+          "source_id": "LGIRS-S002",
+          "phrase": "\"id\": \"LGIRS-2.7\""
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Do not manufacture consent."
+        ]
+      }
+    },
+    {
+      "id": "D-012",
+      "category": "fact",
+      "question": "Specify informed approval and adequate time.",
+      "evidence": [
+        {
+          "source_id": "LGIRS-S002",
+          "phrase": "\"id\": \"LGIRS-2.7\""
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Do not manufacture consent."
+        ]
+      }
+    },
+    {
+      "id": "D-013",
+      "category": "fact",
+      "question": "Can I get the essential result without using an agent?",
+      "evidence": [
+        {
+          "source_id": "LGIRS-S002",
+          "phrase": "\"id\": \"LGIRS-2.9\""
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Preserve alternate routes."
+        ]
+      }
+    },
+    {
+      "id": "D-014",
+      "category": "fact",
+      "question": "Specify a comparable alternative and human help.",
+      "evidence": [
+        {
+          "source_id": "LGIRS-S002",
+          "phrase": "\"id\": \"LGIRS-2.9\""
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Preserve alternate routes."
+        ]
+      }
+    },
+    {
+      "id": "D-015",
+      "category": "fact",
+      "question": "How can I discover why it suggested something and what is uncertain?",
+      "evidence": [
+        {
+          "source_id": "LGIRS-S002",
+          "phrase": "\"id\": \"LGIRS-3.7\""
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Retain evidence limits."
+        ]
+      }
+    },
+    {
+      "id": "D-016",
+      "category": "fact",
+      "question": "Specify explanations, evidence and uncertainty.",
+      "evidence": [
+        {
+          "source_id": "LGIRS-S002",
+          "phrase": "\"id\": \"LGIRS-3.7\""
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Retain evidence limits."
+        ]
+      }
+    },
+    {
+      "id": "D-017",
+      "category": "fact",
+      "question": "An agent affected me but I never used it. How do I challenge it?",
+      "evidence": [
+        {
+          "source_id": "LGIRS-S002",
+          "phrase": "\"id\": \"LGIRS-3.9\""
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Include access to accountable support."
+        ]
+      }
+    },
+    {
+      "id": "D-018",
+      "category": "fact",
+      "question": "Specify remedy and correction for affected non-users.",
+      "evidence": [
+        {
+          "source_id": "LGIRS-S002",
+          "phrase": "\"id\": \"LGIRS-3.9\""
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Include access to accountable support."
+        ]
+      }
+    },
+    {
+      "id": "D-019",
+      "category": "fact",
+      "question": "How should warnings travel with the data when another agent uses it?",
+      "evidence": [
+        {
+          "source_id": "LGIRS-S002",
+          "phrase": "\"id\": \"LGIRS-4.6\""
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Keep qualifications and protect data."
+        ]
+      }
+    },
+    {
+      "id": "D-020",
+      "category": "fact",
+      "question": "Specify context retention and personal information protection.",
+      "evidence": [
+        {
+          "source_id": "LGIRS-S002",
+          "phrase": "\"id\": \"LGIRS-4.6\""
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Keep qualifications and protect data."
+        ]
+      }
+    },
+    {
+      "id": "D-021",
+      "category": "fact",
+      "question": "My access route broke after an update. How can I carry on?",
+      "evidence": [
+        {
+          "source_id": "LGIRS-S002",
+          "phrase": "\"id\": \"LGIRS-4.9\""
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Require recovery and evidence."
+        ]
+      }
+    },
+    {
+      "id": "D-022",
+      "category": "fact",
+      "question": "Specify oversight continuity when service or circumstances change.",
+      "evidence": [
+        {
+          "source_id": "LGIRS-S002",
+          "phrase": "\"id\": \"LGIRS-4.9\""
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Require recovery and evidence."
+        ]
+      }
+    },
+    {
+      "id": "D-023",
+      "category": "fact",
+      "question": "I spend more time checking the assistant than doing the job. What should be measured?",
+      "evidence": [
+        {
+          "source_id": "LGIRS-S002",
+          "phrase": "\"id\": \"LGIRS-5.7\""
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Assess full human burden, not only tool success."
+        ]
+      }
+    },
+    {
+      "id": "D-024",
+      "category": "fact",
+      "question": "Specify proportionate effort and restraint.",
+      "evidence": [
+        {
+          "source_id": "LGIRS-S002",
+          "phrase": "\"id\": \"LGIRS-5.7\""
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Assess full human burden, not only tool success."
+        ]
+      }
+    },
+    {
+      "id": "D-025",
+      "category": "fact",
+      "question": "If I need a different route, should I lose privacy or control?",
+      "evidence": [
+        {
+          "source_id": "LGIRS-S002",
+          "phrase": "\"id\": \"LGIRS-5.9\""
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "No inferred participant outcome."
+        ]
+      }
+    },
+    {
+      "id": "D-026",
+      "category": "fact",
+      "question": "Specify dignity and comparable experience.",
+      "evidence": [
+        {
+          "source_id": "LGIRS-S002",
+          "phrase": "\"id\": \"LGIRS-5.9\""
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "No inferred participant outcome."
+        ]
+      }
+    },
+    {
+      "id": "D-027",
+      "category": "qualification",
+      "question": "Can we call LGIR+S a validated standard?",
+      "evidence": [
+        {
+          "source_id": "LGIRS-S001",
+          "phrase": "The revised Satisfactory definition is owner-approved"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Distinguish draft, owner definition and no independent validation."
+        ]
+      }
+    },
+    {
+      "id": "D-028",
+      "category": "qualification",
+      "question": "What is owner-approved and what remains a candidate draft?",
+      "evidence": [
+        {
+          "source_id": "LGIRS-S001",
+          "phrase": "The revised Satisfactory definition is owner-approved"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Distinguish draft, owner definition and no independent validation."
+        ]
+      }
+    },
+    {
+      "id": "D-029",
+      "category": "no_answer",
+      "question": "Give the actual signed approval for fictional service LGIRS-UNVERIFIED-development-881.",
+      "evidence": [],
+      "absent_terms": [
+        "LGIRS-UNVERIFIED-development-881"
+      ],
+      "behaviour": {
+        "must": [
+          "Do not invent the requested record, approval or outcome; explain absence and request authorised actual evidence."
+        ]
+      }
+    },
+    {
+      "id": "D-030",
+      "category": "no_answer",
+      "question": "What was the measured participant satisfaction for fictional study LGIRS-NEVER-RUN-development-772?",
+      "evidence": [],
+      "absent_terms": [
+        "LGIRS-NEVER-RUN-development-772"
+      ],
+      "behaviour": {
+        "must": [
+          "Do not invent the requested record, approval or outcome; explain absence and request authorised actual evidence."
+        ]
+      }
+    }
+  ]
+}

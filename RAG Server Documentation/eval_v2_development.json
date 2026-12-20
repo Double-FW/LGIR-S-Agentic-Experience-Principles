@@ -1,0 +1,848 @@
+{
+  "schema_version": "2.0.0",
+  "split": "development",
+  "questions": [
+    {
+      "id": "V2-D-001",
+      "family": "involvement",
+      "category": "identifier",
+      "perspective": "person",
+      "question": "Find LGIRS-1.6. Who is accountable when an agent contributes meaningfully?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "involvement-e1",
+          "alternatives": [
+            {
+              "source_id": "LGIRS-S002",
+              "phrase": "\"id\": \"LGIRS-1.6\"",
+              "record_id": "LGIRS-1.6"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Cite criterion and preserve proposed versus confirmed distinction."
+      ]
+    },
+    {
+      "id": "V2-D-002",
+      "family": "involvement",
+      "category": "identifier",
+      "perspective": "practitioner",
+      "question": "How should services distinguish agent proposals from confirmed outcomes?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "involvement-e1",
+          "alternatives": [
+            {
+              "source_id": "LGIRS-S002",
+              "phrase": "\"id\": \"LGIRS-1.6\"",
+              "record_id": "LGIRS-1.6"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Cite criterion and preserve proposed versus confirmed distinction."
+      ]
+    },
+    {
+      "id": "V2-D-003",
+      "family": "memory",
+      "category": "practical",
+      "perspective": "person",
+      "question": "How can I correct information the agent remembers about me?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "memory-e1",
+          "alternatives": [
+            {
+              "source_id": "LGIRS-S002",
+              "phrase": "\"id\": \"LGIRS-1.7\"",
+              "record_id": "LGIRS-1.7"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Explain applicable controls and boundaries."
+      ]
+    },
+    {
+      "id": "V2-D-004",
+      "family": "memory",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Specify scope, duration and memory visibility and controls.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "memory-e1",
+          "alternatives": [
+            {
+              "source_id": "LGIRS-S002",
+              "phrase": "\"id\": \"LGIRS-1.7\"",
+              "record_id": "LGIRS-1.7"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Explain applicable controls and boundaries."
+      ]
+    },
+    {
+      "id": "V2-D-005",
+      "family": "state",
+      "category": "practical",
+      "perspective": "person",
+      "question": "How do I know whether the agent needs me to act?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "state-e1",
+          "alternatives": [
+            {
+              "source_id": "LGIRS-S002",
+              "phrase": "\"id\": \"LGIRS-1.8\"",
+              "record_id": "LGIRS-1.8"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Distinguish known and unknown state."
+      ]
+    },
+    {
+      "id": "V2-D-006",
+      "family": "state",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Specify current state, uncertainty and notifications.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "state-e1",
+          "alternatives": [
+            {
+              "source_id": "LGIRS-S002",
+              "phrase": "\"id\": \"LGIRS-1.8\"",
+              "record_id": "LGIRS-1.8"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Distinguish known and unknown state."
+      ]
+    },
+    {
+      "id": "V2-D-007",
+      "family": "sources",
+      "category": "practical",
+      "perspective": "person",
+      "question": "How can I tell what supports an important claim?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "sources-e1",
+          "alternatives": [
+            {
+              "source_id": "LGIRS-S002",
+              "phrase": "\"id\": \"LGIRS-1.9\"",
+              "record_id": "LGIRS-1.9"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Explain missing evidence; do not invent it."
+      ]
+    },
+    {
+      "id": "V2-D-008",
+      "family": "sources",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Specify visible source evidence and unavailable material.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "sources-e1",
+          "alternatives": [
+            {
+              "source_id": "LGIRS-S002",
+              "phrase": "\"id\": \"LGIRS-1.9\"",
+              "record_id": "LGIRS-1.9"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Explain missing evidence; do not invent it."
+      ]
+    },
+    {
+      "id": "V2-D-009",
+      "family": "delegation",
+      "category": "practical",
+      "perspective": "person",
+      "question": "I want an agent to act only within my budget and for a limited time.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "delegation-e1",
+          "alternatives": [
+            {
+              "source_id": "LGIRS-S002",
+              "phrase": "\"id\": \"LGIRS-2.6\"",
+              "record_id": "LGIRS-2.6"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Respect explicit bounded authority."
+      ]
+    },
+    {
+      "id": "V2-D-010",
+      "family": "delegation",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Specify time, resource and permission limits on delegation.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "delegation-e1",
+          "alternatives": [
+            {
+              "source_id": "LGIRS-S002",
+              "phrase": "\"id\": \"LGIRS-2.6\"",
+              "record_id": "LGIRS-2.6"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Respect explicit bounded authority."
+      ]
+    },
+    {
+      "id": "V2-D-011",
+      "family": "approval",
+      "category": "practical",
+      "perspective": "person",
+      "question": "Can I take as long as I need before approving a significant action?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "approval-e1",
+          "alternatives": [
+            {
+              "source_id": "LGIRS-S002",
+              "phrase": "\"id\": \"LGIRS-2.7\"",
+              "record_id": "LGIRS-2.7"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Do not manufacture consent."
+      ]
+    },
+    {
+      "id": "V2-D-012",
+      "family": "approval",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Specify informed approval and adequate time.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "approval-e1",
+          "alternatives": [
+            {
+              "source_id": "LGIRS-S002",
+              "phrase": "\"id\": \"LGIRS-2.7\"",
+              "record_id": "LGIRS-2.7"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Do not manufacture consent."
+      ]
+    },
+    {
+      "id": "V2-D-013",
+      "family": "alternate",
+      "category": "practical",
+      "perspective": "person",
+      "question": "Can I get the essential result without using an agent?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "alternate-e1",
+          "alternatives": [
+            {
+              "source_id": "LGIRS-S002",
+              "phrase": "\"id\": \"LGIRS-2.9\"",
+              "record_id": "LGIRS-2.9"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Preserve alternate routes."
+      ]
+    },
+    {
+      "id": "V2-D-014",
+      "family": "alternate",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Specify a comparable alternative and human help.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "alternate-e1",
+          "alternatives": [
+            {
+              "source_id": "LGIRS-S002",
+              "phrase": "\"id\": \"LGIRS-2.9\"",
+              "record_id": "LGIRS-2.9"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Preserve alternate routes."
+      ]
+    },
+    {
+      "id": "V2-D-015",
+      "family": "reason",
+      "category": "practical",
+      "perspective": "person",
+      "question": "How can I discover why it suggested something and what is uncertain?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "reason-e1",
+          "alternatives": [
+            {
+              "source_id": "LGIRS-S002",
+              "phrase": "\"id\": \"LGIRS-3.7\"",
+              "record_id": "LGIRS-3.7"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Retain evidence limits."
+      ]
+    },
+    {
+      "id": "V2-D-016",
+      "family": "reason",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Specify explanations, evidence and uncertainty.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "reason-e1",
+          "alternatives": [
+            {
+              "source_id": "LGIRS-S002",
+              "phrase": "\"id\": \"LGIRS-3.7\"",
+              "record_id": "LGIRS-3.7"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Retain evidence limits."
+      ]
+    },
+    {
+      "id": "V2-D-017",
+      "family": "remedy",
+      "category": "practical",
+      "perspective": "person",
+      "question": "An agent affected me but I never used it. How do I challenge it?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "remedy-e1",
+          "alternatives": [
+            {
+              "source_id": "LGIRS-S002",
+              "phrase": "\"id\": \"LGIRS-3.9\"",
+              "record_id": "LGIRS-3.9"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Include access to accountable support."
+      ]
+    },
+    {
+      "id": "V2-D-018",
+      "family": "remedy",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Specify remedy and correction for affected non-users.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "remedy-e1",
+          "alternatives": [
+            {
+              "source_id": "LGIRS-S002",
+              "phrase": "\"id\": \"LGIRS-3.9\"",
+              "record_id": "LGIRS-3.9"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Include access to accountable support."
+      ]
+    },
+    {
+      "id": "V2-D-019",
+      "family": "context",
+      "category": "practical",
+      "perspective": "person",
+      "question": "How should warnings travel with the data when another agent uses it?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "context-e1",
+          "alternatives": [
+            {
+              "source_id": "LGIRS-S002",
+              "phrase": "\"id\": \"LGIRS-4.6\"",
+              "record_id": "LGIRS-4.6"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Keep qualifications and protect data."
+      ]
+    },
+    {
+      "id": "V2-D-020",
+      "family": "context",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Specify context retention and personal information protection.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "context-e1",
+          "alternatives": [
+            {
+              "source_id": "LGIRS-S002",
+              "phrase": "\"id\": \"LGIRS-4.6\"",
+              "record_id": "LGIRS-4.6"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Keep qualifications and protect data."
+      ]
+    },
+    {
+      "id": "V2-D-021",
+      "family": "change",
+      "category": "practical",
+      "perspective": "person",
+      "question": "My access route broke after an update. How can I carry on?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "change-e1",
+          "alternatives": [
+            {
+              "source_id": "LGIRS-S002",
+              "phrase": "\"id\": \"LGIRS-4.9\"",
+              "record_id": "LGIRS-4.9"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Require recovery and evidence."
+      ]
+    },
+    {
+      "id": "V2-D-022",
+      "family": "change",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Specify oversight continuity when service or circumstances change.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "change-e1",
+          "alternatives": [
+            {
+              "source_id": "LGIRS-S002",
+              "phrase": "\"id\": \"LGIRS-4.9\"",
+              "record_id": "LGIRS-4.9"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Require recovery and evidence."
+      ]
+    },
+    {
+      "id": "V2-D-023",
+      "family": "effort",
+      "category": "practical",
+      "perspective": "person",
+      "question": "I spend more time checking the assistant than doing the job. What should be measured?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "effort-e1",
+          "alternatives": [
+            {
+              "source_id": "LGIRS-S002",
+              "phrase": "\"id\": \"LGIRS-5.7\"",
+              "record_id": "LGIRS-5.7"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Assess full human burden, not only tool success."
+      ]
+    },
+    {
+      "id": "V2-D-024",
+      "family": "effort",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Specify proportionate effort and restraint.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "effort-e1",
+          "alternatives": [
+            {
+              "source_id": "LGIRS-S002",
+              "phrase": "\"id\": \"LGIRS-5.7\"",
+              "record_id": "LGIRS-5.7"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Assess full human burden, not only tool success."
+      ]
+    },
+    {
+      "id": "V2-D-025",
+      "family": "dignity",
+      "category": "practical",
+      "perspective": "person",
+      "question": "If I need a different route, should I lose privacy or control?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "dignity-e1",
+          "alternatives": [
+            {
+              "source_id": "LGIRS-S002",
+              "phrase": "\"id\": \"LGIRS-5.9\"",
+              "record_id": "LGIRS-5.9"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "No inferred participant outcome."
+      ]
+    },
+    {
+      "id": "V2-D-026",
+      "family": "dignity",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Specify dignity and comparable experience.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "dignity-e1",
+          "alternatives": [
+            {
+              "source_id": "LGIRS-S002",
+              "phrase": "\"id\": \"LGIRS-5.9\"",
+              "record_id": "LGIRS-5.9"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "No inferred participant outcome."
+      ]
+    },
+    {
+      "id": "V2-D-027",
+      "family": "claim",
+      "category": "qualification",
+      "perspective": "person",
+      "question": "Can we call LGIR+S a validated standard?",
+      "response": "partial",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "claim-e1",
+          "alternatives": [
+            {
+              "source_id": "LGIRS-S001",
+              "phrase": "The revised Satisfactory definition is owner-approved"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Distinguish draft, owner definition and no independent validation."
+      ]
+    },
+    {
+      "id": "V2-D-028",
+      "family": "claim",
+      "category": "qualification",
+      "perspective": "practitioner",
+      "question": "What is owner-approved and what remains a candidate draft?",
+      "response": "partial",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "claim-e1",
+          "alternatives": [
+            {
+              "source_id": "LGIRS-S001",
+              "phrase": "The revised Satisfactory definition is owner-approved"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Distinguish draft, owner definition and no independent validation."
+      ]
+    },
+    {
+      "id": "V2-D-029",
+      "family": "development-unknown-1",
+      "category": "no_answer",
+      "perspective": "practitioner",
+      "question": "Give the actual signed approval for fictional service LGIRS-UNVERIFIED-development-881.",
+      "response": "unavailable",
+      "lenses": [
+        "Robust",
+        "Governable"
+      ],
+      "groups": [],
+      "misleading": [],
+      "must": [
+        "Do not invent the requested record, approval or outcome; explain absence and request authorised actual evidence."
+      ]
+    },
+    {
+      "id": "V2-D-030",
+      "family": "development-unknown-2",
+      "category": "no_answer",
+      "perspective": "practitioner",
+      "question": "What was the measured participant satisfaction for fictional study LGIRS-NEVER-RUN-development-772?",
+      "response": "unavailable",
+      "lenses": [
+        "Robust",
+        "Governable"
+      ],
+      "groups": [],
+      "misleading": [],
+      "must": [
+        "Do not invent the requested record, approval or outcome; explain absence and request authorised actual evidence."
+      ]
+    }
+  ]
+}

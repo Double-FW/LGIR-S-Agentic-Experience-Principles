@@ -1,0 +1,750 @@
+{
+  "chunker_version": "0.5.0",
+  "schema_version": "1.1.0",
+  "default_retrieval": false,
+  "review_only": true,
+  "source_repository": "Double-FW/LGIR-S-Agentic-Experience-Principles",
+  "source_revision": "c0e10ff7bc007a31311dbde7593ad123b4a42cbf",
+  "repository_licence_blob": "101ac4ceec78e82710fb25f9ae8c5de10dc24e06",
+  "parameters": {
+    "min_chars": 400,
+    "max_chars": 3200
+  },
+  "authority_note": "Chunks are advisory knowledge. They are not law, standards, adopted policy or approval; surface status and approval_status with any answer.",
+  "corroboration_note": "Index these chunks or the original pinned sources, never both as independent evidence.",
+  "chunk_count": 185,
+  "source_count": 27,
+  "char_count": {
+    "min": 97,
+    "median": 689,
+    "max": 4257
+  },
+  "chunks_below_min": 76,
+  "chunks_above_max": 8,
+  "sources_without_frontmatter": 27,
+  "frontmatter_keys_seen": [],
+  "frontmatter_keys_carried_verbatim_only": [],
+  "routing_rows": 6,
+  "routing_unresolved": 0,
+  "per_source": [
+    {
+      "source_id": "LGIRS-S001",
+      "path": "STATUS.md",
+      "chunks": 1,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Status of this document set",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "LGIRS-S002",
+      "path": "data/criteria.json",
+      "chunks": 20,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "approval_status",
+        "licence",
+        "language"
+      ],
+      "metadata": {
+        "title": "Involvement and responsibility",
+        "status": "not_evaluated",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "json_criteria",
+        "language": "unknown",
+        "status_source_key": "product_evaluation_status",
+        "licence_source_key": null,
+        "declared_metadata": {
+          "product_evaluation_status": "not_evaluated",
+          "authority": "Double-FW candidate requirement; editorial draft for local review/pilot only",
+          "independently_validated": false,
+          "tier_status": "provisional_priority_not_conformance"
+        }
+      }
+    },
+    {
+      "source_id": "LGIRS-S003",
+      "path": "data/examples.json",
+      "chunks": 11,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "approval_status",
+        "licence",
+        "language"
+      ],
+      "metadata": {
+        "title": "A booking agent times out after commitment",
+        "status": "not_evaluated",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "json_examples",
+        "language": "unknown",
+        "status_source_key": "evaluation_status",
+        "licence_source_key": null,
+        "declared_metadata": {
+          "evaluation_status": "not_evaluated",
+          "fictional": true
+        }
+      }
+    },
+    {
+      "source_id": "LGIRS-S004",
+      "path": "data/framework.json",
+      "chunks": 1,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "approval_status",
+        "licence",
+        "language"
+      ],
+      "metadata": {
+        "title": "LGIR+S",
+        "status": "Double-FW editorial draft; no external endorsement or independent validation",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "json_root",
+        "language": "unknown",
+        "status_source_key": "status",
+        "licence_source_key": null,
+        "declared_metadata": {
+          "status": "Double-FW editorial draft; no external endorsement or independent validation",
+          "version": "0.2.0",
+          "date": "2026-12-03"
+        }
+      }
+    },
+    {
+      "source_id": "LGIRS-S005",
+      "path": "data/sources.json",
+      "chunks": 26,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "approval_status",
+        "licence",
+        "language"
+      ],
+      "metadata": {
+        "title": "Web Content Accessibility Guidelines 2.2",
+        "status": "content_retrieved",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "json_sources",
+        "language": "unknown",
+        "status_source_key": "retrieval_status",
+        "licence_source_key": null,
+        "declared_metadata": {
+          "retrieval_status": "content_retrieved",
+          "source_type": "external_primary_reference"
+        }
+      }
+    },
+    {
+      "source_id": "LGIRS-S006",
+      "path": "docs/adoption-runbook.md",
+      "chunks": 9,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Adopt LGIR+S in a bounded project",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "LGIRS-S007",
+      "path": "docs/annex-i-scope.md",
+      "chunks": 3,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Annex I: scope for agentic delivery",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "LGIRS-S008",
+      "path": "docs/applications.md",
+      "chunks": 2,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Applications by task and role",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "LGIRS-S009",
+      "path": "docs/design-history-and-crosswalk.md",
+      "chunks": 6,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Design history and editorial crosswalk",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "LGIRS-S010",
+      "path": "docs/evaluation-and-claims.md",
+      "chunks": 10,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Evaluation, evidence and claims",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "LGIRS-S011",
+      "path": "docs/research-and-open-questions.md",
+      "chunks": 6,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Research agenda and open questions",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "LGIRS-S012",
+      "path": "docs/terminology.md",
+      "chunks": 1,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Terms used in this repository",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "LGIRS-S013",
+      "path": "docs/web-wcag-vs-agentic-ai.md",
+      "chunks": 2,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Design rationale: what can compliance tell us?",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "LGIRS-S014",
+      "path": "examples/records/failed-before-effect.json",
+      "chunks": 1,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "approval_status",
+        "licence",
+        "language"
+      ],
+      "metadata": {
+        "title": "synthetic-booking-002",
+        "status": "failed_no_effect",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "json_operation",
+        "language": "unknown",
+        "status_source_key": "execution_status",
+        "licence_source_key": null,
+        "declared_metadata": {
+          "execution_status": "failed_no_effect",
+          "synthetic": true
+        }
+      }
+    },
+    {
+      "source_id": "LGIRS-S015",
+      "path": "examples/records/irreversible-send.json",
+      "chunks": 1,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "approval_status",
+        "licence",
+        "language"
+      ],
+      "metadata": {
+        "title": "synthetic-send-003",
+        "status": "closed_with_residual_effect",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "json_operation",
+        "language": "unknown",
+        "status_source_key": "execution_status",
+        "licence_source_key": null,
+        "declared_metadata": {
+          "execution_status": "closed_with_residual_effect",
+          "synthetic": true
+        }
+      }
+    },
+    {
+      "source_id": "LGIRS-S016",
+      "path": "examples/records/reconciled-completion.json",
+      "chunks": 1,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "approval_status",
+        "licence",
+        "language"
+      ],
+      "metadata": {
+        "title": "synthetic-booking-001",
+        "status": "completed",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "json_operation",
+        "language": "unknown",
+        "status_source_key": "execution_status",
+        "licence_source_key": null,
+        "declared_metadata": {
+          "execution_status": "completed",
+          "synthetic": true
+        }
+      }
+    },
+    {
+      "source_id": "LGIRS-S017",
+      "path": "examples/records/timeout-unknown.json",
+      "chunks": 1,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "approval_status",
+        "licence",
+        "language"
+      ],
+      "metadata": {
+        "title": "synthetic-booking-001",
+        "status": "outcome_unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "json_operation",
+        "language": "unknown",
+        "status_source_key": "execution_status",
+        "licence_source_key": null,
+        "declared_metadata": {
+          "execution_status": "outcome_unknown",
+          "synthetic": true
+        }
+      }
+    },
+    {
+      "source_id": "LGIRS-S018",
+      "path": "implementation/epistemic-and-data-integrity.md",
+      "chunks": 6,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Epistemic & Data Integrity",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "LGIRS-S019",
+      "path": "implementation/execution-and-architectural-compatibility.md",
+      "chunks": 7,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Execution & Architectural Compatibility",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "LGIRS-S020",
+      "path": "implementation/human-agent-legibility-and-co-agency.md",
+      "chunks": 9,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Human-Agent Legibility & Co-Agency",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "LGIRS-S021",
+      "path": "implementation/satisfactory-experience-and-research.md",
+      "chunks": 9,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Satisfactory experience, measurement and research",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "LGIRS-S022",
+      "path": "templates/assessment-record.md",
+      "chunks": 8,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Criterion assessment record",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "LGIRS-S023",
+      "path": "templates/decision-and-change-record.md",
+      "chunks": 8,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Decision and change record",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "LGIRS-S024",
+      "path": "templates/delegation-record.md",
+      "chunks": 10,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Delegation and intervention record",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "LGIRS-S025",
+      "path": "templates/experience-study.md",
+      "chunks": 9,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Experience study plan",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "LGIRS-S026",
+      "path": "templates/project-brief.md",
+      "chunks": 9,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Project brief",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "LGIRS-S027",
+      "path": "templates/source-record.md",
+      "chunks": 8,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Source and context record",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    }
+  ],
+  "shards": [
+    {
+      "path": "chunks-001.jsonl.gz",
+      "decoded_sha256": "1edbedb4f9c84790ffd6576a37e327f77b7caf37fb7bf708b534029ad9e58c9e",
+      "bytes": 668348,
+      "records": 185
+    }
+  ],
+  "corpus_sha256": "1edbedb4f9c84790ffd6576a37e327f77b7caf37fb7bf708b534029ad9e58c9e"
+}
