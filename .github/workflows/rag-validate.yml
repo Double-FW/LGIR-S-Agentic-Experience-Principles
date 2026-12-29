@@ -28,5 +28,6 @@ jobs:
 
       - name: Verify generated Understanding catalogue and repository integrity
         run: |
+          python -m pip install jsonschema==4.26.0
           python scripts/check_repository.py
           python -m unittest discover -s tests -p test_repository.py
