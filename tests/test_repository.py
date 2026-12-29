@@ -41,6 +41,18 @@ class RepositoryIntegrity(unittest.TestCase):
     def test_stale_understanding_view_is_detected(self):
         p=self.root/'understanding/lgirs-1-6.md';p.write_text(p.read_text()+'\nChanged only here.\n')
         self.assertTrue(any('Stale generated' in e for e in check(self.root)))
+    def test_understanding_catalogue_contains_every_candidate(self):
+        criteria=json.loads((self.root/'data/criteria.json').read_text())['criteria']
+        index=(self.root/'understanding/README.md').read_text()
+        for c in criteria:
+            with self.subTest(criterion=c['id']):
+                self.assertEqual(1,index.count(f"[{c['id']} — "))
+                self.assertIn(c['human_outcome'].replace('|',r'\|').replace('\n',' '),index)
+                self.assertIn(c['pass_threshold'].replace('|',r'\|').replace('\n',' '),index)
+        self.assertEqual(20,len(criteria))
+    def test_stale_understanding_catalogue_is_detected(self):
+        p=self.root/'understanding/README.md';p.write_text(p.read_text()+'\nChanged only index.\n')
+        self.assertTrue(any('Stale generated view: understanding/README.md' in e for e in check(self.root)))
     def test_broken_local_link_is_detected(self):
         p=self.root/'README.md';p.write_text(p.read_text()+'\n[Missing](missing.md)\n')
         self.assertTrue(any('missing local target' in e for e in check(self.root)))

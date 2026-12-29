@@ -38,7 +38,7 @@ The owner-supplied Robust definition is preserved exactly in the [Specification]
 | Understand the project without technical knowledge | [Start here](START_HERE.md) |
 | Read the five principles and candidate requirements | [Specification](SPECIFICATION.md) |
 | Question compliance-led design | [Summary mapping and rationale](docs/web-wcag-vs-agentic-ai.md) |
-| Investigate one criterion | [Understanding index](understanding/README.md) |
+| Compare candidate human outcomes, scoped thresholds and evidence routes | [Understanding catalogue](understanding/README.md) |
 | Design data and context handling | [Epistemic & Data Integrity](implementation/epistemic-and-data-integrity.md) |
 | Design execution and recovery | [Execution & Architectural Compatibility](implementation/execution-and-architectural-compatibility.md) |
 | Design human oversight and interaction | [Human-Agent Legibility & Co-Agency](implementation/human-agent-legibility-and-co-agency.md) |
